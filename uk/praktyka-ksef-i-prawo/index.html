@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk" data-root="../../" data-lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Практика KSeF, помилки та безпека — KSeF FA(3) | Fakturnik</title>
+  <meta name="description" content="Завантаження витрат, ліміти 429, коригуючі ноти, скасування фактур, DPAPI та міграція бази." />
+  
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/uk/praktyka-ksef-i-prawo/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/praktyka-ksef-i-prawo/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Практика KSeF, помилки та безпека — KSeF FA(3) | Fakturnik" />
+  <meta property="og:description" content="Завантаження витрат, ліміти 429, коригуючі ноти, скасування фактур, DPAPI та міграція бази." />
+  <meta property="og:url" content="https://fakturnik.pl/uk/praktyka-ksef-i-prawo/" />
+  <link rel="stylesheet" href="../../static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../uk/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../uk/ohlyad-prohramy/">Огляд і Відео</a><a href="../../uk/#baza-wiedzy">База знань</a><a href="../../uk/#cennik">Тарифи</a><a href="../../uk/poshuk/">Пошук</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Пошук статей, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../pl/praktyka-ksef-i-prawo/" title="Switch language">🇵🇱 PL</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити безкоштовно</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container section">
+  <nav class="breadcrumbs"><a href="../">Головна</a> › <span>Практика KSeF, помилки та безпека</span></nav>
+  <div class="section-head">
+    <h1>Практика KSeF, помилки та безпека</h1>
+    <p>Завантаження витрат, ліміти 429, коригуючі ноти, скасування фактур, DPAPI та міграція бази.</p>
+  </div>
+  <div class="grid-3"><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="jak-pobrac-faktury-zakupowe-z-ksef/">Як автоматично завантажувати вхідні (витратні) фактури з KSeF на комп’ютер?</a></h3><p>Із 2026 року постачальники не мусять слати фактури поштою — їх треба забирати з KSeF. Як працює автосинхронізація Subject2 і фільтр спаму у Fakturnik.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="jak-sprawdzic-fakture-ksef-po-numerze/">Як перевірити справжність фактури KSeF за номером або QR-кодом?</a></h3><p>Отримали PDF-фактуру від постачальника? Як перевірити її реальність у KSeF за QR-кодом KOD I та 35-значним номером KSeF.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="token-ksef-czy-certyfikat-p12-co-wybrac/">Токен KSeF чи сертифікат .p12? Що обрати у KSeF 2.0</a></h3><p>Порівняння методів авторизації в KSeF 2.0: сертифікат KSeF Тип 1/2 (.p12), XAdES та Profil Zaufany. Що обрати на практиці?</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="nota-korygujaca-w-ksef-czy-istnieje/">Коригуюча нота (nota korygująca) у KSeF — чому зникає та чим замінити?</a></h3><p>В обов’язковому KSeF покупець більше не може виставити ноту коригуючу навіть при помилці в назві чи адресі. Як виправляти реквізити через KOR.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="bledy-walidacji-schema-fa3-1-0e-rozwiazania/">Найчастіші помилки валідації XSD FA(3) 1-0E та їх швидке вирішення</a></h3><p>Помилка XSD у KSeF (порядок тегів, формат дати, порожні JST/GV)? Як локальна XSD-перевірка усуває 100% технічних відмов.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="limity-api-ksef-429-paczki-batch/">Ліміти запитів KSeF API (помилка 429) і пакетна відправка великих обсягів</a></h3><p>Відправляєте десятки чи сотні фактур одночасно? Як працює автоповтор при коді 429 (Retry-After) та пакетна відправка у Fakturnik.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="kurs-nbp-na-fakturze-korygujacej-ksef/">Курс НБП на коригуючій фактурі в іноземній валюті у KSeF</a></h3><p>Який курс валюти застосовувати при створенні коректи (KOR) в EUR або USD у KSeF? Історичний курс проти поточного.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="jak-przeniesc-archiwum-faktur-ksef-na-nowy-komputer/">Як перенести базу фактур KSeF і архів UPO на новий комп’ютер?</a></h3><p>Змінюєте ноутбук із Windows? Як в 1 клік зробити ACID-бекап бази SQLite та перенести всі фактури й архів UPO.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="wysylka-faktury-ksef-mailem-do-klienta-pdf/">Відправка фактури KSeF клієнту на e-mail (.eml + вкладення PDF із QR-кодом)</a></h3><p>Як відправити закордонному клієнту або в режимі offline24 готовий PDF із QR-кодом в 1 клік? Генератор чернеток .eml у Fakturnik.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="przechowywanie-certyfikatu-p12-windows-dpapi/">Як працює шифрування Windows DPAPI для сертифікатів KSeF і API-ключів?</a></h3><p>Чому Fakturnik використовує нативний Windows DPAPI (CryptProtectData) замість звичайних конфігів? Огляд криптографічного захисту.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="anulowanie-faktury-w-ksef-czy-mozliwe/">Чи можна скасувати або видалити відправлену фактуру в KSeF? (Коректа до нуля)</a></h3><p>Відправлену в KSeF фактуру не можна видалити чи відредагувати. Як правильно обнулити помилковий документ через коректу KOR.</p></article><article class="card"><span class="tag">Практика KSeF, помилки та безпека</span><h3><a href="ksef-2-0-vs-1-0-co-sie-zmienilo/">KSeF 2.0 проти KSeF 1.0 — головні технічні та бізнесові зміни</a></h3><p>Чим нова архітектура KSeF 2.0 (схема FA(3) 1-0E, offline24, сертифікати Тип 1/2, QR-коди KOD I/II) відрізняється від старого KSeF 1.0?</p></article></div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Локальна програма для Windows із мобільним доступом HTTPS+QR для KSeF 2.0 та FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Категорії</h4>
+        <ul>
+          <li><a href="../../uk/podstawy-fa3/">Основи KSeF та FA(3)</a></li><li><a href="../../uk/ocr-i-konwersja/">OCR, PDF і Excel → FA(3)</a></li><li><a href="../../uk/offline-i-certyfikaty/">Offline24, Сертифікати та QR</a></li><li><a href="../../uk/podatki-i-walidacja/">Валідація, Biała Lista та НБП</a></li><li><a href="../../uk/ksiegowosc-i-archiwum/">Бухгалтерія, UPO та JPK</a></li><li><a href="../../uk/dla-ukraincow-w-polsce/">Бізнес у Польщі (JDG / Sp. z o.o.)</a></li><li><a href="../../uk/branze-i-scenariusze/">Галузі та спецсценарії</a></li><li><a href="../../uk/praktyka-ksef-i-prawo/">Практика KSeF, помилки та безпека</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити v3.6.0 (Windows)</a></li>
+          <li><a href="../../uk/poshuk/">Пошук по базі знань</a></li>
+          <li><a href="../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Мови</h4>
+        <ul>
+          <li><a href="../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../static/app.js" defer></script>
+</body>
+</html>

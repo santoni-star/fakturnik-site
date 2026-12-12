@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Praktyka KSeF, błędy i bezpieczeństwo — KSeF FA(3) | Fakturnik</title>
+  <meta name="description" content="Pobieranie kosztów, limity 429, nota korygująca, anulowanie faktur, DPAPI i migracja bazy." />
+  
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/praktyka-ksef-i-prawo/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Praktyka KSeF, błędy i bezpieczeństwo — KSeF FA(3) | Fakturnik" />
+  <meta property="og:description" content="Pobieranie kosztów, limity 429, nota korygująca, anulowanie faktur, DPAPI i migracja bazy." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/" />
+  <link rel="stylesheet" href="../../static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../pl/#cennik">Cennik</a><a href="../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../uk/praktyka-ksef-i-prawo/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container section">
+  <nav class="breadcrumbs"><a href="../">Strona główna</a> › <span>Praktyka KSeF, błędy i bezpieczeństwo</span></nav>
+  <div class="section-head">
+    <h1>Praktyka KSeF, błędy i bezpieczeństwo</h1>
+    <p>Pobieranie kosztów, limity 429, nota korygująca, anulowanie faktur, DPAPI i migracja bazy.</p>
+  </div>
+  <div class="grid-3"><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="jak-pobrac-faktury-zakupowe-z-ksef/">Jak pobierać faktury zakupowe (kosztowe) z KSeF automatycznie na komputer?</a></h3><p>Od 2026 roku dostawcy nie będą wysyłać Ci faktur mailem — musisz je pobierać z KSeF. Zobacz automatyczną synchronizację Subject2 i filtr spamu w Fakturnik.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="jak-sprawdzic-fakture-ksef-po-numerze/">Jak sprawdzić autentyczność faktury KSeF po numerze lub kodzie QR?</a></h3><p>Dostałeś PDF faktury od kontrahenta? Sprawdź, czy dokument faktycznie figuruje w KSeF za pomocą kodu QR KOD I oraz 35-znakowego Numeru KSeF.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="token-ksef-czy-certyfikat-p12-co-wybrac/">Token KSeF czy certyfikat .p12? Co wybrać w KSeF 2.0</a></h3><p>Porównanie uwierzytelniania w KSeF 2.0: certyfikat KSeF Typ 1/2 (.p12), podpis XAdES oraz Profil Zaufany. Co jest najwygodniejsze w codziennej pracy?</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="nota-korygujaca-w-ksef-czy-istnieje/">Nota korygująca w KSeF — dlaczego znika i jak ją zastąpić?</a></h3><p>W obowiązkowym KSeF nabywca nie wystawi już noty korygującej nawet przy literówce w nazwie lub adresie. Zobacz, jak poprawiać błędy formalne przez fakturę KOR.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="bledy-walidacji-schema-fa3-1-0e-rozwiazania/">Najczęstsze błędy walidacji XSD FA(3) 1-0E i szybkie rozwiązania</a></h3><p>Błąd schematu XSD w KSeF (np. kolejność elementów, format daty, puste tagi JST/GV)? Zobacz, jak lokalna walidacja przed wysyłką eliminuje 100% błędów technicznych.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="limity-api-ksef-429-paczki-batch/">Limity zapytań KSeF API (błąd 429) i wysyłka wsadowa większych paczek</a></h3><p>Wysyłasz kilkadziesiąt lub kilkaset faktur jednocześnie? Zobacz, jak działa automatyczna obsługa nagłówka Retry-After (429) i sesje Batch w Fakturnik.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="kurs-nbp-na-fakturze-korygujacej-ksef/">Kurs NBP na fakturze korygującej w walucie obcej w KSeF</a></h3><p>Jaki kurs waluty zastosować przy wystawianiu korekty (KOR) w EUR lub USD do KSeF? Zasady kursu historycznego vs bieżącego dla opustów i pomyłek.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="jak-przeniesc-archiwum-faktur-ksef-na-nowy-komputer/">Jak przenieść bazę faktur KSeF i archiwum UPO na nowy komputer?</a></h3><p>Zmieniasz laptopa z Windows? Zobacz, jak jednym kliknięciem wykonać spójny backup ACID bazy SQLite i przenieść wszystkie faktury oraz archiwum UPO.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="wysylka-faktury-ksef-mailem-do-klienta-pdf/">Wysyłka faktury KSeF mailem do klienta (.eml + załącznik PDF z kodem QR)</a></h3><p>Jak wysłać klientowi zagranicznemu lub w trybie offline24 gotową fakturę PDF z kodem QR jednym kliknięciem? Generator szkicu .eml w Fakturnik.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="przechowywanie-certyfikatu-p12-windows-dpapi/">Jak działa szyfrowanie Windows DPAPI dla certyfikatów KSeF i kluczy API?</a></h3><p>Dlaczego Fakturnik używa natywnego Windows DPAPI (CryptProtectData) zamiast zwykłego pliku konfiguracyjnego? Przegląd bezpieczeństwa kryptograficznego.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="anulowanie-faktury-w-ksef-czy-mozliwe/">Czy można anulować lub usunąć wysłaną fakturę w KSeF? (Korekta do zera)</a></h3><p>Wysłana faktura w KSeF nie może zostać skasowana ani edytowana. Zobacz, jak prawidłowo wyzerować błędnie wystawiony dokument przez korektę KOR.</p></article><article class="card"><span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span><h3><a href="ksef-2-0-vs-1-0-co-sie-zmienilo/">KSeF 2.0 vs KSeF 1.0 — najważniejsze zmiany techniczne i biznesowe</a></h3><p>Co różni nową architekturę KSeF 2.0 (schemat FA(3) 1-0E, tryb offline24, certyfikaty Typ 1/2, kody QR KOD I/II) od starego KSeF 1.0?</p></article></div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../static/app.js" defer></script>
+</body>
+</html>

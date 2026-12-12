@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fakturnik — Faktury KSeF FA(3) | Program do e-faktur, offline OCR i baza wiedzy</title>
+  <meta name="description" content="Zamień PDF, zdjęcia z telefonu i Excela w poprawne XML FA(3) w kilka sekund. Pełna obsługa KSeF 2.0, lokalne archiwum UPO, Biała Lista VAT i podgląd PDF na żywo." />
+  <meta name="keywords" content="Fakturnik, Faktury KSeF FA(3), program do KSeF, PDF do XML FA(3), offline24" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fakturnik — Faktury KSeF FA(3) | Program do e-faktur, offline OCR i baza wiedzy" />
+  <meta property="og:description" content="Zamień PDF, zdjęcia z telefonu i Excela w poprawne XML FA(3) w kilka sekund. Pełna obsługa KSeF 2.0, lokalne archiwum UPO, Biała Lista VAT i podgląd PDF na żywo." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/" />
+  <link rel="stylesheet" href="../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../pl/#baza-wiedzy">Baza wiedzy</a><a href="../pl/#cennik">Cennik</a><a href="../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../uk/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-kicker">Local-First · KSeF 2.0 · FA(3) 1-0E · Offline OCR</span>
+      <h1>Fakturnik — program do faktur KSeF FA(3) bez chmury i limitów</h1>
+      <p class="lead">Zamień PDF, zdjęcia z telefonu i Excela w poprawne XML FA(3) w kilka sekund. Pełna obsługa KSeF 2.0, lokalne archiwum UPO, Biała Lista VAT i podgląd PDF na żywo.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">⬇️ Pobierz na Windows (v3.6.0)</a>
+        <a class="btn btn-secondary" href="przeglad-programu/">🎬 Przegląd i wideo</a>
+        <a class="btn btn-secondary" href="szukaj/">📚 Przeszukaj bazę wiedzy</a>
+      </div>
+      <div class="trust-row">
+        <span>✓ 100% lokalna baza SQLite + DPAPI</span>
+        <span>✓ Wbudowany offline OCR (0 kredytów)</span>
+        <span>✓ Walidacja XSD FA(3) 1-0E</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <strong>Co potrafi Fakturnik v3.6.0:</strong>
+      <ul>
+        <li>PDF / skan / zdjęcie / Excel / HTML → gotowy XML FA(3)</li>
+        <li>Podgląd PDF na żywo z kodami QR KOD I i KOD II</li>
+        <li>Autoarchiwum _UPO.xml i _UPO.pdf w {NIP}/{RRRR-MM}/</li>
+        <li>Biała Lista VAT, kursy NBP, VIES oraz QR ZBP 2D</li>
+        <li>Eksport: Fakturownia, inFakt, InsERT .epp, Optima XML, JPK_FA</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="baza-wiedzy" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Baza wiedzy KSeF 2.0 i FA(3) — wybierz dział</h2>
+      <p>60 konkretnych poradników bez urzędniczego żargonu — od XML i certyfikatów po OCR i eksport.</p>
+    </div>
+    <div class="grid-3"><a class="card" style="display:block; text-decoration:none; color:inherit;" href="podstawy-fa3/"><span class="tag">6 poradników</span><h3>Podstawy KSeF i FA(3)</h3><p>Wszystko o strukturze XML FA(3) 1-0E, terminach KSeF 2.0, korektach KOR i wystawianiu e-faktur.</p></a><a class="card" style="display:block; text-decoration:none; color:inherit;" href="ocr-i-konwersja/"><span class="tag">6 poradników</span><h3>OCR, PDF i Excel → FA(3)</h3><p>Konwersja PDF, skanów, zdjęć z telefonu, Excela, CSV oraz faktur HTML/DOCX do KSeF.</p></a><a class="card" style="display:block; text-decoration:none; color:inherit;" href="offline-i-certyfikaty/"><span class="tag">6 poradników</span><h3>Offline24, Certyfikaty i QR</h3><p>Tryb offline24, kody QR KOD I i KOD II, certyfikaty .p12 Typ 1/2, Profil Zaufany i ZAW-FA.</p></a><a class="card" style="display:block; text-decoration:none; color:inherit;" href="podatki-i-walidacja/"><span class="tag">6 poradników</span><h3>Walidacja, Biała Lista i NBP</h3><p>Walidacja XSD FA(3), Biała Lista VAT, kursy NBP, Split Payment (MPP), GTU oraz VIES.</p></a><a class="card" style="display:block; text-decoration:none; color:inherit;" href="ksiegowosc-i-archiwum/"><span class="tag">6 poradników</span><h3>Księgowość, UPO i JPK</h3><p>Archiwum UPO, eksport do Fakturownia, inFakt, InsERT .epp, Comarch Optima, JPK_FA(4) i Elixir-0.</p></a><a class="card" style="display:block; text-decoration:none; color:inherit;" href="dla-ukraincow-w-polsce/"><span class="tag">6 poradników</span><h3>Biznes UA w Polsce (JDG / Sp. z o.o.)</h3><p>Praktyczne poradniki KSeF 2.0 po polsku i ukraińsku dla przedsiębiorców prowadzących JDG lub spółkę.</p></a><a class="card" style="display:block; text-decoration:none; color:inherit;" href="branze-i-scenariusze/"><span class="tag">12 poradników</span><h3>Branże i scenariusze specjalne</h3><p>KSeF dla IT B2B, e-commerce Allegro, budownictwa (MPP), transportu, zaliczek, marży i B2C.</p></a><a class="card" style="display:block; text-decoration:none; color:inherit;" href="praktyka-ksef-i-prawo/"><span class="tag">12 poradników</span><h3>Praktyka KSeF, błędy i bezpieczeństwo</h3><p>Pobieranie kosztów, limity 429, nota korygująca, anulowanie faktur, DPAPI i migracja bazy.</p></a></div>
+  </div>
+</section>
+
+<section id="funkcje" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Najpopularniejsze poradniki i instrukcje</h2>
+    </div>
+    <div class="grid-3"><article class="card"><span class="tag">Podstawy KSeF i FA(3)</span><h3><a href="podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/">Faktury KSeF FA(3) — kompletny przewodnik po strukturze 1-0E (2026)</a></h3><p>Czym jest struktura FA(3) 1-0E w KSeF 2.0? Poznaj główne sekcje XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) oraz szybki sposób na wystawianie e-faktur bez błędów.</p></article><article class="card"><span class="tag">Podstawy KSeF i FA(3)</span><h3><a href="podstawy-fa3/jak-wystawic-fakture-ksef-za-darmo/">Jak wystawić i wysłać fakturę do KSeF za darmo w 2026 roku</a></h3><p>Porównanie darmowych sposobów wysyłki faktur do KSeF: Aplikacja Podatnika MF vs lokalny program Fakturnik z OCR, archiwum UPO i PDF.</p></article><article class="card"><span class="tag">Podstawy KSeF i FA(3)</span><h3><a href="podstawy-fa3/obowiazkowy-ksef-2026-terminy-kogo-dotyczy/">Obowiązkowy KSeF 2026 — terminy wdrożenia i kogo dotyczy</a></h3><p>Harmonogram obowiązkowego KSeF w 2026 roku: duże firmy od lutego, pozostali przedsiębiorcy od kwietnia. Sprawdź wyjątki i jak przygotować firmę.</p></article><article class="card"><span class="tag">Podstawy KSeF i FA(3)</span><h3><a href="podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/">Pola obowiązkowe i opcjonalne w FA(3): P_1, P_1M, P_2, P_6, P_15</a></h3><p>Dokładna mapa najważniejszych pól faktury KSeF FA(3): data wystawienia P_1, miejsce P_1M, numer P_2, data sprzedaży P_6 i kwota brutto P_15.</p></article><article class="card"><span class="tag">Podstawy KSeF i FA(3)</span><h3><a href="podstawy-fa3/faktura-korygujaca-kor-ksef-stanprzed/">Faktura korygująca (KOR) w KSeF FA(3): tryb StanPrzed=1 i DaneFaKorygowanej</a></h3><p>Jak poprawnie wystawić fakturę korygującą w KSeF 2.0? Zasady podawania numeru KSeF faktury pierwotnej, PrzyczynaKorekty oraz wierszy StanPrzed=1.</p></article><article class="card"><span class="tag">Podstawy KSeF i FA(3)</span><h3><a href="podstawy-fa3/ksef-dla-zwolnionych-z-vat-jdg/">KSeF dla zwolnionych z VAT i małych JDG — jak wystawiać faktury bez VAT</a></h3><p>Prowadzisz JDG zwolnioną z VAT (art. 113)? Zobacz, jak poprawnie wypełnić P_19, podstawę prawną zwolnienia i stawkę zw w strukturze FA(3).</p></article><article class="card"><span class="tag">OCR, PDF i Excel → FA(3)</span><h3><a href="ocr-i-konwersja/pdf-do-ksef-xml-fa3-konwerter/">PDF do KSeF XML FA(3) — jak skonwertować fakturę bez przepisywania</a></h3><p>Wystawiasz faktury w Wordzie, Excelu lub innym programie i zapisujesz jako PDF? Zobacz, jak lokalny konwerter PDF → XML FA(3) w Fakturnik automatyzuje wysyłkę do KSeF.</p></article><article class="card"><span class="tag">OCR, PDF i Excel → FA(3)</span><h3><a href="ocr-i-konwersja/skan-i-zdjecie-faktury-ocr-ksef/">Skan i zdjęcie faktury z telefonu do KSeF — wbudowany offline OCR</a></h3><p>Jak działa offline OCR dla skanów PNG/JPG i krzywych zdjęć faktur? Automatyczne prostowanie (OpenCV deskew), polskie znaki i 0 kredytów AI.</p></article><article class="card"><span class="tag">OCR, PDF i Excel → FA(3)</span><h3><a href="ocr-i-konwersja/excel-csv-do-ksef-import-faktur/">Excel (XLSX) i CSV do KSeF — masowy import faktur z arkusza</a></h3><p>Prowadzisz zestawienie sprzedaży w Excelu lub pliku CSV (UTF-8 / CP1250)? Zobacz, jak zaimportować dziesiątki faktur do KSeF jednym kliknięciem.</p></article></div>
+  </div>
+</section>
+
+<section id="cennik" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Przejrzyste plany bez prowizji od faktury</h2>
+    </div>
+    <div class="grid-4">
+      <div class="card"><span class="tag">Free</span><h3>0 PLN</h3><p>Lokalne FA(3), nielimitowany offline OCR, środowisko Test/Demo KSeF oraz podstawowy eksport.</p></div>
+      <div class="card"><span class="tag">Start</span><h3>JDG</h3><p>Nielimitowana wysyłka produkcyjna dla 1 NIP, autoarchiwum UPO oraz szybki eksport.</p></div>
+      <div class="card"><span class="tag">Pro</span><h3>JDG / Sp. z o.o.</h3><p>Do 5 NIP, integracje API Fakturownia / inFakt, InsERT .epp, Optima XML, Elixir-0 i dostęp mobilny QR.</p></div>
+      <div class="card"><span class="tag">Biuro</span><h3>Biuro Rachunkowe</h3><p>Do 100 NIP, masowa synchronizacja sync-all, obsługa kosztów Mini-EOD i filtr NKUP.</p></div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../static/app.js" defer></script>
+</body>
+</html>

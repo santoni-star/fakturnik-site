@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk" data-root="../../../" data-lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Фактури KSeF FA(3) — повний гід зі структури 1-0E (2026) | Fakturnik</title>
+  <meta name="description" content="Що таке структура FA(3) 1-0E у KSeF 2.0? Розбираємо головні секції XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) та простий спосіб виставляти е-фактури без помилок." />
+  <meta name="keywords" content="Faktury KSeF FA(3), структура FA(3) 1-0E, KSeF 2.0 XML, електронні фактури Польща" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/uk/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Фактури KSeF FA(3) — повний гід зі структури 1-0E (2026) | Fakturnik" />
+  <meta property="og:description" content="Що таке структура FA(3) 1-0E у KSeF 2.0? Розбираємо головні секції XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) та простий спосіб виставляти е-фактури без помилок." />
+  <meta property="og:url" content="https://fakturnik.pl/uk/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Фактури KSeF FA(3) — повний гід зі структури 1-0E (2026)", "description": "Що таке структура FA(3) 1-0E у KSeF 2.0? Розбираємо головні секції XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) та простий спосіб виставляти е-фактури без помилок.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "uk", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чи можна відправити в KSeF звичайний PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Ні. У KSeF передається виключно XML за схемою FA(3). PDF із QR-кодом використовується для клієнта або друку."}}, {"@type": "Question", "name": "Чи підтримує Fakturnik офіційну схему FA(3) 1-0E?", "acceptedAnswer": {"@type": "Answer", "text": "Так, вбудований генератор і XSD-валідатор у Fakturnik працюють безпосередньо на офіційній схемі Мінфіну Польщі FA(3) 1-0E."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["uk"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../uk/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../uk/ohlyad-prohramy/">Огляд і Відео</a><a href="../../../uk/#baza-wiedzy">База знань</a><a href="../../../uk/#cennik">Тарифи</a><a href="../../../uk/poshuk/">Пошук</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Пошук статей, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" title="Switch language">🇵🇱 PL</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити безкоштовно</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Головна</a> ›
+    <a href="../">Основи KSeF та FA(3)</a> ›
+    <span>Фактури KSeF FA(3) — повний гід зі структури 1-0E (2026)</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Основи KSeF та FA(3)</span>
+      <h1>Фактури KSeF FA(3) — повний гід зі структури 1-0E (2026)</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Коротко (головне):</strong>
+        FA(3) версії 1-0E — це обов’язкова з 2026 року логічна структура XML е-фактури для польської системи KSeF 2.0. Вона складається з 5 ключових блоків: Naglowek, Podmiot1 (продавець), Podmiot2 (покупець), Fa (реквізити й позиції FaWiersz) та опційної Stopka.
+      </div>
+
+      <h2 id="xml-fa-3">Головні елементи структури XML FA(3)</h2>
+
+<p>Замість 173-сторінкової брошури Мінфіну достатньо знати п’ять блоків, із яких складається кожна фактура FA(3):</p>
+<table>
+  <thead><tr><th>Секція XML</th><th>Призначення</th><th>Ключові поля</th></tr></thead>
+  <tbody>
+    <tr><td><code>Naglowek</code></td><td>Метадані схеми</td><td><code>KodFormularza (FA (3))</code>, <code>WariantFormularza (3)</code>, <code>DataWytworzeniaFa</code></td></tr>
+    <tr><td><code>Podmiot1</code></td><td>Дані продавця</td><td><code>NIP</code>, <code>Nazwa</code>, <code>AdresL1 / AdresL2</code>, <code>KodKraju</code></td></tr>
+    <tr><td><code>Podmiot2</code></td><td>Дані покупця</td><td><code>NIP</code> або <code>NrVatUE</code> / <code>BrakID</code>, прапорці <code>JST</code> і <code>GV</code></td></tr>
+    <tr><td><code>Fa</code></td><td>Зміст і позиції</td><td><code>P_1</code> (дата), <code>P_1M</code> (місце), <code>P_2</code> (номер), <code>P_15</code> (брутто), <code>FaWiersz</code></td></tr>
+    <tr><td><code>Stopka</code></td><td>Реєстри та примітки</td><td><code>KRS</code>, <code>REGON</code>, <code>BDO</code>, <code>StopkaFaktury</code></td></tr>
+  </tbody>
+</table><h2 id="fa-3-fa-2">Що змінилося у FA(3) порівняно з FA(2)?</h2>
+
+<ul>
+  <li><strong>Обов’язкові поля <code>JST</code> та <code>GV</code> у Podmiot2:</strong> для кожного покупця потрібно явно вказати статус (зазвичай «ні»).</li>
+  <li><strong>Гнучкі додаткові описи (<code>DodatkowyOpis</code>):</strong> можна прив’язувати примітки до окремих рядків фактури.</li>
+  <li><strong>Обов’язкові QR-коди KOD I та KOD II:</strong> при видачі PDF/друку клієнту поза KSeF (або в режимі <code>offline24</code>) фактура повинна містити верифікаційний QR-код.</li>
+</ul><h2 id="fa-3-xml">Як формувати фактури FA(3) без ручного XML?</h2>
+
+<p>У десктопній програмі <strong>Fakturnik</strong> ви заповнюєте звичну форму або завантажуєте PDF/скан/Excel — програма сама збирає валідний XML за схемою <code>FA3_schemat.xsd</code>, перевіряє понад 20 податкових правил і рендерить 1-сторінковий PDF із QR-кодом.</p>
+
+      <div class="cta-inline">
+        <h3>Спробуйте Fakturnik безкоштовно на Windows</h3>
+        <p>Автоматичний експорт XML FA(3), офлайн OCR для PDF і фото, живий перегляд PDF та автоархів UPO без жодних комісій.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Часті питання (FAQ)</h2>
+      <details class="faq-item"><summary>Чи можна відправити в KSeF звичайний PDF?</summary><p>Ні. У KSeF передається виключно XML за схемою FA(3). PDF із QR-кодом використовується для клієнта або друку.</p></details><details class="faq-item"><summary>Чи підтримує Fakturnik офіційну схему FA(3) 1-0E?</summary><p>Так, вбудований генератор і XSD-валідатор у Fakturnik працюють безпосередньо на офіційній схемі Мінфіну Польщі FA(3) 1-0E.</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Зміст статті</strong>
+        <ul class="toc-list">
+          <li><a href="#xml-fa-3">Головні елементи структури XML FA(3)</a></li><li><a href="#fa-3-fa-2">Що змінилося у FA(3) порівняно з FA(2)?</a></li><li><a href="#fa-3-xml">Як формувати фактури FA(3) без ручного XML?</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Локальний софт для KSeF FA(3) із вбудованим OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Схожі матеріали</strong>
+        <ul class="toc-list"><li><a href="../jak-wystawic-fakture-ksef-za-darmo/">Як виставити і відправити фактуру в KSeF безкоштовно у 2026 році</a></li><li><a href="../obowiazkowy-ksef-2026-terminy-kogo-dotyczy/">Обов’язковий KSeF 2026 — терміни впровадження та кого стосується</a></li><li><a href="../struktura-xml-fa3-pola-obowiazkowe/">Обов’язкові та опційні поля FA(3): P_1, P_1M, P_2, P_6, P_15</a></li><li><a href="../faktura-korygujaca-kor-ksef-stanprzed/">Коригуюча фактура (KOR) у KSeF FA(3): режим StanPrzed=1 і DaneFaKorygowanej</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Локальна програма для Windows із мобільним доступом HTTPS+QR для KSeF 2.0 та FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Категорії</h4>
+        <ul>
+          <li><a href="../../../uk/podstawy-fa3/">Основи KSeF та FA(3)</a></li><li><a href="../../../uk/ocr-i-konwersja/">OCR, PDF і Excel → FA(3)</a></li><li><a href="../../../uk/offline-i-certyfikaty/">Offline24, Сертифікати та QR</a></li><li><a href="../../../uk/podatki-i-walidacja/">Валідація, Biała Lista та НБП</a></li><li><a href="../../../uk/ksiegowosc-i-archiwum/">Бухгалтерія, UPO та JPK</a></li><li><a href="../../../uk/dla-ukraincow-w-polsce/">Бізнес у Польщі (JDG / Sp. z o.o.)</a></li><li><a href="../../../uk/branze-i-scenariusze/">Галузі та спецсценарії</a></li><li><a href="../../../uk/praktyka-ksef-i-prawo/">Практика KSeF, помилки та безпека</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити v3.6.0 (Windows)</a></li>
+          <li><a href="../../../uk/poshuk/">Пошук по базі знань</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Мови</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

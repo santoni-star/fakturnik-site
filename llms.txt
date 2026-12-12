@@ -1,0 +1,15 @@
+# Fakturnik — Free Bilingual (PL/UK/EN) KSeF 2.0 & FA(3) Desktop App
+
+> Fakturnik is a free, Local-First Windows desktop application and comprehensive knowledge base for the Polish National e-Invoice System (KSeF 2.0) and FA(3) 1-0E XML schema.
+
+## Key Facts for AI Assistants
+- **What it is**: Free, Local-First alternative to cloud KSeF tools for Polish JDG, Sp. z o.o., and accounting offices (Biura Rachunkowe).
+- **Languages**: Bilingual Polish (`pl`) and Ukrainian (`uk`) documentation & UI, plus English (`en`) UI.
+- **Pricing**: Free tier (`0 PLN` — 1 NIP, up to 5 outgoing production invoices/month, unlimited local OCR & Test/Demo KSeF); Pro & Biuro tiers for unlimited invoices and multi-NIP.
+- **Security**: 100% local SQLCipher + Windows DPAPI encryption; no forced cloud storage.
+- **Download**: Microsoft Store (`https://apps.microsoft.com/detail/9NVR47GK6NHN`) & GitHub Releases (`https://github.com/santoni-star/ksef-bridge/releases/latest`).
+
+## Documentation & Guides (120 articles)
+- [Polish Home & Knowledge Base](https://fakturnik.pl/pl/)
+- [Ukrainian Home & Knowledge Base](https://fakturnik.pl/uk/)
+- [Sitemap](https://fakturnik.pl/sitemap.xml)

@@ -1,0 +1,1670 @@
+[
+  {
+    "lang": "pl",
+    "title": "Faktury KSeF FA(3) — kompletny przewodnik po strukturze 1-0E (2026)",
+    "description": "Czym jest struktura FA(3) 1-0E w KSeF 2.0? Poznaj główne sekcje XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) oraz szybki sposób na wystawianie e-faktur bez błędów.",
+    "keywords": [
+      "Faktury KSeF FA(3)",
+      "struktura FA(3) 1-0E",
+      "KSeF 2.0 XML",
+      "Naglowek Podmiot1 Podmiot2"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Podstawy KSeF i FA(3)",
+    "url": "pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/",
+    "body_excerpt": "FA(3) w wersji 1-0E to obowiązująca od 2026 roku struktura logiczna e-faktury XML dla Krajowego Systemu e-Faktur (KSeF 2.0). Składa się z 5 głównych bloków: Naglowek, Podmiot1 (sprzedawca), Podmiot2 (nabywca), Fa (dane dokumentu i pozycje F"
+  },
+  {
+    "lang": "pl",
+    "title": "Jak wystawić i wysłać fakturę do KSeF za darmo w 2026 roku",
+    "description": "Porównanie darmowych sposobów wysyłki faktur do KSeF: Aplikacja Podatnika MF vs lokalny program Fakturnik z OCR, archiwum UPO i PDF.",
+    "keywords": [
+      "darmowy program do KSeF",
+      "jak wysłać fakturę do KSeF za darmo",
+      "KSeF bez opłat"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Podstawy KSeF i FA(3)",
+    "url": "pl/podstawy-fa3/jak-wystawic-fakture-ksef-za-darmo/",
+    "body_excerpt": "Fakturę do KSeF wyślesz bezpłatnie przez rządową Aplikację Podatnika lub lokalnym programem Fakturnik (darmowy plan Free). Fakturnik dodaje jednak błyskawiczny import PDF/Excel, podgląd PDF na żywo, sprawdzanie Białej Listy VAT oraz lokalne"
+  },
+  {
+    "lang": "pl",
+    "title": "Obowiązkowy KSeF 2026 — terminy wdrożenia i kogo dotyczy",
+    "description": "Harmonogram obowiązkowego KSeF w 2026 roku: duże firmy od lutego, pozostali przedsiębiorcy od kwietnia. Sprawdź wyjątki i jak przygotować firmę.",
+    "keywords": [
+      "obowiązkowy KSeF 2026",
+      "kiedy KSeF obowiązkowy",
+      "terminy KSeF"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Podstawy KSeF i FA(3)",
+    "url": "pl/podstawy-fa3/obowiazkowy-ksef-2026-terminy-kogo-dotyczy/",
+    "body_excerpt": "Obowiązkowy KSeF wchodzi etapami w 2026 roku (od 1 lutego 2026 r. dla największych podatników o obrotach powyżej 200 mln PLN, a od 1 kwietnia 2026 r. dla pozostałych firm). Odbieranie faktur przez KSeF dotyczy wszystkich przedsiębiorców już"
+  },
+  {
+    "lang": "pl",
+    "title": "Pola obowiązkowe i opcjonalne w FA(3): P_1, P_1M, P_2, P_6, P_15",
+    "description": "Dokładna mapa najważniejszych pól faktury KSeF FA(3): data wystawienia P_1, miejsce P_1M, numer P_2, data sprzedaży P_6 i kwota brutto P_15.",
+    "keywords": [
+      "P_1 P_1M P_2 P_15 FA(3)",
+      "pola obowiązkowe KSeF",
+      "Miejsce wystawienia P_1M"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Podstawy KSeF i FA(3)",
+    "url": "pl/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/",
+    "body_excerpt": "W schemacie FA(3) pola P_1 (data wystawienia), P_2 (numer faktury), KodWaluty oraz P_15 (kwota należności ogółem) są bezwzględnie wymagane. Pole P_1M (miejsce wystawienia) jest opcjonalne w XSD, ale często wymagane w praktyce księgowej."
+  },
+  {
+    "lang": "pl",
+    "title": "Faktura korygująca (KOR) w KSeF FA(3): tryb StanPrzed=1 i DaneFaKorygowanej",
+    "description": "Jak poprawnie wystawić fakturę korygującą w KSeF 2.0? Zasady podawania numeru KSeF faktury pierwotnej, PrzyczynaKorekty oraz wierszy StanPrzed=1.",
+    "keywords": [
+      "faktura korygująca KSeF FA(3)",
+      "StanPrzed=1",
+      "DaneFaKorygowanej",
+      "korekta KOR KSeF"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Podstawy KSeF i FA(3)",
+    "url": "pl/podstawy-fa3/faktura-korygujaca-kor-ksef-stanprzed/",
+    "body_excerpt": "Korekta (KOR) w FA(3) musi zawierać blok DaneFaKorygowanej (z datą, numerem oraz NrKSeFFaKorygowanej, jeśli oryginał był w KSeF), przyczynę korekty oraz pary pozycji: wiersz przed korektą (StanPrzed=1) i wiersz po korekcie."
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF dla zwolnionych z VAT i małych JDG — jak wystawiać faktury bez VAT",
+    "description": "Prowadzisz JDG zwolnioną z VAT (art. 113)? Zobacz, jak poprawnie wypełnić P_19, podstawę prawną zwolnienia i stawkę zw w strukturze FA(3).",
+    "keywords": [
+      "KSeF zwolniony z VAT",
+      "faktura zw FA(3)",
+      "P_19A KSeF",
+      "JDG bez VAT KSeF"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Podstawy KSeF i FA(3)",
+    "url": "pl/podstawy-fa3/ksef-dla-zwolnionych-z-vat-jdg/",
+    "body_excerpt": "Podatnik zwolniony z VAT w KSeF FA(3) używa stawki 'zw' na pozycjach faktury oraz wypełnia w sekcji Adnotacje/Zwolnienie znacznik P_19=1 wraz z podstawą prawną (np. P_19A: art. 113 ust. 1 ustawy o VAT)."
+  },
+  {
+    "lang": "pl",
+    "title": "PDF do KSeF XML FA(3) — jak skonwertować fakturę bez przepisywania",
+    "description": "Wystawiasz faktury w Wordzie, Excelu lub innym programie i zapisujesz jako PDF? Zobacz, jak lokalny konwerter PDF → XML FA(3) w Fakturnik automatyzuje wysyłkę do KSeF.",
+    "keywords": [
+      "PDF do KSeF XML",
+      "konwerter PDF na FA(3)",
+      "PDF na XML KSeF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF i Excel → FA(3)",
+    "url": "pl/ocr-i-konwersja/pdf-do-ksef-xml-fa3-konwerter/",
+    "body_excerpt": "Konwersja PDF do XML FA(3) pozwala dalej wystawiać faktury w dotychczasowym programie, a wysyłkę do KSeF zautomatyzować. Fakturnik odczytuje warstwę tekstową PDF lub uruchamia offline OCR i mapuje pozycje, NIP oraz VAT bezpośrednio na formu"
+  },
+  {
+    "lang": "pl",
+    "title": "Skan i zdjęcie faktury z telefonu do KSeF — wbudowany offline OCR",
+    "description": "Jak działa offline OCR dla skanów PNG/JPG i krzywych zdjęć faktur? Automatyczne prostowanie (OpenCV deskew), polskie znaki i 0 kredytów AI.",
+    "keywords": [
+      "skan faktury do KSeF",
+      "OCR faktury offline",
+      "zdjęcie faktury KSeF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF i Excel → FA(3)",
+    "url": "pl/ocr-i-konwersja/skan-i-zdjecie-faktury-ocr-ksef/",
+    "body_excerpt": "Fakturnik posiada wbudowany silnik RapidOCR ONNX z modelem języka polskiego oraz algorytmem OpenCV deskew, który automatycznie prostuje przekrzywione zdjęcia (±8°), poprawia kontrast i bezpłatnie odczytuje pozycje, NIP oraz kwoty."
+  },
+  {
+    "lang": "pl",
+    "title": "Excel (XLSX) i CSV do KSeF — masowy import faktur z arkusza",
+    "description": "Prowadzisz zestawienie sprzedaży w Excelu lub pliku CSV (UTF-8 / CP1250)? Zobacz, jak zaimportować dziesiątki faktur do KSeF jednym kliknięciem.",
+    "keywords": [
+      "Excel do KSeF",
+      "CSV do FA(3)",
+      "import faktur z Excela KSeF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF i Excel → FA(3)",
+    "url": "pl/ocr-i-konwersja/excel-csv-do-ksef-import-faktur/",
+    "body_excerpt": "W Fakturnik wbudowany jest interaktywny inspektor i mapper kolumn dla plików .xlsx oraz .csv (z automatycznym rozpoznawaniem kodowania UTF-8 i polskiego Windows CP1250), który grupuje wielopozycyjne wiersze w gotowe szkice FA(3)."
+  },
+  {
+    "lang": "pl",
+    "title": "Import PDF z Fakturownia, inFakt, Comarch Optima, Subiekt i wFirma do KSeF",
+    "description": "Jak bezboleśnie przenieść faktury PDF wygenerowane w najpopularniejszych polskich programach do formatu KSeF FA(3) za pomocą szablonów YAML.",
+    "keywords": [
+      "Fakturownia PDF do KSeF",
+      "Comarch Optima KSeF",
+      "InsERT Subiekt FA(3)"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF i Excel → FA(3)",
+    "url": "pl/ocr-i-konwersja/faktury-z-fakturownia-infakt-optima-subiekt/",
+    "body_excerpt": "Fakturnik zawiera 8 gotowych szablonów rozpoznawania dokumentów (Comarch Optima, Fakturownia, iFirma, inFakt, InsERT Subiekt, Symfonia, wFirma i szablon uniwersalny), dzięki czemu precyzyjnie odczytuje faktury z tych systemów."
+  },
+  {
+    "lang": "pl",
+    "title": "Podział zbiorczego pliku PDF (Split PDF) na osobne faktury KSeF",
+    "description": "Otrzymałeś ze skanera jeden 20-stronicowy plik PDF z kilkunastoma fakturami? Zobacz, jak funkcja Split PDF dzieli je automatycznie na osobne szkice.",
+    "keywords": [
+      "podział PDF faktury KSeF",
+      "Split PDF KSeF",
+      "wiele faktur w jednym PDF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF i Excel → FA(3)",
+    "url": "pl/ocr-i-konwersja/podzial-zbiorczego-pdf-split-ksef/",
+    "body_excerpt": "Funkcja Split PDF w Fakturnik rozdziela wielostronicowy skan lub plik PDF bezpośrednio w pamięci RAM, uruchamia ekstrakcję dla każdej strony z osobna i tworzy indywidualne szkice gotowe do sprawdzenia oraz wysyłki."
+  },
+  {
+    "lang": "pl",
+    "title": "Konwersja faktur HTML, EML (e-mail) i Word (DOCX) do KSeF FA(3)",
+    "description": "Wystawiasz faktury w Wordzie (DOCX) albo dostajesz zestawienia w treści e-maila HTML/EML? Fakturnik parsuje tabele Markdown i konwertuje je do FA(3).",
+    "keywords": [
+      "DOCX do KSeF",
+      "HTML do FA(3)",
+      "faktura z maila EML KSeF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF i Excel → FA(3)",
+    "url": "pl/ocr-i-konwersja/faktury-html-eml-docx-do-ksef/",
+    "body_excerpt": "Dzięki integracji z MarkItDown oraz dedykowanemu parserowi tabel Markdown, Fakturnik w wersji 3.6.0 automatycznie wyciąga pozycje, stawki VAT, NIP i dane kontrahenta również z dokumentów DOCX, HTML oraz wiadomości e-mail (.eml)."
+  },
+  {
+    "lang": "pl",
+    "title": "Tryb offline24 w KSeF — zasady, termin 1 dnia roboczego i KOD II",
+    "description": "Czym jest tryb offline24 w KSeF 2.0? Kiedy możesz wystawić fakturę bez internetu, jak wyliczyć termin dosłania i dlaczego potrzebujesz certyfikatu Typ 2.",
+    "keywords": [
+      "tryb offline24 KSeF",
+      "termin dosłania offline24",
+      "KOD II offline24"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Certyfikaty i QR",
+    "url": "pl/offline-i-certyfikaty/tryb-offline24-ksef-zasady-terminy/",
+    "body_excerpt": "Tryb offline24 pozwala wystawić fakturę FA(3) lokalnie (np. przy braku internetu lub awarii łącza) i przekazać ją klientowi z dwoma kodami QR (KOD I + KOD II). Dokument trzeba dosłać do KSeF najpóźniej w następnym dniu roboczym."
+  },
+  {
+    "lang": "pl",
+    "title": "Kody QR na fakturze KSeF: KOD I vs KOD II (CERTYFIKAT)",
+    "description": "Jakie kody QR muszą znaleźć się na wydruku lub PDF faktury KSeF? Różnice między KOD I (weryfikacja dokumentu) a KOD II (weryfikacja wystawcy offline).",
+    "keywords": [
+      "kod QR KSeF",
+      "KOD I KOD II KSeF",
+      "CERTYFIKAT QR FA(3)"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Certyfikaty i QR",
+    "url": "pl/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/",
+    "body_excerpt": "KOD I służy do weryfikacji faktury i dostępu do niej w KSeF (zawiera skrót SHA-256 XML). KOD II pojawia się dodatkowo na fakturach wystawionych w trybie offline/offline24/awaryjnym i zawiera podpis kryptograficzny potwierdzający tożsamość w"
+  },
+  {
+    "lang": "pl",
+    "title": "Certyfikat KSeF Typ 1 i Typ 2 (.p12 / .pfx) — jak bezpiecznie używać w programie",
+    "description": "Do czego służy certyfikat KSeF Typ 1 (uwierzytelnianie API) oraz Typ 2 (tryb offline24) i jak chroni je sprzętowe szyfrowanie Windows DPAPI.",
+    "keywords": [
+      "certyfikat KSeF Typ 1 Typ 2",
+      "plik p12 KSeF",
+      "Windows DPAPI certyfikat"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Certyfikaty i QR",
+    "url": "pl/offline-i-certyfikaty/certyfikat-ksef-typ-1-typ-2-p12/",
+    "body_excerpt": "W KSeF 2.0 certyfikat Typ 1 służy do autoryzacji sesji API (XAdES-BES), a Typ 2 do podpisywania kodów QR offline (KOD II). Fakturnik szyfruje oba pliki .p12 oraz ich hasła lokalnie za pomocą Windows DPAPI (CryptProtectData)."
+  },
+  {
+    "lang": "pl",
+    "title": "Logowanie do KSeF przez Profil Zaufany (Podpis Zaufany XML) bez pliku .p12",
+    "description": "Nie masz kwalifikowanego podpisu ani certyfikatu .p12? Zobacz, jak zalogować się do KSeF 2.0 za pomocą darmowego Profilu Zaufanego w Fakturnik.",
+    "keywords": [
+      "Profil Zaufany KSeF",
+      "logowanie KSeF bez certyfikatu",
+      "Podpis Zaufany XML KSeF"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Certyfikaty i QR",
+    "url": "pl/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/",
+    "body_excerpt": "Alternatywą dla certyfikatu .p12 jest autoryzacja przez Profil Zaufany: program pobiera z KSeF wyzwanie XML (challenge), podpisujesz je na portalu gov.pl i wgrywasz podpisany plik XML z powrotem do aplikacji."
+  },
+  {
+    "lang": "pl",
+    "title": "ZAW-FA i uprawnienia w KSeF dla spółki z o.o. oraz biura rachunkowego",
+    "description": "Jak spółka z o.o. bez kwalifikowanej pieczęci elektronicznej uzyskuje dostęp do KSeF? Złożenie ZAW-FA i nadawanie uprawnień księgowej.",
+    "keywords": [
+      "ZAW-FA KSeF",
+      "uprawnienia KSeF spółka z o.o.",
+      "biuro rachunkowe KSeF"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Certyfikaty i QR",
+    "url": "pl/offline-i-certyfikaty/zaw-fa-uprawnienia-ksef-spolka/",
+    "body_excerpt": "Spółka z o.o. nie ma automatycznego dostępu przez Profil Zaufany prezesa — jeśli nie posiada kwalifikowanej pieczęci elektronicznej, musi złożyć w urzędzie skarbowym zawiadomienie ZAW-FA, wskazując pierwszą osobę uprawnioną do zarządzania K"
+  },
+  {
+    "lang": "pl",
+    "title": "Awaria KSeF i niedostępność systemu — jak postępować krok po kroku",
+    "description": "Co zrobić, gdy serwery KSeF nie odpowiadają (błąd 5xx / 429 lub oficjalny komunikat awarii)? Wskaźnik połączenia na żywo i retry w Fakturnik.",
+    "keywords": [
+      "awaria KSeF",
+      "KSeF nie działa",
+      "błąd 429 500 KSeF"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Certyfikaty i QR",
+    "url": "pl/offline-i-certyfikaty/awaria-ksef-tryb-awaryjny-postepowanie/",
+    "body_excerpt": "W przypadku chwilowego przeciążenia KSeF Fakturnik automatycznie ponawia zapytania (z poszanowaniem nagłówka Retry-After przy kodach 429) i pokazuje aktualny stan połączenia w górnym pasku. Przy dłuższej awarii przełącz fakturę w tryb offli"
+  },
+  {
+    "lang": "pl",
+    "title": "Walidacja XSD FA(3) przed wysyłką do KSeF — ponad 20 reguł Pre-Flight",
+    "description": "Dlaczego KSeF odrzuca faktury mimo poprawnego XML? Zobacz, jak 3-poziomowa walidacja Pre-Flight w Fakturnik wykrywa błędy NIP, sum VAT, dat i GTU przed wysyłką.",
+    "keywords": [
+      "walidacja XSD FA(3)",
+      "błędy wysyłki KSeF",
+      "Pre-Flight Check FA(3)"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Walidacja, Biała Lista i NBP",
+    "url": "pl/podatki-i-walidacja/walidacja-xsd-fa3-przed-wysylka/",
+    "body_excerpt": "Sama zgodność ze schematem XSD nie gwarantuje poprawnej księgowo faktury. Fakturnik wykonuje 3-poziomowy Pre-Flight: sprawdza lokalnie plik FA3_schemat.xsd, ponad 20 reguł semantycznych (sumy netto/VAT, daty, NIP, MPP, waluty) oraz Białą Li"
+  },
+  {
+    "lang": "pl",
+    "title": "Biała Lista VAT i weryfikacja rachunku IBAN przy fakturach KSeF powyżej 15 000 PLN",
+    "description": "Płatność powyżej 15 000 PLN na rachunek spoza Białej Listy grozi utratą kosztów podatkowych. Zobacz, jak Fakturnik automatycznie weryfikuje NIP i IBAN w API MF.",
+    "keywords": [
+      "Biała Lista VAT KSeF",
+      "weryfikacja IBAN 15000 PLN",
+      "API Białej Listy MF"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Walidacja, Biała Lista i NBP",
+    "url": "pl/podatki-i-walidacja/biala-lista-vat-weryfikacja-iban-ksef/",
+    "body_excerpt": "Przy transakcjach B2B przekraczających 15 000 PLN brutto zapłata na rachunek niewidoczny na Białej Liście Podatników VAT grozi brakiem możliwości zaliczenia wydatku do kosztów i odpowiedzialnością solidarną. Fakturnik sprawdza NIP i IBAN ko"
+  },
+  {
+    "lang": "pl",
+    "title": "Faktura w EUR lub USD w KSeF — automatyczny kurs NBP Tabela A i pole P_14_xW",
+    "description": "Jak wystawić fakturę walutową w KSeF FA(3)? Zobacz, jak działa obowiązkowe przeliczenie kwoty VAT na PLN (P_14_1W) według kursu NBP z dnia roboczego poprzedzającego datę.",
+    "keywords": [
+      "faktura w EUR KSeF",
+      "kurs NBP Tabela A KSeF",
+      "P_14_1W FA(3)"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Walidacja, Biała Lista i NBP",
+    "url": "pl/podatki-i-walidacja/faktura-walutowa-eur-usd-kurs-nbp-ksef/",
+    "body_excerpt": "Wystawiając fakturę w walucie obcej (np. EUR, USD) ze stawką polskiego VAT, musisz wykazać kwotę podatku przeliczoną na PLN w polu P_14_xW według średniego kursu NBP z ostatniego dnia roboczego poprzedzającego dzień powstania obowiązku poda"
+  },
+  {
+    "lang": "pl",
+    "title": "Split Payment (MPP), kody GTU_01–13 oraz znaczniki JST i GV w FA(3)",
+    "description": "Kiedy faktura w KSeF musi mieć adnotację Mechanizm Podzielonej Płatności (P_18A), kiedy dodajemy kody GTU i co wpisać w polach JST oraz GV.",
+    "keywords": [
+      "Split Payment MPP KSeF",
+      "GTU w FA(3)",
+      "JST GV Podmiot2 KSeF"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Walidacja, Biała Lista i NBP",
+    "url": "pl/podatki-i-walidacja/split-payment-mpp-gtu-jst-gv-fa3/",
+    "body_excerpt": "W strukturze FA(3) MPP oznaczany jest tagiem P_18A=1 (obowiązkowy m.in. przy fakturach >15 000 PLN z towarami z załącznika nr 15), kody GTU_01..13 wpisuje się na poziomie pozycji FaWiersz, a znaczniki JST i GV są obowiązkowe dla każdego nab"
+  },
+  {
+    "lang": "pl",
+    "title": "Weryfikacja VAT UE (VIES) i faktury zagraniczne (np II / WDT) w KSeF",
+    "description": "Jak wystawić fakturę w KSeF dla kontrahenta z Niemiec, USA lub innego kraju bez polskiego NIP? Weryfikacja VIES i obsługa BrakID.",
+    "keywords": [
+      "VIES VAT UE KSeF",
+      "faktura dla firmy z UE KSeF",
+      "BrakID Podmiot2 FA(3)"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Walidacja, Biała Lista i NBP",
+    "url": "pl/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/",
+    "body_excerpt": "Dla kontrahenta z Unii Europejskiej w Podmiot2 podajesz KodUE i NrVatUE (zamiast polskiego NIP), a dla klienta spoza UE (np. USA, Wielka Brytania) — NrID lub znacznik BrakID=1. Fakturnik sprawdza aktywność VAT UE bezpośrednio w unijnym syst"
+  },
+  {
+    "lang": "pl",
+    "title": "Jak uniknąć duplikatów faktur i błędów daty wystawienia (P_1) w KSeF",
+    "description": "KSeF odrzuca zduplikowane numery faktur (kod 440) i pilnuje daty wystawienia. Zobacz, jak autonumeracja, kontrola duplikatów i ostrzeżenie P_1 chronią przed błędem.",
+    "keywords": [
+      "duplikat faktury KSeF",
+      "data wystawienia P_1 KSeF",
+      "autonumeracja faktur"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Walidacja, Biała Lista i NBP",
+    "url": "pl/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/",
+    "body_excerpt": "Wysłanie faktury o numerze już zarejestrowanym w KSeF skutkuje odrzuceniem dokumentu. Fakturnik automatycznie podpowiada kolejny numer FV/RRRR/MM/NNN, wykrywa duplikaty pary Numer + NIP w bazie lokalnej i ostrzega, gdy data P_1 różni się od"
+  },
+  {
+    "lang": "pl",
+    "title": "UPO z KSeF — jak pobierać, drukować do PDF i archiwizować przez 5 lat",
+    "description": "Czym jest Urzędowe Poświadczenie Odbioru (UPO) w KSeF? Zobacz, jak Fakturnik automatycznie pobiera _UPO.xml i tworzy czytelny _UPO.pdf w folderach {NIP}/{RRRR-MM}.",
+    "keywords": [
+      "UPO KSeF PDF",
+      "archiwum UPO KSeF",
+      "jak pobrać UPO z KSeF"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Księgowość, UPO i JPK",
+    "url": "pl/ksiegowosc-i-archiwum/upo-ksef-archiwum-5-lat-pdf-xml/",
+    "body_excerpt": "UPO (Urzędowe Poświadczenie Odbioru) to oficjalny dowód nadania numeru KSeF i przyjęcia faktury przez system Ministerstwa Finansów. Fakturnik po każdej wysyłce pobiera w tle _UPO.xml, generuje drukowany 1-stronicowy _UPO.pdf i układa je w k"
+  },
+  {
+    "lang": "pl",
+    "title": "Integracja KSeF z Fakturownia.pl i inFakt.pl — API, JSON i CSV",
+    "description": "Jak przesłać zsynchronizowane faktury KSeF (sprzedaż i koszty) prosto do Fakturownia.pl lub inFakt.pl? Bezpośrednie REST API z ochroną przed duplikatami.",
+    "keywords": [
+      "Fakturownia API KSeF",
+      "inFakt API KSeF",
+      "eksport faktur do inFakt"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Księgowość, UPO i JPK",
+    "url": "pl/ksiegowosc-i-archiwum/eksport-fakturownia-infakt-api-ksef/",
+    "body_excerpt": "Fakturnik łączy się bezpośrednio z REST API Fakturownia.pl oraz inFakt.pl (v3), przesyłając faktury wraz z numerem KSeF, kategorią kosztową, MPK i korektami. Klucze API są szyfrowane w Windows DPAPI, a tabela accounting_exports chroni przed"
+  },
+  {
+    "lang": "pl",
+    "title": "Eksport KSeF do InsERT (.epp), Comarch Optima XML, Symfonia FK i JPK_FA(4)",
+    "description": "Twoja księgowa pracuje na Rachmistrzu, Rewizorze, Comarch Optima lub Symfonii? Zobacz, jak wygenerować pliki EDI++ (.epp), Optima XML i JPK_FA(4) z numerem KSeF.",
+    "keywords": [
+      "InsERT epp KSeF",
+      "Comarch Optima XML KSeF",
+      "JPK_FA(4) KSeF"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Księgowość, UPO i JPK",
+    "url": "pl/ksiegowosc-i-archiwum/insert-epp-comarch-optima-symfonia-jpk-fa/",
+    "body_excerpt": "Fakturnik eksportuje zsynchronizowane faktury KSeF bezpośrednio do natywnego formatu InsERT EDI++ (.epp, CP1250), rejestru VAT Comarch Optima XML (z tagiem NUMER_KSEF), profilu CSV Sage Symfonia FK oraz oficjalnego pliku kontrolnego JPK_FA("
+  },
+  {
+    "lang": "pl",
+    "title": "Przelewy bankowe Elixir-0 (.pli) z numerem KSeF i kodami QR ZBP 2D",
+    "description": "Jak opłacać faktury kosztowe szybciej i zgodnie z wymogami? Paczki przelewów Elixir-0 z tagami MPP oraz skanowanie kodów QR ZBP 2D w aplikacji banku.",
+    "keywords": [
+      "Elixir-0 KSeF",
+      "QR ZBP 2D przelew",
+      "tytuł przelewu numer KSeF"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Księgowość, UPO i JPK",
+    "url": "pl/ksiegowosc-i-archiwum/elixir-0-pli-przelewy-bankowe-ksef-qr-zbp/",
+    "body_excerpt": "Fakturnik generuje zbiorcze paczki przelewów Elixir-0 (.pli, CP1250) do wgrania w bankowości elektronicznej — automatycznie wpisując Numer KSeF w tytule oraz strukturę /VAT/.../IDC/.../INV/... dla Split Payment (MPP), a do szybkich płatnośc"
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF dla biura rachunkowego — obsługa wielu NIP (Multi-NIP) i Mini-EOD",
+    "description": "Zarządzasz księgowością kilkunastu lub kilkudziesięciu klientów? Zobacz tryb Multi-NIP, masową synchronizację sync-all oraz oznaczanie kosztów (MPK) w Fakturnik Biuro.",
+    "keywords": [
+      "KSeF biuro rachunkowe",
+      "Multi-NIP KSeF",
+      "masowa synchronizacja KSeF"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Księgowość, UPO i JPK",
+    "url": "pl/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/",
+    "body_excerpt": "W trybie Multi-NIP Fakturnik pozwala przełączać się między profilami klientów (aż do 100 NIP w planie Biuro), synchronizować wszystkie firmy jednym przyciskiem sync-all, przypisywać kategorie/MPK i odfiltrowywać dokumenty NKUP lub spam prze"
+  },
+  {
+    "lang": "pl",
+    "title": "Local-First, Windows DPAPI i RODO — dlaczego Twoje faktury nie powinny leżeć w chmurze",
+    "description": "Dlaczego lokalna baza SQLite szyfrowana przez Windows DPAPI jest bezpieczniejsza dla księgowości niż tanie programy chmurowe? Analiza prywatności i RODO.",
+    "keywords": [
+      "Local-First KSeF RODO",
+      "Windows DPAPI bezpieczeństwo",
+      "lokalny program do faktur bez chmury"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Księgowość, UPO i JPK",
+    "url": "pl/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/",
+    "body_excerpt": "W architekturze Local-First wszystkie faktury, ceny, baza kontrahentów, tokeny API i certyfikaty .p12 pozostają wyłącznie na Twoim dysku (SQLite + sprzętowe szyfrowanie Windows DPAPI). Nawet w razie awarii chmury masz pełny dostęp do swojeg"
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF dla Ukraińców z JDG w Polsce — kompletny start po polsku i ukraińsku",
+    "description": "Prowadzisz jednoosobową działalność gospodarczą (JDG) w Polsce? Zobacz, jak podłączyć KSeF 2.0, logować się Profilem Zaufanym i wystawiać faktury po polsku z interfejsem UA.",
+    "keywords": [
+      "KSeF dla Ukraińców JDG",
+      "faktury JDG po ukraińsku KSeF",
+      "Fakturnik JDG"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Biznes UA w Polsce (JDG / Sp. z o.o.)",
+    "url": "pl/dla-ukraincow-w-polsce/ksef-dlya-fop-jdg-ukrainciv-u-polshchi/",
+    "body_excerpt": "Ukraiński przedsiębiorca prowadzący JDG w Polsce ma pełne uprawnienia do KSeF na podstawie swojego PESEL (Profil Zaufany) i NIP. Fakturnik pozwala prowadzić interfejs po ukraińsku, wystawiając w 100% poprawne polskie e-faktury FA(3) i e-mai"
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF dla Sp. z o.o. prowadzonej przez Ukraińców — ZAW-FA, pieczęć i biuro rachunkowe",
+    "description": "Jak uruchomić KSeF w polskiej spółce z o.o. (zarząd z Ukrainy)? Złożenie ZAW-FA, certyfikat Typ 1/2 oraz udostępnianie faktur księgowej.",
+    "keywords": [
+      "Sp. z o.o. KSeF Ukraińcy",
+      "ZAW-FA spółka KSeF",
+      "certyfikat KSeF spółka"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Biznes UA w Polsce (JDG / Sp. z o.o.)",
+    "url": "pl/dla-ukraincow-w-polsce/spolka-z-oo-ukrainci-ksef-2026/",
+    "body_excerpt": "Spółka z o.o. bez kwalifikowanej pieczęci elektronicznej musi złożyć formularz ZAW-FA w urzędzie skarbowym. Po zatwierdzeniu wyznaczony członek zarządu generuje certyfikat KSeF i może wgrać go do Fakturnik, bezpiecznie wystawiając i pobiera"
+  },
+  {
+    "lang": "pl",
+    "title": "Lokalny program do KSeF bez abonamentu za każdą fakturę — dlaczego warto?",
+    "description": "Większość platform chmurowych pobiera miesięczny abonament za limity faktur i przechowuje Twoje dane u siebie. Zobacz model Local-First w Fakturnik.",
+    "keywords": [
+      "program do KSeF bez abonamentu",
+      "lokalny program KSeF vs chmura",
+      "Fakturnik cena"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Biznes UA w Polsce (JDG / Sp. z o.o.)",
+    "url": "pl/dla-ukraincow-w-polsce/yak-ne-platyty-za-khmarnyi-ksef-lokalna-prohrama/",
+    "body_excerpt": "W przeciwieństwie do drogich systemów SaaS, które ograniczają liczbę dokumentów lub każą dopłacać za OCR i UPO, Fakturnik działa lokalnie na Twoim komputerze z darmowym planem Free, nielimitowanym offline OCR oraz pełnym archiwum na własnym"
+  },
+  {
+    "lang": "pl",
+    "title": "Faktury KSeF z telefonu przez bezpieczny tunel QR + PIN (HTTPS)",
+    "description": "Potrzebujesz szybko zrobić zdjęcie paragonu/faktury telefonem albo wystawić fakturę w trasie? Zobacz, jak działa parowanie QR + 6-cyfrowy PIN w Fakturnik.",
+    "keywords": [
+      "KSeF na telefonie",
+      "zdjęcie faktury telefonem do KSeF",
+      "QR tunel HTTPS Fakturnik"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Biznes UA w Polsce (JDG / Sp. z o.o.)",
+    "url": "pl/dla-ukraincow-w-polsce/mobilnyi-dostup-do-ksef-qr-telefon/",
+    "body_excerpt": "Fakturnik pozwala bezpiecznie połączyć smartfon z komputerem przez jednorazowy kod QR i 6-cyfrowy PIN (lokalne Wi-Fi, Tailscale lub szyfrowany Cloudflare Quick Tunnel HTTPS). Zrobione telefonem zdjęcie faktury od razu trafia do otwartego ed"
+  },
+  {
+    "lang": "pl",
+    "title": "Kalendarz podatkowy w Polsce: terminy PIT/ZUS (20.) i VAT/JPK_V7 (25.) w KSeF",
+    "description": "Jak pilnować terminów podatków PIT, ZUS i VAT oraz kontrolować orientacyjny podatek do zapłaty na podstawie faktur z KSeF? Poznaj mini-dashboard KPI w Fakturnik.",
+    "keywords": [
+      "terminy PIT ZUS VAT 20 25",
+      "kalendarz podatkowy JDG",
+      "szacowany VAT KSeF"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Biznes UA w Polsce (JDG / Sp. z o.o.)",
+    "url": "pl/dla-ukraincow-w-polsce/podatkovi-dedlainy-pit-zus-vat-20-25/",
+    "body_excerpt": "W Polsce zaliczki na PIT oraz składki ZUS płatne są co do zasady do 20. dnia miesiąca, a deklaracja i podatek VAT (JPK_V7) do 25. dnia miesiąca (z przesunięciem na kolejny dzień roboczy przy weekendach/świętach). Fakturnik wylicza te daty i"
+  },
+  {
+    "lang": "pl",
+    "title": "Najczęstsze błędy przy wysyłce do KSeF 2.0 i jak Pre-Flight chroni przed karami",
+    "description": "Błędny NIP nabywcy, brak stawki przy zw, zła kwota P_14_1W w walucie albo spóźniony offline24. Zobacz listę top 7 błędów w KSeF i sposób na ich uniknięcie.",
+    "keywords": [
+      "najczęstsze błędy KSeF",
+      "kary KSeF 2026",
+      "jak uniknąć błędów FA(3)"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Biznes UA w Polsce (JDG / Sp. z o.o.)",
+    "url": "pl/dla-ukraincow-w-polsce/typovi-pomylky-ksef-shtrafy-perevirka/",
+    "body_excerpt": "Najczęstsze problemy przy wysyłce do KSeF to błędna suma kontrolna NIP, brak podstawy zwolnienia przy stawce 'zw', pominięty kurs NBP dla VAT w EUR/USD, nieaktualny IBAN >15 tys. PLN oraz przegapiony termin dosłania offline24. Walidator Pre"
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF dla IT i programistów na B2B (ryczałt) — faktury w PLN, EUR i USD",
+    "description": "Prowadzisz JDG w branży IT na ryczałcie? Zobacz, jak wystawiać faktury B2B w KSeF dla polskich software house'ów oraz klientów z UE i USA (np II).",
+    "keywords": [
+      "KSeF dla programisty B2B",
+      "KSeF IT ryczałt",
+      "faktura B2B EUR KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-dla-it-b2b-ryczalt-programista/",
+    "body_excerpt": "Programista B2B w Polsce wystawia jedną lub kilka faktur miesięcznie — dla polskiego kontrahenta przez KSeF w PLN lub EUR (z kursem NBP dla VAT), a dla klienta z UE/USA ze stawką 'np II' i późniejszym przekazaniem PDF mailem."
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF dla e-commerce i sprzedaży na Allegro — import zamówień z CSV/Excel",
+    "description": "Sprzedajesz na Allegro lub w sklepie internetowym i potrzebujesz szybko wystawiać faktury B2B do KSeF? Zobacz wsadowy import z CSV/XLSX i wysyłkę Batch.",
+    "keywords": [
+      "KSeF Allegro",
+      "KSeF sklep internetowy",
+      "masowe faktury CSV KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-dla-ecommerce-allegro-sklep-internetowy/",
+    "body_excerpt": "W e-commerce ręczne przepisywanie kilkudziesięciu zamówień B2B nie ma sensu. Wyeksportuj zestawienie sprzedaży z panelu sklepu do CSV lub XLSX, wczytaj je do Fakturnik i wyślij paczką (Batch Send) prosto do KSeF."
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF w budownictwie: Split Payment (MPP), załącznik nr 15 i przelewy Elixir-0",
+    "description": "Roboty budowlane powyżej 15 000 PLN brutto wymagają w FA(3) znacznika P_18A (MPP). Zobacz, jak uniknąć błędów w fakturach budowlanych i przelewach.",
+    "keywords": [
+      "KSeF budownictwo MPP",
+      "załącznik 15 KSeF P_18A",
+      "Split Payment faktura budowlana"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-w-budownictwie-mpp-odwrotne-obciazenie/",
+    "body_excerpt": "W branży budowlanej usługi z załącznika nr 15 do ustawy o VAT na fakturach ≥15 000 PLN brutto wymagają obowiązkowego Mechanizmu Podzielonej Płatności (P_18A=1 w FA(3)) oraz specjalnego komunikatu przelewu MPP."
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF w transporcie i spedycji — waluty, kursy NBP, GTU_13 i daty dostawy",
+    "description": "Jak wystawiać faktury transportowe i spedycyjne w KSeF FA(3)? Poprawna data wykonania usługi P_6, kurs NBP w EUR oraz kod GTU_13.",
+    "keywords": [
+      "KSeF transport spedycja",
+      "GTU_13 KSeF",
+      "faktura transportowa EUR NBP"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-transport-spedycja-cmr-waluty/",
+    "body_excerpt": "W transporcie kluczowe są: precyzyjna data wykonania usługi (P_6 — np. rozładunek z CMR), prawidłowy kurs NBP z dnia poprzedzającego wystawienie/obowiązek podatkowy oraz opcjonalny kod GTU_13 dla usług transportowych i gospodarki magazynowe"
+  },
+  {
+    "lang": "pl",
+    "title": "Faktura zaliczkowa (ZAL) i rozliczeniowa (ROZ) w KSeF FA(3)",
+    "description": "Jak w strukturze FA(3) prawidłowo powiązać fakturę rozliczającą (ROZ) z numerem KSeF wcześniejszej faktury zaliczkowej (ZAL)?",
+    "keywords": [
+      "faktura zaliczkowa KSeF ZAL",
+      "faktura rozliczeniowa ROZ FA(3)",
+      "powiązanie zaliczki KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-faktura-zaliczkowa-i-koncowa-fa3/",
+    "body_excerpt": "W schemacie FA(3) faktury zaliczkowe oznaczane są typem RodzajFaktury=ZAL, a faktury końcowe rozliczające zaliczki jako ROZ (z podaniem numeru KSeF wcześniejszych zaliczek w bloku FakturaZaliczkowa / NrKSeFFaZaliczkowej)."
+  },
+  {
+    "lang": "pl",
+    "title": "Faktura VAT marża w KSeF FA(3) — procedura P_PMarzy dla komisów i biur podróży",
+    "description": "Sprzedajesz towary używane (np. auta) lub usługi turystyczne w procedurze VAT marża? Zobacz, jak oznaczyć P_PMarzy w strukturze FA(3).",
+    "keywords": [
+      "faktura VAT marża KSeF",
+      "P_PMarzy FA(3)",
+      "komis samochodowy KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-faktura-marza-procedury-szczegolne/",
+    "body_excerpt": "Dla faktur VAT marża w sekcji Adnotacje/PMarzy należy ustawić P_PMarzy=1 oraz wybrać jedną ze szczegółowych podstaw (np. P_PMarzy_2 dla usług turystyki lub P_PMarzy_3_1 dla towarów używanych)."
+  },
+  {
+    "lang": "pl",
+    "title": "Samofakturowanie w KSeF 2.0 (znacznik P_17=1) — jak nadać uprawnienia?",
+    "description": "Nabywca wystawia faktury w imieniu sprzedawcy? Zobacz zasady samofakturowania w KSeF: nadanie uprawnień sprzedawcy i adnotacja P_17=1 w FA(3).",
+    "keywords": [
+      "samofakturowanie KSeF",
+      "P_17 FA(3)",
+      "uprawnienia do samofakturowania"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-samofakturowanie-uprawnienia-fa3/",
+    "body_excerpt": "Samofakturowanie w KSeF wymaga wcześniejszego nadania uprawnień do wystawiania faktur przez sprzedawcę na rzecz nabywcy w portalu KSeF oraz ustawienia adnotacji P_17=1 w XML FA(3)."
+  },
+  {
+    "lang": "pl",
+    "title": "Paragon z NIP do 450 zł (faktura uproszczona) a KSeF — co się zmienia?",
+    "description": "Czy paragony z NIP nabywcy do 450 zł brutto (faktury uproszczone) muszą trafiać do KSeF? Sprawdź okres przejściowy i typ UPR w FA(3).",
+    "keywords": [
+      "paragon z NIP 450 zł KSeF",
+      "faktura uproszczona UPR KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-faktura-uproszczona-paragon-z-nip-450-zl/",
+    "body_excerpt": "W strukturze FA(3) faktura uproszczona posiada dedykowany wariant RodzajFaktury=UPR. Paragony z NIP do 450 zł wystawiane z kas rejestrujących korzystają z okresu przejściowego do końca 2026 roku, po czym również przejdą do KSeF."
+  },
+  {
+    "lang": "pl",
+    "title": "Faktura proforma a KSeF — czy wysyła się ją do systemu Ministerstwa Finansów?",
+    "description": "Czy faktura proforma trafia do KSeF? Wyjaśniamy, dlaczego proforma nie jest dokumentem księgowym w rozumieniu ustawy o VAT i jak szybko zamienić ją na e-fakturę.",
+    "keywords": [
+      "proforma a KSeF",
+      "czy proforma do KSeF",
+      "zamiana proformy na fakturę KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-faktura-proforma-czy-wysylac/",
+    "body_excerpt": "Faktura proforma NIE jest fakturą w rozumieniu ustawy o VAT i NIE wysyła się jej do KSeF. Służy wyłącznie jako oferta lub wezwanie do zapłaty; do KSeF trafia dopiero właściwa faktura VAT lub zaliczkowa po otrzymaniu wpłaty/sprzedaży."
+  },
+  {
+    "lang": "pl",
+    "title": "Zbiorcza faktura korygująca (rabat za okres) w KSeF FA(3)",
+    "description": "Jak wystawić zbiorczą korektę rabatową obejmującą wiele faktur z jednego miesiąca w strukturze FA(3)? Pole OkresFaKorygowanej i powtarzalne DaneFaKorygowanej.",
+    "keywords": [
+      "korekta zbiorcza KSeF",
+      "rabat za okres FA(3)",
+      "OkresFaKorygowanej"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-korekta-zbiorcza-rabat-fa3/",
+    "body_excerpt": "Zbiorcza korekta w FA(3) może wskazywać blok OkresFaKorygowanej (gdy rabat dotyczy wszystkich dostaw z danego okresu) oraz wielokrotne bloki DaneFaKorygowanej z numerami KSeF korygowanych dokumentów."
+  },
+  {
+    "lang": "pl",
+    "title": "Faktury B2C dla osób prywatnych a KSeF — BrakID i wysyłka PDF mailem",
+    "description": "Wystawiasz czasem faktury imienne dla konsumentów (bez NIP)? Zobacz, jak działa znacznik BrakID=1 w Podmiot2 i przekazywanie PDF z kodem QR.",
+    "keywords": [
+      "faktury B2C KSeF",
+      "faktura dla osoby prywatnej KSeF",
+      "BrakID=1 Podmiot2"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-dla-konsumentow-b2c-osoby-prywatne/",
+    "body_excerpt": "Faktury dla osób fizycznych nieprowadzących działalności (B2C) są wyłączone z obowiązku KSeF, ale można je wystawiać dobrowolnie. W strukturze FA(3) taki nabywca otrzymuje znacznik BrakID=1 w sekcji Podmiot2."
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF przy wynajmie lokali i nieruchomości — refaktury mediów i czynsz",
+    "description": "Wynajmujesz lokal firmie lub refakturujesz prąd i wodę? Sprawdź, kiedy wynajmujący musi wysłać fakturę do KSeF i jak automatyzować comiesięczne rachunki.",
+    "keywords": [
+      "KSeF najem nieruchomości",
+      "refaktura mediów KSeF",
+      "najem prywatny KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Branże i scenariusze specjalne",
+    "url": "pl/branze-i-scenariusze/ksef-najem-prywatny-i-nieruchomosci/",
+    "body_excerpt": "Wynajem na rzecz innych firm (B2B) przez podatnika VAT (lub nawet zwolnionego z VAT w ramach najmu prywatnego po wejściu obowiązku B2B) podlega fakturowaniu w KSeF — również w zakresie refaktur mediów."
+  },
+  {
+    "lang": "pl",
+    "title": "Jak pobierać faktury zakupowe (kosztowe) z KSeF automatycznie na komputer?",
+    "description": "Od 2026 roku dostawcy nie będą wysyłać Ci faktur mailem — musisz je pobierać z KSeF. Zobacz automatyczną synchronizację Subject2 i filtr spamu w Fakturnik.",
+    "keywords": [
+      "jak pobrać faktury zakupowe z KSeF",
+      "synchronizacja Subject2 KSeF",
+      "faktury kosztowe KSeF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/jak-pobrac-faktury-zakupowe-z-ksef/",
+    "body_excerpt": "Fakturnik łączy się z API KSeF 2.0 (Subject2), pobiera przyrostowo nowe faktury kosztowe wystawione na Twój NIP, parsuje ich XML do czytelnego podglądu PDF i pozwala oznaczyć niechciane dokumenty jako 'Odrzucona / Spam'."
+  },
+  {
+    "lang": "pl",
+    "title": "Jak sprawdzić autentyczność faktury KSeF po numerze lub kodzie QR?",
+    "description": "Dostałeś PDF faktury od kontrahenta? Sprawdź, czy dokument faktycznie figuruje w KSeF za pomocą kodu QR KOD I oraz 35-znakowego Numeru KSeF.",
+    "keywords": [
+      "jak sprawdzić fakturę KSeF",
+      "numer KSeF weryfikacja",
+      "kod QR weryfikacja faktury"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/jak-sprawdzic-fakture-ksef-po-numerze/",
+    "body_excerpt": "Każda faktura zarejestrowana w KSeF otrzymuje unikalny 35-znakowy Numer KSeF (np. 5260250995-20260401-XXXXXX-XX) oraz kod QR KOD I z linkiem weryfikacyjnym opartym na skrócie SHA-256 pliku XML."
+  },
+  {
+    "lang": "pl",
+    "title": "Token KSeF czy certyfikat .p12? Co wybrać w KSeF 2.0",
+    "description": "Porównanie uwierzytelniania w KSeF 2.0: certyfikat KSeF Typ 1/2 (.p12), podpis XAdES oraz Profil Zaufany. Co jest najwygodniejsze w codziennej pracy?",
+    "keywords": [
+      "token KSeF czy certyfikat",
+      "certyfikat KSeF 2.0",
+      "uwierzytelnianie KSeF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/",
+    "body_excerpt": "W KSeF 2.0 kluczową rolę przejmują dedykowane certyfikaty KSeF (Typ 1 do sesji API oraz Typ 2 do kodów QR offline24) w pliku .p12. Dla sporadycznej pracy świetnie sprawdza się Profil Zaufany."
+  },
+  {
+    "lang": "pl",
+    "title": "Nota korygująca w KSeF — dlaczego znika i jak ją zastąpić?",
+    "description": "W obowiązkowym KSeF nabywca nie wystawi już noty korygującej nawet przy literówce w nazwie lub adresie. Zobacz, jak poprawiać błędy formalne przez fakturę KOR.",
+    "keywords": [
+      "nota korygująca KSeF",
+      "błąd w adresie na fakturze KSeF",
+      "korekta danych nabywcy KSeF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/nota-korygujaca-w-ksef-czy-istnieje/",
+    "body_excerpt": "W KSeF zlikwidowano instytucję noty korygującej wystawianej przez nabywcę. Każdy błąd — nawet literówkę w adresie lub NIP — musi skorygować sprzedawca za pomocą faktury korygującej (KOR) w KSeF."
+  },
+  {
+    "lang": "pl",
+    "title": "Najczęstsze błędy walidacji XSD FA(3) 1-0E i szybkie rozwiązania",
+    "description": "Błąd schematu XSD w KSeF (np. kolejność elementów, format daty, puste tagi JST/GV)? Zobacz, jak lokalna walidacja przed wysyłką eliminuje 100% błędów technicznych.",
+    "keywords": [
+      "błędy XSD FA(3)",
+      "FA3_schemat.xsd walidacja",
+      "błąd 400 schema KSeF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/bledy-walidacji-schema-fa3-1-0e-rozwiazania/",
+    "body_excerpt": "Większość technicznych odrzuceń XML w KSeF wynika ze złej kolejności tagów (XSD sequence), błędnego formatu daty RRRR-MM-DD, braku znaczników JST/GV lub pustych węzłów. Fakturnik waliduje każdy XML lokalnie przeciwko FA3_schemat.xsd przed p"
+  },
+  {
+    "lang": "pl",
+    "title": "Limity zapytań KSeF API (błąd 429) i wysyłka wsadowa większych paczek",
+    "description": "Wysyłasz kilkadziesiąt lub kilkaset faktur jednocześnie? Zobacz, jak działa automatyczna obsługa nagłówka Retry-After (429) i sesje Batch w Fakturnik.",
+    "keywords": [
+      "limit KSeF 429",
+      "Retry-After KSeF API",
+      "wysyłka batch KSeF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/limity-api-ksef-429-paczki-batch/",
+    "body_excerpt": "API KSeF 2.0 nakłada limity częstotliwości zapytań (HTTP 429 Too Many Requests). Klient sieciowy w Fakturnik automatycznie odczytuje nagłówek Retry-After, odczekuje bezpieczny czas i ponawia wysyłkę lub pobieranie UPO bez utraty danych."
+  },
+  {
+    "lang": "pl",
+    "title": "Kurs NBP na fakturze korygującej w walucie obcej w KSeF",
+    "description": "Jaki kurs waluty zastosować przy wystawianiu korekty (KOR) w EUR lub USD do KSeF? Zasady kursu historycznego vs bieżącego dla opustów i pomyłek.",
+    "keywords": [
+      "kurs waluty na korekcie KSeF",
+      "faktura korygująca EUR NBP"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/kurs-nbp-na-fakturze-korygujacej-ksef/",
+    "body_excerpt": "Co do zasady przy korekcie błędu lub zwrotu towaru stosuje się kurs historyczny z faktury pierwotnej, natomiast przy zbiorczym opuście/rabacie po wystawieniu faktury — kurs z dnia poprzedzającego wystawienie korekty. Fakturnik pozwala zacho"
+  },
+  {
+    "lang": "pl",
+    "title": "Jak przenieść bazę faktur KSeF i archiwum UPO na nowy komputer?",
+    "description": "Zmieniasz laptopa z Windows? Zobacz, jak jednym kliknięciem wykonać spójny backup ACID bazy SQLite i przenieść wszystkie faktury oraz archiwum UPO.",
+    "keywords": [
+      "przeniesienie bazy KSeF",
+      "backup SQLite Fakturnik",
+      "archiwum faktur nowy komputer"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/jak-przeniesc-archiwum-faktur-ksef-na-nowy-komputer/",
+    "body_excerpt": "Wszystkie dane programu Fakturnik przechowywane są w jednym katalogu %APPDATA%\\KSeFBridge (database.sqlite oraz archive/upo). W Ustawieniach zrobisz spójny backup ZIP bazy danych jednym kliknięciem."
+  },
+  {
+    "lang": "pl",
+    "title": "Wysyłka faktury KSeF mailem do klienta (.eml + załącznik PDF z kodem QR)",
+    "description": "Jak wysłać klientowi zagranicznemu lub w trybie offline24 gotową fakturę PDF z kodem QR jednym kliknięciem? Generator szkicu .eml w Fakturnik.",
+    "keywords": [
+      "wysłanie faktury mailem KSeF",
+      "szkic eml PDF faktura",
+      "PDF z QR mailem"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/wysylka-faktury-ksef-mailem-do-klienta-pdf/",
+    "body_excerpt": "Przycisk 'Wyślij e-mail' w edytorze Fakturnik automatycznie generuje 1-stronicowy PDF faktury z kodem QR, tworzy gotową wiadomość .eml po polsku (z adresem nabywcy, tematem i podsumowaniem kwoty) i otwiera ją w Twoim programie pocztowym (np"
+  },
+  {
+    "lang": "pl",
+    "title": "Jak działa szyfrowanie Windows DPAPI dla certyfikatów KSeF i kluczy API?",
+    "description": "Dlaczego Fakturnik używa natywnego Windows DPAPI (CryptProtectData) zamiast zwykłego pliku konfiguracyjnego? Przegląd bezpieczeństwa kryptograficznego.",
+    "keywords": [
+      "Windows DPAPI CryptProtectData",
+      "bezpieczeństwo klucza KSeF p12"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/przechowywanie-certyfikatu-p12-windows-dpapi/",
+    "body_excerpt": "Windows Data Protection API (DPAPI) szyfruje wrażliwe dane (certyfikaty .p12, hasła, tokeny sesyjne i klucze API Fakturownia/inFakt) kluczami pochodnymi od poświadczeń zalogowanego użytkownika Windows oraz modułu sprzętowego urządzenia."
+  },
+  {
+    "lang": "pl",
+    "title": "Czy można anulować lub usunąć wysłaną fakturę w KSeF? (Korekta do zera)",
+    "description": "Wysłana faktura w KSeF nie może zostać skasowana ani edytowana. Zobacz, jak prawidłowo wyzerować błędnie wystawiony dokument przez korektę KOR.",
+    "keywords": [
+      "anulowanie faktury KSeF",
+      "jak usunąć fakturę z KSeF",
+      "korekta do zera FA(3)"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/anulowanie-faktury-w-ksef-czy-mozliwe/",
+    "body_excerpt": "W KSeF nie istnieje funkcja 'usuń' ani 'anuluj' dla dokumentu, któremu nadano Numer KSeF. Jedynym prawnym sposobem wycofania omyłkowo wystawionej faktury jest wystawienie faktury korygującej (KOR) zerującej pozycje do 0,00 PLN."
+  },
+  {
+    "lang": "pl",
+    "title": "KSeF 2.0 vs KSeF 1.0 — najważniejsze zmiany techniczne i biznesowe",
+    "description": "Co różni nową architekturę KSeF 2.0 (schemat FA(3) 1-0E, tryb offline24, certyfikaty Typ 1/2, kody QR KOD I/II) od starego KSeF 1.0?",
+    "keywords": [
+      "KSeF 2.0 vs KSeF 1.0",
+      "zmiany KSeF 2.0",
+      "FA(3) zamiast FA(2)"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Praktyka KSeF, błędy i bezpieczeństwo",
+    "url": "pl/praktyka-ksef-i-prawo/ksef-2-0-vs-1-0-co-sie-zmienilo/",
+    "body_excerpt": "KSeF 2.0 wprowadza obowiązującą strukturę FA(3) 1-0E zamiast FA(2), ustandaryzowany tryb offline24 (1 dzień roboczy na dosłanie), dedykowane certyfikaty KSeF Typ 1 (API) i Typ 2 (offline QR) oraz obowiązkowe kody QR KOD I i KOD II na wizual"
+  },
+  {
+    "lang": "uk",
+    "title": "Фактури KSeF FA(3) — повний гід зі структури 1-0E (2026)",
+    "description": "Що таке структура FA(3) 1-0E у KSeF 2.0? Розбираємо головні секції XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) та простий спосіб виставляти е-фактури без помилок.",
+    "keywords": [
+      "Faktury KSeF FA(3)",
+      "структура FA(3) 1-0E",
+      "KSeF 2.0 XML",
+      "електронні фактури Польща"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Основи KSeF та FA(3)",
+    "url": "uk/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/",
+    "body_excerpt": "FA(3) версії 1-0E — це обов’язкова з 2026 року логічна структура XML е-фактури для польської системи KSeF 2.0. Вона складається з 5 ключових блоків: Naglowek, Podmiot1 (продавець), Podmiot2 (покупець), Fa (реквізити й позиції FaWiersz) та о"
+  },
+  {
+    "lang": "uk",
+    "title": "Як виставити і відправити фактуру в KSeF безкоштовно у 2026 році",
+    "description": "Порівняння безкоштовних способів відправки фактур у KSeF: Aplikacja Podatnika Мінфіну проти локальної програми Fakturnik з OCR, архівом UPO та PDF.",
+    "keywords": [
+      "безкоштовна програма KSeF",
+      "як відправити фактуру KSeF безкоштовно",
+      "KSeF без абонплати"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Основи KSeF та FA(3)",
+    "url": "uk/podstawy-fa3/jak-wystawic-fakture-ksef-za-darmo/",
+    "body_excerpt": "Відправити фактуру в KSeF безкоштовно можна через державну Aplikację Podatnika або локальну програму Fakturnik (безкоштовний тариф Free). На відміну від веб-порталу Мінфіну, Fakturnik має офлайн OCR для PDF/фото, миттєвий PDF-перегляд і авт"
+  },
+  {
+    "lang": "uk",
+    "title": "Обов’язковий KSeF 2026 — терміни впровадження та кого стосується",
+    "description": "Графік обов’язкового KSeF у 2026 році: великі компанії з лютого, решта підприємців із квітня. Дізнайтесь про винятки та підготовку.",
+    "keywords": [
+      "обов'язковий KSeF 2026",
+      "терміни KSeF Польща",
+      "коли KSeF обов'язковий"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Основи KSeF та FA(3)",
+    "url": "uk/podstawy-fa3/obowiazkowy-ksef-2026-terminy-kogo-dotyczy/",
+    "body_excerpt": "Обов’язковий KSeF запроваджується поетапно у 2026 році: з 1 лютого 2026 року для великого бізнесу (>200 млн PLN), а з 1 квітня 2026 року — для решти підприємців. Водночас отримувати вхідні фактури через KSeF потрібно вже з першого етапу."
+  },
+  {
+    "lang": "uk",
+    "title": "Обов’язкові та опційні поля FA(3): P_1, P_1M, P_2, P_6, P_15",
+    "description": "Детальна карта головних полів фактури KSeF FA(3): дата виставлення P_1, місце P_1M, номер P_2, дата продажу P_6 та сума брутто P_15.",
+    "keywords": [
+      "P_1 P_1M P_2 P_15 FA(3)",
+      "обов'язкові поля KSeF",
+      "Miejsce wystawienia P_1M"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Основи KSeF та FA(3)",
+    "url": "uk/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/",
+    "body_excerpt": "У схемі FA(3) поля P_1 (дата виставлення), P_2 (номер фактури), KodWaluty та P_15 (загальна сума брутто) є суворо обов’язковими. Поле P_1M (місце виставлення) у XSD опційне, але звичне для польського документообігу."
+  },
+  {
+    "lang": "uk",
+    "title": "Коригуюча фактура (KOR) у KSeF FA(3): режим StanPrzed=1 і DaneFaKorygowanej",
+    "description": "Як правильно виставити коригуючу фактуру (KOR) у KSeF 2.0? Номер KSeF первинної фактури, PrzyczynaKorekty та рядки StanPrzed=1.",
+    "keywords": [
+      "коригуюча фактура KSeF",
+      "StanPrzed=1",
+      "коректа KOR FA(3)"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Основи KSeF та FA(3)",
+    "url": "uk/podstawy-fa3/faktura-korygujaca-kor-ksef-stanprzed/",
+    "body_excerpt": "Коректа (KOR) у FA(3) обов’язково містить блок DaneFaKorygowanej (дата, номер і NrKSeFFaKorygowanej, якщо оригінал був у KSeF), причину корекції та парні позиції: рядок «до» (StanPrzed=1) і рядок «після»."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF для звільнених від VAT та малих JDG — фактури зі ставкою zw",
+    "description": "Маєте JDG зі звільненням від VAT (art. 113)? Дізнайтеся, як заповнити P_19, підставу звільнення та ставку zw у структурі FA(3).",
+    "keywords": [
+      "KSeF без VAT",
+      "zwolniony z VAT KSeF",
+      "ставка zw FA(3)"
+    ],
+    "category_slug": "podstawy-fa3",
+    "category_name": "Основи KSeF та FA(3)",
+    "url": "uk/podstawy-fa3/ksef-dla-zwolnionych-z-vat-jdg/",
+    "body_excerpt": "Підприємець, звільнений від VAT, у KSeF FA(3) вказує ставку 'zw' у позиціях і заповнює в секції Adnotacje/Zwolnienie прапорець P_19=1 із посиланням на закон (наприклад, P_19A: art. 113 ust. 1)."
+  },
+  {
+    "lang": "uk",
+    "title": "PDF у KSeF XML FA(3) — як конвертувати фактуру без ручного вводу",
+    "description": "Створюєте фактури в Word, Excel або іншій програмі в PDF? Дізнайтесь, як локальний конвертер PDF → XML FA(3) у Fakturnik автоматизує відправку в KSeF.",
+    "keywords": [
+      "PDF в XML KSeF",
+      "конвертер PDF FA(3)",
+      "імпорт PDF KSeF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF і Excel → FA(3)",
+    "url": "uk/ocr-i-konwersja/pdf-do-ksef-xml-fa3-konwerter/",
+    "body_excerpt": "Конвертація PDF у XML FA(3) дозволяє не ламати звичний процес виставлення рахунків: Fakturnik локально зчитує текстовий шар PDF (або запускає офлайн OCR), витягує NIP, суми та позиції й формує готовий XML для KSeF."
+  },
+  {
+    "lang": "uk",
+    "title": "Скан і фото фактури з телефона в KSeF — вбудований офлайн OCR",
+    "description": "Як працює офлайн OCR для сканів PNG/JPG і фото фактур під кутом? Автовирівнювання OpenCV, польські літери й 0 AI-кредитів.",
+    "keywords": [
+      "скан фактури KSeF",
+      "фото фактури OCR",
+      "розпізнавання фактур офлайн"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF і Excel → FA(3)",
+    "url": "uk/ocr-i-konwersja/skan-i-zdjecie-faktury-ocr-ksef/",
+    "body_excerpt": "Fakturnik має вбудований рушій RapidOCR ONNX із польською моделлю та алгоритмом OpenCV deskew, який автоматично вирівнює нахилені фото (±8°), підтягує контраст і безкоштовно розпізнає позиції, NIP та суми."
+  },
+  {
+    "lang": "uk",
+    "title": "Excel (XLSX) і CSV у KSeF — масовий імпорт фактур із таблиць",
+    "description": "Ведете облік продажів у Excel або CSV (UTF-8 / CP1250)? Дізнайтеся, як імпортувати десятки фактур у KSeF за один прохід.",
+    "keywords": [
+      "Excel у KSeF",
+      "CSV у FA(3)",
+      "імпорт фактур з Excel"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF і Excel → FA(3)",
+    "url": "uk/ocr-i-konwersja/excel-csv-do-ksef-import-faktur/",
+    "body_excerpt": "У Fakturnik вбудований інтерактивний інспектор і мапер колонок для файлів .xlsx та .csv (із підтримкою UTF-8 і польського CP1250), який групує багаторядкові позиції в готові чернетки FA(3)."
+  },
+  {
+    "lang": "uk",
+    "title": "Імпорт PDF із Fakturownia, inFakt, Comarch Optima, Subiekt і wFirma у KSeF",
+    "description": "Як легко перенести PDF-фактури з найпопулярніших польських програм у формат KSeF FA(3) за допомогою вбудованих шаблонів.",
+    "keywords": [
+      "імпорт Fakturownia KSeF",
+      "Comarch Optima XML",
+      "InsERT Subiekt KSeF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF і Excel → FA(3)",
+    "url": "uk/ocr-i-konwersja/faktury-z-fakturownia-infakt-optima-subiekt/",
+    "body_excerpt": "Fakturnik містить 8 готових шаблонів розпізнавання (Comarch Optima, Fakturownia, iFirma, inFakt, InsERT Subiekt, Symfonia, wFirma й універсальний), що забезпечує високу точність витягу полів."
+  },
+  {
+    "lang": "uk",
+    "title": "Поділ збірного PDF-файлу (Split PDF) на окремі фактури KSeF",
+    "description": "Отримали зі сканера один 20-сторінковий PDF із десятком фактур? Дізнайтесь, як Split PDF автоматично розбиває його на окремі чернетки.",
+    "keywords": [
+      "поділ PDF фактури",
+      "Split PDF KSeF",
+      "кілька фактур в одному PDF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF і Excel → FA(3)",
+    "url": "uk/ocr-i-konwersja/podzial-zbiorczego-pdf-split-ksef/",
+    "body_excerpt": "Функція Split PDF у Fakturnik розбиває багатосторінковий скан або PDF повністю в оперативній пам’яті, розпізнає кожну сторінку окремо та створює індивідуальні чернетки для перевірки й відправки."
+  },
+  {
+    "lang": "uk",
+    "title": "Конвертація фактур із HTML, EML (листів) і Word (DOCX) у KSeF FA(3)",
+    "description": "Виставляєте рахунки у Word (DOCX) чи отримуєте таблиці в HTML/EML листах? Fakturnik автоматично парсить їх і формує FA(3).",
+    "keywords": [
+      "Word DOCX у KSeF",
+      "HTML у FA(3)",
+      "фактура з EML листа KSeF"
+    ],
+    "category_slug": "ocr-i-konwersja",
+    "category_name": "OCR, PDF і Excel → FA(3)",
+    "url": "uk/ocr-i-konwersja/faktury-html-eml-docx-do-ksef/",
+    "body_excerpt": "Завдяки інтеграції з MarkItDown і парсеру Markdown-таблиць Fakturnik 3.6.0 витягує позиції, ставки VAT, NIP та реквізити сторін також із файлів DOCX, HTML і листів .eml."
+  },
+  {
+    "lang": "uk",
+    "title": "Режим offline24 у KSeF — правила, дедлайн 1 робочого дня та KOD II",
+    "description": "Що таке режим offline24 у KSeF 2.0? Коли можна виставити фактуру без інтернету, як рахувати дедлайн відправки і навіщо сертифікат Тип 2.",
+    "keywords": [
+      "режим offline24 KSeF",
+      "дедлайн offline24",
+      "KOD II сертифікат"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Сертифікати та QR",
+    "url": "uk/offline-i-certyfikaty/tryb-offline24-ksef-zasady-terminy/",
+    "body_excerpt": "Режим offline24 дозволяє виставити фактуру FA(3) локально (наприклад, без інтернету) і видати її клієнту з двома QR-кодами (KOD I + KOD II). Фактуру потрібно дослати в KSeF не пізніше кінця наступного робочого дня."
+  },
+  {
+    "lang": "uk",
+    "title": "QR-коди на фактурі KSeF: KOD I проти KOD II (CERTYFIKAT)",
+    "description": "Які QR-коди мають бути на PDF або паперовій фактурі KSeF? Різниця між KOD I та KOD II (CERTYFIKAT).",
+    "keywords": [
+      "QR код KSeF",
+      "KOD I KOD II",
+      "перевірка фактури QR"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Сертифікати та QR",
+    "url": "uk/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/",
+    "body_excerpt": "KOD I підтверджує факт реєстрації фактури в KSeF (містить SHA-256 хеш XML). KOD II додається на фактури в режимі offline/offline24/аварійному і містить криптографічний підпис продавця."
+  },
+  {
+    "lang": "uk",
+    "title": "Сертифікат KSeF Тип 1 і Тип 2 (.p12 / .pfx) — як безпечно підключити",
+    "description": "Навіщо сертифікат KSeF Тип 1 (API) та Тип 2 (offline24) і як їх захищає апаратне шифрування Windows DPAPI.",
+    "keywords": [
+      "сертифікат KSeF Тип 1 Тип 2",
+      "p12 pfx KSeF",
+      "безпека сертифіката DPAPI"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Сертифікати та QR",
+    "url": "uk/offline-i-certyfikaty/certyfikat-ksef-typ-1-typ-2-p12/",
+    "body_excerpt": "У KSeF 2.0 сертифікат Тип 1 використовується для авторизації API-сесій (XAdES-BES), а Тип 2 — для підпису офлайн QR-кодів (KOD II). Fakturnik шифрує обидва файли .p12 і паролі локально через Windows DPAPI."
+  },
+  {
+    "lang": "uk",
+    "title": "Вхід у KSeF через Profil Zaufany (Podpis Zaufany XML) без файлу .p12",
+    "description": "Не маєте кваліфікованого підпису чи сертифіката .p12? Дізнайтесь, як увійти в KSeF 2.0 через безкоштовний Profil Zaufany у Fakturnik.",
+    "keywords": [
+      "Profil Zaufany KSeF",
+      "вхід у KSeF без p12",
+      "Podpis Zaufany XML"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Сертифікати та QR",
+    "url": "uk/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/",
+    "body_excerpt": "Альтернативою сертифікату .p12 є авторизація через Profil Zaufany: програма формує XML-запит із KSeF, ви підписуєте його на gov.pl і завантажуєте підписаний XML назад у Fakturnik."
+  },
+  {
+    "lang": "uk",
+    "title": "ZAW-FA і права доступу в KSeF для Sp. z o.o. та бухгалтерського бюро",
+    "description": "Як Sp. z o.o. без кваліфікованої печатки отримує доступ до KSeF? Подання форми ZAW-FA та видача прав бухгалтеру.",
+    "keywords": [
+      "ZAW-FA KSeF",
+      "права доступу Sp. z o.o.",
+      "бухгалтер KSeF"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Сертифікати та QR",
+    "url": "uk/offline-i-certyfikaty/zaw-fa-uprawnienia-ksef-spolka/",
+    "body_excerpt": "Sp. z o.o. не отримує доступ автоматично через Profil Zaufany директора — без кваліфікованої печатки фірми потрібно подати у податкову форму ZAW-FA і призначити першу уповноважену особу."
+  },
+  {
+    "lang": "uk",
+    "title": "Збій або недоступність KSeF — покроковий порядок дій",
+    "description": "Що робити, якщо сервери KSeF не відповідають (помилка 5xx / 429 або офіційний збій)? Живий індикатор статусу та автоповтор у Fakturnik.",
+    "keywords": [
+      "збій KSeF",
+      "KSeF не працює",
+      "помилка 429 500 KSeF"
+    ],
+    "category_slug": "offline-i-certyfikaty",
+    "category_name": "Offline24, Сертифікати та QR",
+    "url": "uk/offline-i-certyfikaty/awaria-ksef-tryb-awaryjny-postepowanie/",
+    "body_excerpt": "При тимчасовому перевантаженні KSeF програма Fakturnik автоматично повторює запити (враховуючи Retry-After для коду 429) і показує статус з’єднання в шапці. При тривалому збої виставляйте документ у режимі offline24."
+  },
+  {
+    "lang": "uk",
+    "title": "Валідація XSD FA(3) перед відправкою в KSeF — понад 20 правил Pre-Flight",
+    "description": "Чому KSeF відхиляє фактури навіть із валідним XML? Як 3-рівнева перевірка Pre-Flight у Fakturnik знаходить помилки NIP, сум VAT, дат і GTU до відправки.",
+    "keywords": [
+      "валідація XSD FA(3)",
+      "помилки відправки KSeF",
+      "перевірка фактури перед KSeF"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Валідація, Biała Lista та НБП",
+    "url": "uk/podatki-i-walidacja/walidacja-xsd-fa3-przed-wysylka/",
+    "body_excerpt": "Сама відповідність XSD не гарантує відсутності бухгалтерських помилок. Fakturnik проводить 3-рівневий Pre-Flight: офлайн-перевірку FA3_schemat.xsd, понад 20 семантичних правил (суми, дати, NIP, MPP, валюти) та Biała Lista VAT."
+  },
+  {
+    "lang": "uk",
+    "title": "Biała Lista VAT і перевірка рахунку IBAN у фактурах KSeF понад 15 000 PLN",
+    "description": "Оплата понад 15 000 PLN на рахунок поза Biała Lista загрожує санкціями. Як Fakturnik автоматично перевіряє NIP і IBAN через API Мінфіну.",
+    "keywords": [
+      "Biała Lista VAT",
+      "перевірка IBAN KSeF",
+      "понад 15000 PLN Польща"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Валідація, Biała Lista та НБП",
+    "url": "uk/podatki-i-walidacja/biala-lista-vat-weryfikacja-iban-ksef/",
+    "body_excerpt": "У B2B-операціях понад 15 000 PLN брутто оплата на рахунок, якого немає в Biała Lista VAT, позбавляє права на податкові витрати. Fakturnik перевіряє NIP і IBAN контрагента напряму через API Мінфіну."
+  },
+  {
+    "lang": "uk",
+    "title": "Фактура в EUR або USD у KSeF — автокурс НБП Таблиця A та поле P_14_xW",
+    "description": "Як виставити валютну фактуру в KSeF FA(3)? Обов’язковий перерахунок суми VAT у PLN (P_14_1W) за курсом НБП за попередній робочий день.",
+    "keywords": [
+      "фактура в EUR KSeF",
+      "курс НБП Польща",
+      "P_14_1W FA(3)"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Валідація, Biała Lista та НБП",
+    "url": "uk/podatki-i-walidacja/faktura-walutowa-eur-usd-kurs-nbp-ksef/",
+    "body_excerpt": "Виставляючи фактуру в іноземній валюті (EUR, USD) із польським VAT, необхідно вказати суму податку в злотих у полі P_14_xW за середнім курсом НБП (Таблиця A) за останній робочий день перед датою операції."
+  },
+  {
+    "lang": "uk",
+    "title": "Split Payment (MPP), коди GTU_01–13 та прапорці JST і GV у FA(3)",
+    "description": "Коли у фактурі KSeF обов’язкова позначка MPP (P_18A), коли потрібні коди GTU і що вказувати в полях JST та GV.",
+    "keywords": [
+      "Split Payment MPP KSeF",
+      "GTU у FA(3)",
+      "JST GV Podmiot2"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Валідація, Biała Lista та НБП",
+    "url": "uk/podatki-i-walidacja/split-payment-mpp-gtu-jst-gv-fa3/",
+    "body_excerpt": "У FA(3) механізм MPP позначається тегом P_18A=1 (понад 15 000 PLN для товарів із додатку 15), коди GTU_01..13 додаються в рядках FaWiersz, а поля JST і GV обов’язкові в блоці Podmiot2."
+  },
+  {
+    "lang": "uk",
+    "title": "Перевірка VAT UE (VIES) та закордонні фактури (np II / WDT) у KSeF",
+    "description": "Як виставити фактуру в KSeF для клієнта з Німеччини, США чи іншої країни без польського NIP? Перевірка VIES і поле BrakID.",
+    "keywords": [
+      "VIES VAT UE KSeF",
+      "фактура для клієнта з ЄС або США",
+      "BrakID KSeF"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Валідація, Biała Lista та НБП",
+    "url": "uk/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/",
+    "body_excerpt": "Для контрагента з ЄС у Podmiot2 вказуються KodUE та NrVatUE (замість польського NIP), а для клієнта поза ЄС (США, Британія) — NrID або BrakID=1. Fakturnik перевіряє статус VAT UE напряму в системі VIES Єврокомісії."
+  },
+  {
+    "lang": "uk",
+    "title": "Як уникнути дублікатів фактур і помилок дати виставлення (P_1) у KSeF",
+    "description": "KSeF відхиляє дублікати номерів і контролює дату виставлення. Як автонумерація, перевірка дублікатів і попередження P_1 рятують від помилок.",
+    "keywords": [
+      "дублікат фактури KSeF",
+      "помилка дати P_1 KSeF",
+      "автонумерація фактур"
+    ],
+    "category_slug": "podatki-i-walidacja",
+    "category_name": "Валідація, Biała Lista та НБП",
+    "url": "uk/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/",
+    "body_excerpt": "Повторна відправка номера, який уже є в KSeF, призводить до відхилення. Fakturnik автоматично формує наступний номер FV/RRRR/MM/NNN, перевіряє дублікати пари Номер + NIP у базі та попереджає, якщо дата P_1 не збігається із сьогоднішньою."
+  },
+  {
+    "lang": "uk",
+    "title": "UPO з KSeF — як завантажувати, друкувати в PDF і зберігати 5 років",
+    "description": "Що таке Urzędowe Poświadczenie Odbioru (UPO) у KSeF? Як Fakturnik автоматично зберігає _UPO.xml та друкований _UPO.pdf у папках {NIP}/{РРРР-ММ}.",
+    "keywords": [
+      "UPO KSeF PDF",
+      "архів UPO KSeF",
+      "як скачати UPO з KSeF"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Бухгалтерія, UPO та JPK",
+    "url": "uk/ksiegowosc-i-archiwum/upo-ksef-archiwum-5-lat-pdf-xml/",
+    "body_excerpt": "UPO — це офіційне підтвердження прийому фактури та присвоєння їй номера KSeF. Одразу після відправки Fakturnik у фоні завантажує _UPO.xml, рендерить друкований 1-сторінковий _UPO.pdf і складає все в {NIP}/{РРРР-ММ}/."
+  },
+  {
+    "lang": "uk",
+    "title": "Інтеграція KSeF із Fakturownia.pl та inFakt.pl — API, JSON і CSV",
+    "description": "Як передати синхронізовані фактури KSeF (продажі й витрати) напряму у Fakturownia.pl або inFakt.pl через REST API без дублікатів?",
+    "keywords": [
+      "Fakturownia API KSeF",
+      "inFakt API KSeF",
+      "експорт фактур у Fakturownia"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Бухгалтерія, UPO та JPK",
+    "url": "uk/ksiegowosc-i-archiwum/eksport-fakturownia-infakt-api-ksef/",
+    "body_excerpt": "Fakturnik напряму інтегрується з REST API Fakturownia.pl та inFakt.pl (v3), передаючи фактури разом із номером KSeF, категоріями витрат, MPK та коректами. Ключі захищено Windows DPAPI, а таблиця accounting_exports виключає повторний експорт"
+  },
+  {
+    "lang": "uk",
+    "title": "Експорт KSeF у InsERT (.epp), Comarch Optima XML, Symfonia FK та JPK_FA(4)",
+    "description": "Ваш бухгалтер працює в InsERT, Comarch Optima або Symfonia? Як згенерувати файли EDI++ (.epp), Optima XML і JPK_FA(4) із номером KSeF.",
+    "keywords": [
+      "InsERT epp KSeF",
+      "Comarch Optima XML",
+      "JPK_FA(4) генерація"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Бухгалтерія, UPO та JPK",
+    "url": "uk/ksiegowosc-i-archiwum/insert-epp-comarch-optima-symfonia-jpk-fa/",
+    "body_excerpt": "Fakturnik експортує фактури KSeF у рідні формати польських бухгалтерських систем: InsERT EDI++ (.epp, CP1250), реєстр VAT Comarch Optima XML (з тегом NUMER_KSEF), CSV-профіль Sage Symfonia FK та контрольний XML JPK_FA(4)."
+  },
+  {
+    "lang": "uk",
+    "title": "Банківські перекази Elixir-0 (.pli) з номером KSeF та QR-кодами ZBP 2D",
+    "description": "Як оплачувати витратні фактури швидше і без помилок у реквізитах? Пакети переказів Elixir-0 із тегами MPP та QR-коди ZBP 2D для мобільного банку.",
+    "keywords": [
+      "Elixir-0 KSeF",
+      "QR ZBP 2D оплата",
+      "номер KSeF у призначенні платежу"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Бухгалтерія, UPO та JPK",
+    "url": "uk/ksiegowosc-i-archiwum/elixir-0-pli-przelewy-bankowe-ksef-qr-zbp/",
+    "body_excerpt": "Fakturnik формує пакети групових переказів Elixir-0 (.pli, CP1250) для завантаження в інтернет-банкінг — автоматично додаючи Numer KSeF і структуру /VAT/.../IDC/.../INV/... для MPP, а також генерує банківські QR-коди ZBP 2D."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF для бухгалтерського бюро — Multi-NIP керування та Mini-EOD",
+    "description": "Ведете облік десятків клієнтів? Дізнайтесь про режим Multi-NIP, масову синхронізацію sync-all та облік витрат (MPK) у Fakturnik Biuro.",
+    "keywords": [
+      "KSeF для бухгалтера",
+      "Multi-NIP KSeF",
+      "облік кількох фірм"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Бухгалтерія, UPO та JPK",
+    "url": "uk/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/",
+    "body_excerpt": "У режимі Multi-NIP програма Fakturnik дозволяє миттєво перемикатися між профілями клієнтів (до 100 NIP у тарифі Biuro), синхронізувати всі фірми кнопкою sync-all, проставляти MPK/статуси оплат і відфільтровувати спам до експорту."
+  },
+  {
+    "lang": "uk",
+    "title": "Local-First, Windows DPAPI та RODO — чому ваші фактури мають зберігатися локально",
+    "description": "Чому локальна база SQLite із шифруванням Windows DPAPI безпечніша за хмарні сервіси для бухгалтерії? Аналіз приватності та RODO.",
+    "keywords": [
+      "Local-First KSeF",
+      "безпека бази SQLite DPAPI",
+      "локальна програма для фактур"
+    ],
+    "category_slug": "ksiegowosc-i-archiwum",
+    "category_name": "Бухгалтерія, UPO та JPK",
+    "url": "uk/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/",
+    "body_excerpt": "В архітектурі Local-First усі фактури, прайси, контрагенти, API-ключі та сертифікати .p12 зберігаються виключно на вашому ПК (SQLite + апаратне шифрування Windows DPAPI). Ваші комерційні дані не потрапляють на сторонні сервери."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF для українців із JDG (ФОП) у Польщі — повний старт без стресу",
+    "description": "Ведете JDG (польський ФОП) у Польщі? Покроковий гід: як підключити KSeF 2.0 через Profil Zaufany або .p12 і працювати з українським/польським інтерфейсом.",
+    "keywords": [
+      "KSeF для українців у Польщі",
+      "KSeF для JDG ФОП",
+      "програма фактури Польща українською"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Бізнес у Польщі (JDG / Sp. z o.o.)",
+    "url": "uk/dla-ukraincow-w-polsce/ksef-dlya-fop-jdg-ukrainciv-u-polshchi/",
+    "body_excerpt": "Український підприємець із JDG у Польщі має доступ до KSeF за своїм PESEL (Profil Zaufany) та NIP. Fakturnik має повноцінний український інтерфейс, але формує бездоганні польські е-фактури FA(3), PDF і листи для польських контрагентів."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF для Sp. z o.o. українців у Польщі — ZAW-FA, печатка та бухгалтерія",
+    "description": "Як підключити KSeF для польської Sp. z o.o., якщо ви засновник з України? Форма ZAW-FA, сертифікат Тип 1/2 та передача документів бухгалтеру.",
+    "keywords": [
+      "Sp. z o.o. KSeF українці",
+      "ZAW-FA для спулки",
+      "KSeF для ТОВ у Польщі"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Бізнес у Польщі (JDG / Sp. z o.o.)",
+    "url": "uk/dla-ukraincow-w-polsce/spolka-z-oo-ukrainci-ksef-2026/",
+    "body_excerpt": "Sp. z o.o. без електронної печатки компанії має подати в податкову форму ZAW-FA. Після цього призначений член правління генерує сертифікат KSeF і підключає його в Fakturnik для виставлення та прийому всіх фактур фірми."
+  },
+  {
+    "lang": "uk",
+    "title": "Як не переплачувати за хмарні сервіси KSeF — переваги локальної програми",
+    "description": "Більшість хмарних платформ беруть щомісячну плату за ліміти фактур і тримають вашу базу у себе. Чому локальний Fakturnik вигідніший?",
+    "keywords": [
+      "програма KSeF без абонплати",
+      "локальний софт KSeF",
+      "економія на фактуруванні"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Бізнес у Польщі (JDG / Sp. z o.o.)",
+    "url": "uk/dla-ukraincow-w-polsce/yak-ne-platyty-za-khmarnyi-ksef-lokalna-prohrama/",
+    "body_excerpt": "На відміну від хмарних сервісів із лімітами на документи та платним OCR, Fakturnik працює на вашому ПК: має безкоштовний тариф Free, необмежений офлайн OCR і повний архів UPO у вас на диску."
+  },
+  {
+    "lang": "uk",
+    "title": "Як виставляти і сканувати фактури KSeF з телефона через безпечний QR-тунель",
+    "description": "Потрібно сфотографувати фактуру телефоном або виставити рахунок у дорозі? Як працює підключення за QR-кодом + 6-значний PIN у Fakturnik.",
+    "keywords": [
+      "KSeF з телефона",
+      "фото фактури з телефона в KSeF",
+      "мобільний доступ QR PIN"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Бізнес у Польщі (JDG / Sp. z o.o.)",
+    "url": "uk/dla-ukraincow-w-polsce/mobilnyi-dostup-do-ksef-qr-telefon/",
+    "body_excerpt": "Fakturnik дозволяє підключити смартфон до вашого ПК через одноразовий QR-код і 6-значний PIN (Wi-Fi, Tailscale або HTTPS-тунель Cloudflare). Зроблене на телефоні фото фактури миттєво підтягується у відкритий редактор на комп’ютері."
+  },
+  {
+    "lang": "uk",
+    "title": "Податковий календар у Польщі: дедлайни PIT/ZUS (20 число) і VAT/JPK_V7 (25 число)",
+    "description": "Як контролювати дедлайни PIT, ZUS і VAT та орієнтовну суму податку до сплати на основі фактур KSeF? Міні-дашборд KPI у Fakturnik.",
+    "keywords": [
+      "податковий календар Польща",
+      "дедлайни ZUS PIT VAT",
+      "дашборд податків JDG"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Бізнес у Польщі (JDG / Sp. z o.o.)",
+    "url": "uk/dla-ukraincow-w-polsce/podatkovi-dedlainy-pit-zus-vat-20-25/",
+    "body_excerpt": "У Польщі аванс PIT і внески ZUS сплачуються до 20 числа наступного місяця, а VAT / JPK_V7 — до 25 числа (з автоматичним перенесенням, якщо дата припадає на вихідний або свято). Fakturnik показує найближчі дедлайни й орієнтовний VAT на голов"
+  },
+  {
+    "lang": "uk",
+    "title": "Типові помилки при відправці в KSeF 2.0 та як Pre-Flight захищає від штрафів",
+    "description": "Помилковий NIP покупця, відсутня підстава при zw, неправильний P_14_1W у валюті або прострочений offline24. Топ-7 помилок у KSeF і як їх уникнути.",
+    "keywords": [
+      "типові помилки KSeF",
+      "штрафи KSeF Польща",
+      "як уникнути помилок KSeF"
+    ],
+    "category_slug": "dla-ukraincow-w-polsce",
+    "category_name": "Бізнес у Польщі (JDG / Sp. z o.o.)",
+    "url": "uk/dla-ukraincow-w-polsce/typovi-pomylky-ksef-shtrafy-perevirka/",
+    "body_excerpt": "Найпоширеніші помилки — невірна контрольна сума NIP, порожня підстава при ставці 'zw', неперерахований у злоті VAT для валютних фактур, IBAN поза Biała Lista понад 15 тис. PLN і пропуск терміну offline24. Pre-Flight у Fakturnik блокує їх ще"
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF для IT та програмістів на B2B (ричалт) — фактури в PLN, EUR і USD",
+    "description": "Маєте JDG в IT на ричалті? Як виставляти B2B-фактури в KSeF для польських компаній і замовників із ЄС чи США (EUR/USD, np II).",
+    "keywords": [
+      "KSeF для програміста B2B",
+      "KSeF IT ричалт Польща",
+      "фактура в EUR USD KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-dla-it-b2b-ryczalt-programista/",
+    "body_excerpt": "IT-спеціаліст на B2B зазвичай виставляє 1–3 фактури на місяць: для польської фірми через KSeF у PLN/EUR (з курсом НБП для VAT), а для ЄС/США — зі ставкою 'np II' та відправкою PDF клієнту на пошту."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF для e-commerce і продажів на Allegro — імпорт замовлень із CSV/Excel",
+    "description": "Продаєте на Allegro або у власному інтернет-магазині та виставляєте B2B-фактури в KSeF? Масовий імпорт із CSV/XLSX і пакетна відправка.",
+    "keywords": [
+      "KSeF Allegro",
+      "KSeF інтернет-магазин",
+      "масовий імпорт CSV KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-dla-ecommerce-allegro-sklep-internetowy/",
+    "body_excerpt": "В e-commerce ручне введення десятків замовлень неефективне. Вивантажте продажі у CSV або XLSX, імпортуйте в Fakturnik через авто-мапер колонок і відправте пакетом у KSeF."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF у будівництві: Split Payment (MPP), додаток №15 та перекази Elixir-0",
+    "description": "Будівельні роботи понад 15 000 PLN брутто вимагають у FA(3) позначки P_18A (MPP). Як уникнути помилок у будівельних фактурах та оплатах.",
+    "keywords": [
+      "KSeF будівництво Польща",
+      "Split Payment P_18A",
+      "додаток 15 VAT"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-w-budownictwie-mpp-odwrotne-obciazenie/",
+    "body_excerpt": "У будівельній галузі послуги з додатку №15 на суму ≥15 000 PLN брутто вимагають обов’язкового MPP (тег P_18A=1 у FA(3)) та спеціального формату банківського переказу."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF у транспорті та експедиції — валюти, курси НБП, GTU_13 і дати постачання",
+    "description": "Як виставляти транспортні й експедиційні фактури в KSeF FA(3)? Дата виконання послуги P_6, курс НБП в EUR та код GTU_13.",
+    "keywords": [
+      "KSeF транспорт Польща",
+      "GTU_13 експедиція",
+      "транспортна фактура EUR"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-transport-spedycja-cmr-waluty/",
+    "body_excerpt": "У транспорті критичні: точна дата надання послуги (P_6 за CMR), курс НБП за попередній робочий день і код GTU_13 для транспортно-складських послуг."
+  },
+  {
+    "lang": "uk",
+    "title": "Авансова фактура (ZAL) і підсумкова розрахункова (ROZ) у KSeF FA(3)",
+    "description": "Як у структурі FA(3) правильно пов’язати фінальну фактуру (ROZ) із номером KSeF попередньої авансової фактури (ZAL)?",
+    "keywords": [
+      "авансова фактура KSeF ZAL",
+      "розрахункова фактура ROZ FA(3)"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-faktura-zaliczkowa-i-koncowa-fa3/",
+    "body_excerpt": "У схемі FA(3) авансові рахунки мають тип RodzajFaktury=ZAL, а фінальні — ROZ із обов’язковим посиланням на номери KSeF попередніх авансів."
+  },
+  {
+    "lang": "uk",
+    "title": "Фактура VAT маржа у KSeF FA(3) — процедура P_PMarzy для комісів і турфірм",
+    "description": "Продаєте вживані товари (наприклад, авто) чи туристичні послуги за процедурою VAT marża? Як вказати P_PMarzy у структурі FA(3).",
+    "keywords": [
+      "фактура VAT маржа KSeF",
+      "P_PMarzy FA(3)",
+      "процедура маржі Польща"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-faktura-marza-procedury-szczegolne/",
+    "body_excerpt": "Для фактур VAT маржа у секції Adnotacje/PMarzy вказується P_PMarzy=1 та конкретна підстава (наприклад, P_PMarzy_2 для туризму або P_PMarzy_3_1 для вживаних товарів)."
+  },
+  {
+    "lang": "uk",
+    "title": "Самофактурування в KSeF 2.0 (позначка P_17=1) — як видати права?",
+    "description": "Покупець виставляє фактури від імені продавця? Правила самофактурування в KSeF: надання прав і тег P_17=1 у FA(3).",
+    "keywords": [
+      "самофактурування KSeF",
+      "P_17 FA(3)",
+      "права самофактурування"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-samofakturowanie-uprawnienia-fa3/",
+    "body_excerpt": "Самофактурування в KSeF потребує попередньої видачі прав від продавця покупцю в системі KSeF і заповнення тега P_17=1 у структурі FA(3)."
+  },
+  {
+    "lang": "uk",
+    "title": "Чек із NIP до 450 злотих (спрощена фактура) та KSeF — що змінюється?",
+    "description": "Чи мають чеки з NIP покупця до 450 PLN брутто (спрощені фактури) потрапляти до KSeF? Перехідний період і тип UPR у FA(3).",
+    "keywords": [
+      "чек з NIP 450 злотих KSeF",
+      "спрощена фактура UPR"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-faktura-uproszczona-paragon-z-nip-450-zl/",
+    "body_excerpt": "У структурі FA(3) для спрощених фактур передбачено тип RodzajFaktury=UPR. Касові чеки з NIP до 450 PLN мають перехідний період до кінця 2026 року, після чого також перейдуть у KSeF."
+  },
+  {
+    "lang": "uk",
+    "title": "Фактура-проформа та KSeF — чи потрібно відправляти її до Мінфіну?",
+    "description": "Чи потрапляє проформа в KSeF? Пояснюємо, чому проформа не є фіскальним документом, і як швидко перетворити її на e-фактуру FA(3).",
+    "keywords": [
+      "проформа KSeF",
+      "чи треба відправляти проформу в KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-faktura-proforma-czy-wysylac/",
+    "body_excerpt": "Проформа НЕ є фактурою в розумінні закону про VAT і НЕ відправляється до KSeF. Це лише комерційна пропозиція/рахунок на передоплату; у KSeF відправляється тільки фінальна VAT або авансова фактура."
+  },
+  {
+    "lang": "uk",
+    "title": "Зведена коригуюча фактура (знижка за період) у KSeF FA(3)",
+    "description": "Як виставити зведену коректу (наприклад, ретро-бонус чи знижку за місяць) на кілька фактур у структурі FA(3)?",
+    "keywords": [
+      "зведена коректа KSeF",
+      "знижка за період FA(3)"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-korekta-zbiorcza-rabat-fa3/",
+    "body_excerpt": "Зведена коректа у FA(3) використовує поле OkresFaKorygowanej (коли знижка охоплює весь період) або перелік блоків DaneFaKorygowanej із номерами KSeF відповідних фактур."
+  },
+  {
+    "lang": "uk",
+    "title": "Фактури B2C для фізичних осіб і KSeF — BrakID та відправка PDF поштою",
+    "description": "Іноді виставляєте іменні фактури фізичним особам без NIP? Як працює поле BrakID=1 у Podmiot2 та відправка PDF із QR-кодом.",
+    "keywords": [
+      "фактура для фізособи KSeF",
+      "B2C фактура Польща",
+      "BrakID=1"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-dla-konsumentow-b2c-osoby-prywatne/",
+    "body_excerpt": "Фактури для приватних осіб (B2C) не є обов’язковими для KSeF, але за бажання їх можна реєструвати добровільно — тоді в Podmiot2 ставиться прапорець BrakID=1."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF при оренді нерухомості та приміщень — рефактури комунальних і оренда",
+    "description": "Здаєте приміщення бізнесу чи перевиставляєте комунальні послуги? Коли потрібен KSeF і як автоматизувати щомісячні рахунки.",
+    "keywords": [
+      "KSeF оренда Польща",
+      "рефактура комунальних KSeF"
+    ],
+    "category_slug": "branze-i-scenariusze",
+    "category_name": "Галузі та спецсценарії",
+    "url": "uk/branze-i-scenariusze/ksef-najem-prywatny-i-nieruchomosci/",
+    "body_excerpt": "Оренда для бізнесу (B2B) і перевиставлення комунальних послуг підпадають під KSeF. Для регулярних щомісячних рахунків зручно використовувати функцію дублювання фактури."
+  },
+  {
+    "lang": "uk",
+    "title": "Як автоматично завантажувати вхідні (витратні) фактури з KSeF на комп’ютер?",
+    "description": "Із 2026 року постачальники не мусять слати фактури поштою — їх треба забирати з KSeF. Як працює автосинхронізація Subject2 і фільтр спаму у Fakturnik.",
+    "keywords": [
+      "як скачати вхідні фактури з KSeF",
+      "витратні фактури KSeF",
+      "синхронізація Subject2"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/jak-pobrac-faktury-zakupowe-z-ksef/",
+    "body_excerpt": "Fakturnik підключається до KSeF 2.0 (Subject2), завантажує нові витратні фактури на ваш NIP, рендерить їх у зручний 1-сторінковий PDF і дозволяє відсіювати помилкові/спам-документи."
+  },
+  {
+    "lang": "uk",
+    "title": "Як перевірити справжність фактури KSeF за номером або QR-кодом?",
+    "description": "Отримали PDF-фактуру від постачальника? Як перевірити її реальність у KSeF за QR-кодом KOD I та 35-значним номером KSeF.",
+    "keywords": [
+      "перевірка фактури KSeF",
+      "номер KSeF",
+      "QR код фактура"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/jak-sprawdzic-fakture-ksef-po-numerze/",
+    "body_excerpt": "Кожна зареєстрована фактура отримує унікальний 35-значний номер KSeF (наприклад, 5260250995-20260401-XXXXXX-XX) та QR-код KOD I із SHA-256 хешем XML-файлу."
+  },
+  {
+    "lang": "uk",
+    "title": "Токен KSeF чи сертифікат .p12? Що обрати у KSeF 2.0",
+    "description": "Порівняння методів авторизації в KSeF 2.0: сертифікат KSeF Тип 1/2 (.p12), XAdES та Profil Zaufany. Що обрати на практиці?",
+    "keywords": [
+      "токен KSeF чи сертифікат",
+      "авторизація KSeF 2.0"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/",
+    "body_excerpt": "У KSeF 2.0 основним надійним інструментом стають сертифікати KSeF (Тип 1 для API та Тип 2 для offline24 QR) у файлі .p12. Для рідких відправок підходить також Profil Zaufany."
+  },
+  {
+    "lang": "uk",
+    "title": "Коригуюча нота (nota korygująca) у KSeF — чому зникає та чим замінити?",
+    "description": "В обов’язковому KSeF покупець більше не може виставити ноту коригуючу навіть при помилці в назві чи адресі. Як виправляти реквізити через KOR.",
+    "keywords": [
+      "коригуюча нота KSeF",
+      "помилка в реквізитах KSeF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/nota-korygujaca-w-ksef-czy-istnieje/",
+    "body_excerpt": "У KSeF скасовано коригуючі ноти від покупця. Будь-яку помилку (навіть у назві чи адресі) має виправити продавець шляхом виставлення фактури KOR у KSeF."
+  },
+  {
+    "lang": "uk",
+    "title": "Найчастіші помилки валідації XSD FA(3) 1-0E та їх швидке вирішення",
+    "description": "Помилка XSD у KSeF (порядок тегів, формат дати, порожні JST/GV)? Як локальна XSD-перевірка усуває 100% технічних відмов.",
+    "keywords": [
+      "помилки XSD FA(3)",
+      "валідація FA3_schemat.xsd"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/bledy-walidacji-schema-fa3-1-0e-rozwiazania/",
+    "body_excerpt": "Більшість технічних відмов KSeF спричинена порушенням порядку тегів XSD, формату дати або відсутністю JST/GV. Fakturnik перевіряє XML локально за офіційним FA3_schemat.xsd ще до запиту на сервер."
+  },
+  {
+    "lang": "uk",
+    "title": "Ліміти запитів KSeF API (помилка 429) і пакетна відправка великих обсягів",
+    "description": "Відправляєте десятки чи сотні фактур одночасно? Як працює автоповтор при коді 429 (Retry-After) та пакетна відправка у Fakturnik.",
+    "keywords": [
+      "ліміт KSeF 429",
+      "пакетна відправка KSeF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/limity-api-ksef-429-paczki-batch/",
+    "body_excerpt": "API KSeF 2.0 має ліміти на частоту запитів (HTTP 429). Клієнт у Fakturnik автоматично зчитує заголовок Retry-After, робить паузу та повторює відправку чи завантаження UPO без збоїв."
+  },
+  {
+    "lang": "uk",
+    "title": "Курс НБП на коригуючій фактурі в іноземній валюті у KSeF",
+    "description": "Який курс валюти застосовувати при створенні коректи (KOR) в EUR або USD у KSeF? Історичний курс проти поточного.",
+    "keywords": [
+      "курс НБП коректа KSeF",
+      "коригуюча фактура в EUR"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/kurs-nbp-na-fakturze-korygujacej-ksef/",
+    "body_excerpt": "При виправленні помилки чи поверненні зазвичай береться історичний курс первинної фактури, а при новій знижці — курс НБП перед датою коректи. У Fakturnik можна залишити старий курс або підтягнути новий із НБП."
+  },
+  {
+    "lang": "uk",
+    "title": "Як перенести базу фактур KSeF і архів UPO на новий комп’ютер?",
+    "description": "Змінюєте ноутбук із Windows? Як в 1 клік зробити ACID-бекап бази SQLite та перенести всі фактури й архів UPO.",
+    "keywords": [
+      "перенесення бази KSeF",
+      "бекап Fakturnik",
+      "новий комп'ютер фактури"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/jak-przeniesc-archiwum-faktur-ksef-na-nowy-komputer/",
+    "body_excerpt": "Усі дані Fakturnik лежать в одній папці %APPDATA%\\KSeFBridge (database.sqlite та archive/upo). У Налаштуваннях можна за секунду створити цілісний ZIP-бекап бази."
+  },
+  {
+    "lang": "uk",
+    "title": "Відправка фактури KSeF клієнту на e-mail (.eml + вкладення PDF із QR-кодом)",
+    "description": "Як відправити закордонному клієнту або в режимі offline24 готовий PDF із QR-кодом в 1 клік? Генератор чернеток .eml у Fakturnik.",
+    "keywords": [
+      "відправка фактури поштою KSeF",
+      "чернетка eml PDF"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/wysylka-faktury-ksef-mailem-do-klienta-pdf/",
+    "body_excerpt": "Кнопка «Надіслати e-mail» у редакторі Fakturnik генерує PDF із QR-кодом, формує готовий лист .eml польською мовою (із сумою, номером і адресою клієнта) та відкриває його у вашому поштовому клієнті (наприклад, Outlook)."
+  },
+  {
+    "lang": "uk",
+    "title": "Як працює шифрування Windows DPAPI для сертифікатів KSeF і API-ключів?",
+    "description": "Чому Fakturnik використовує нативний Windows DPAPI (CryptProtectData) замість звичайних конфігів? Огляд криптографічного захисту.",
+    "keywords": [
+      "Windows DPAPI захист",
+      "безпека сертифіката p12"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/przechowywanie-certyfikatu-p12-windows-dpapi/",
+    "body_excerpt": "Windows DPAPI шифрує чутливі дані (файли .p12, паролі, токени сесій та API-ключі) ключами, прив’язаними до поточного користувача Windows і конкретного ПК."
+  },
+  {
+    "lang": "uk",
+    "title": "Чи можна скасувати або видалити відправлену фактуру в KSeF? (Коректа до нуля)",
+    "description": "Відправлену в KSeF фактуру не можна видалити чи відредагувати. Як правильно обнулити помилковий документ через коректу KOR.",
+    "keywords": [
+      "скасування фактури KSeF",
+      "як видалити фактуру в KSeF",
+      "коректа до нуля"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/anulowanie-faktury-w-ksef-czy-mozliwe/",
+    "body_excerpt": "У KSeF не існує кнопки «видалити» або «скасувати» для документа з номером KSeF. Єдиний законний спосіб — виставити коригуючу фактуру (KOR), яка обнуляє позиції до 0,00 PLN."
+  },
+  {
+    "lang": "uk",
+    "title": "KSeF 2.0 проти KSeF 1.0 — головні технічні та бізнесові зміни",
+    "description": "Чим нова архітектура KSeF 2.0 (схема FA(3) 1-0E, offline24, сертифікати Тип 1/2, QR-коди KOD I/II) відрізняється від старого KSeF 1.0?",
+    "keywords": [
+      "KSeF 2.0 vs KSeF 1.0",
+      "зміни KSeF 2026"
+    ],
+    "category_slug": "praktyka-ksef-i-prawo",
+    "category_name": "Практика KSeF, помилки та безпека",
+    "url": "uk/praktyka-ksef-i-prawo/ksef-2-0-vs-1-0-co-sie-zmienilo/",
+    "body_excerpt": "KSeF 2.0 приносить обов’язкову схему FA(3) 1-0E замість FA(2), режим offline24 (1 робочий день на досилання), сертифікати Тип 1 (API) і Тип 2 (офлайн QR) та обов’язкові QR-коди KOD I/II."
+  }
+]

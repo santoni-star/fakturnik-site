@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk" data-root="../../../" data-lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Обов’язкові та опційні поля FA(3): P_1, P_1M, P_2, P_6, P_15 | Fakturnik</title>
+  <meta name="description" content="Детальна карта головних полів фактури KSeF FA(3): дата виставлення P_1, місце P_1M, номер P_2, дата продажу P_6 та сума брутто P_15." />
+  <meta name="keywords" content="P_1 P_1M P_2 P_15 FA(3), обов&#x27;язкові поля KSeF, Miejsce wystawienia P_1M" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/uk/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Обов’язкові та опційні поля FA(3): P_1, P_1M, P_2, P_6, P_15 | Fakturnik" />
+  <meta property="og:description" content="Детальна карта головних полів фактури KSeF FA(3): дата виставлення P_1, місце P_1M, номер P_2, дата продажу P_6 та сума брутто P_15." />
+  <meta property="og:url" content="https://fakturnik.pl/uk/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Обов’язкові та опційні поля FA(3): P_1, P_1M, P_2, P_6, P_15", "description": "Детальна карта головних полів фактури KSeF FA(3): дата виставлення P_1, місце P_1M, номер P_2, дата продажу P_6 та сума брутто P_15.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "uk", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чи обов’язкове поле P_1M для KSeF?", "acceptedAnswer": {"@type": "Answer", "text": "Технічно в XSD FA(3) поле P_1M опційне, але контрагенти часто очікують його на PDF. Fakturnik підставляє місто автоматично."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["uk"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../uk/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../uk/ohlyad-prohramy/">Огляд і Відео</a><a href="../../../uk/#baza-wiedzy">База знань</a><a href="../../../uk/#cennik">Тарифи</a><a href="../../../uk/poshuk/">Пошук</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Пошук статей, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../pl/podstawy-fa3/struktura-xml-fa3-pola-obowiazkowe/" title="Switch language">🇵🇱 PL</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити безкоштовно</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Головна</a> ›
+    <a href="../">Основи KSeF та FA(3)</a> ›
+    <span>Обов’язкові та опційні поля FA(3): P_1, P_1M, P_2, P_6, P_15</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Основи KSeF та FA(3)</span>
+      <h1>Обов’язкові та опційні поля FA(3): P_1, P_1M, P_2, P_6, P_15</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Коротко (головне):</strong>
+        У схемі FA(3) поля P_1 (дата виставлення), P_2 (номер фактури), KodWaluty та P_15 (загальна сума брутто) є суворо обов’язковими. Поле P_1M (місце виставлення) у XSD опційне, але звичне для польського документообігу.
+      </div>
+
+      <h2 id="lt-fa-gt">Головні теги всередині секції &amp;lt;Fa&amp;gt;</h2>
+
+<table>
+  <thead><tr><th>XML-тег</th><th>Назва в редакторі</th><th>Обов’язковість</th></tr></thead>
+  <tbody>
+    <tr><td><code>KodWaluty</code></td><td>Валюта (PLN, EUR тощо)</td><td>Обов’язкове</td></tr>
+    <tr><td><code>P_1</code></td><td>Дата виставлення (РРРР-ММ-ДД)</td><td>Обов’язкове</td></tr>
+    <tr><td><code>P_1M</code></td><td>Місце виставлення (напр. Warszawa)</td><td>Опційне (автопідстановка у Fakturnik)</td></tr>
+    <tr><td><code>P_2</code></td><td>Порядковий номер фактури</td><td>Обов’язкове</td></tr>
+    <tr><td><code>P_6</code></td><td>Дата постачання / послуги</td><td>Опційне, якщо збігається з P_1</td></tr>
+    <tr><td><code>P_15</code></td><td>Загальна сума до сплати (брутто)</td><td>Обов’язкове</td></tr>
+  </tbody>
+</table><h2 id="fakturnik">Миттєвий контроль у Fakturnik</h2>
+
+<p>Під час заповнення <strong>Fakturnik</strong> у реальному часі показує статус готовності (<code>✓ Gotowa do KSeF</code> або перелік відсутніх полів), а при перевірці підсвічує проблемні інпути червоною рамкою.</p>
+
+      <div class="cta-inline">
+        <h3>Спробуйте Fakturnik безкоштовно на Windows</h3>
+        <p>Автоматичний експорт XML FA(3), офлайн OCR для PDF і фото, живий перегляд PDF та автоархів UPO без жодних комісій.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Часті питання (FAQ)</h2>
+      <details class="faq-item"><summary>Чи обов’язкове поле P_1M для KSeF?</summary><p>Технічно в XSD FA(3) поле P_1M опційне, але контрагенти часто очікують його на PDF. Fakturnik підставляє місто автоматично.</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Зміст статті</strong>
+        <ul class="toc-list">
+          <li><a href="#lt-fa-gt">Головні теги всередині секції &amp;lt;Fa&amp;gt;</a></li><li><a href="#fakturnik">Миттєвий контроль у Fakturnik</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Локальний софт для KSeF FA(3) із вбудованим OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Схожі матеріали</strong>
+        <ul class="toc-list"><li><a href="../faktury-ksef-fa3-przewodnik-2026/">Фактури KSeF FA(3) — повний гід зі структури 1-0E (2026)</a></li><li><a href="../jak-wystawic-fakture-ksef-za-darmo/">Як виставити і відправити фактуру в KSeF безкоштовно у 2026 році</a></li><li><a href="../obowiazkowy-ksef-2026-terminy-kogo-dotyczy/">Обов’язковий KSeF 2026 — терміни впровадження та кого стосується</a></li><li><a href="../faktura-korygujaca-kor-ksef-stanprzed/">Коригуюча фактура (KOR) у KSeF FA(3): режим StanPrzed=1 і DaneFaKorygowanej</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Локальна програма для Windows із мобільним доступом HTTPS+QR для KSeF 2.0 та FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Категорії</h4>
+        <ul>
+          <li><a href="../../../uk/podstawy-fa3/">Основи KSeF та FA(3)</a></li><li><a href="../../../uk/ocr-i-konwersja/">OCR, PDF і Excel → FA(3)</a></li><li><a href="../../../uk/offline-i-certyfikaty/">Offline24, Сертифікати та QR</a></li><li><a href="../../../uk/podatki-i-walidacja/">Валідація, Biała Lista та НБП</a></li><li><a href="../../../uk/ksiegowosc-i-archiwum/">Бухгалтерія, UPO та JPK</a></li><li><a href="../../../uk/dla-ukraincow-w-polsce/">Бізнес у Польщі (JDG / Sp. z o.o.)</a></li><li><a href="../../../uk/branze-i-scenariusze/">Галузі та спецсценарії</a></li><li><a href="../../../uk/praktyka-ksef-i-prawo/">Практика KSeF, помилки та безпека</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити v3.6.0 (Windows)</a></li>
+          <li><a href="../../../uk/poshuk/">Пошук по базі знань</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Мови</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>
