@@ -92,6 +92,7 @@ def _base_html(
   <meta name="description" content="{html.escape(description)}" />
   {kw_meta}
   <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="MoEjhSdo-yvPlI6c91wWWTJ-Q0SX_0Hc9vwNRJgsa2g" />
   <link rel="canonical" href="{SITE_ORIGIN}/{canonical_path.lstrip('/')}" />{alt_links}
   <meta property="og:type" content="website" />
   <meta property="og:title" content="{html.escape(title)}" />
