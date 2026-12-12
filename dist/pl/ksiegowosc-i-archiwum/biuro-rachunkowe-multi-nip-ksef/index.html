@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KSeF dla biura rachunkowego — obsługa wielu NIP (Multi-NIP) i Mini-EOD | Fakturnik</title>
+  <meta name="description" content="Zarządzasz księgowością kilkunastu lub kilkudziesięciu klientów? Zobacz tryb Multi-NIP, masową synchronizację sync-all oraz oznaczanie kosztów (MPK) w Fakturnik Biuro." />
+  <meta name="keywords" content="KSeF biuro rachunkowe, Multi-NIP KSeF, masowa synchronizacja KSeF" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KSeF dla biura rachunkowego — obsługa wielu NIP (Multi-NIP) i Mini-EOD | Fakturnik" />
+  <meta property="og:description" content="Zarządzasz księgowością kilkunastu lub kilkudziesięciu klientów? Zobacz tryb Multi-NIP, masową synchronizację sync-all oraz oznaczanie kosztów (MPK) w Fakturnik Biuro." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "KSeF dla biura rachunkowego — obsługa wielu NIP (Multi-NIP) i Mini-EOD", "description": "Zarządzasz księgowością kilkunastu lub kilkudziesięciu klientów? Zobacz tryb Multi-NIP, masową synchronizację sync-all oraz oznaczanie kosztów (MPK) w Fakturnik Biuro.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "pl", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ile firm (NIP) obsługuje plan Biuro?", "acceptedAnswer": {"@type": "Answer", "text": "Plan Biuro obsługuje do 100 profili podatników NIP w jednej lokalnej bazie."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../../pl/#cennik">Cennik</a><a href="../../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../uk/ksiegowosc-i-archiwum/biuro-rachunkowe-multi-nip-ksef/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Strona główna</a> ›
+    <a href="../">Księgowość, UPO i JPK</a> ›
+    <span>KSeF dla biura rachunkowego — obsługa wielu NIP (Multi-NIP) i Mini-EOD</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Księgowość, UPO i JPK</span>
+      <h1>KSeF dla biura rachunkowego — obsługa wielu NIP (Multi-NIP) i Mini-EOD</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Najważniejsze w skrócie:</strong>
+        W trybie Multi-NIP Fakturnik pozwala przełączać się między profilami klientów (aż do 100 NIP w planie Biuro), synchronizować wszystkie firmy jednym przyciskiem sync-all, przypisywać kategorie/MPK i odfiltrowywać dokumenty NKUP lub spam przed eksportem do FK.
+      </div>
+
+      <h2 id="porz-dek-w-dokumentach-kosztowych-klient-w">Porządek w dokumentach kosztowych klientów</h2>
+
+<ul>
+  <li><strong>Statusy Mini-EOD:</strong> oznaczaj faktury jako <em>Zaksięgowana</em>, <em>Odrzucona / Błąd</em> lub <em>Prywatna (NKUP)</em>.</li>
+  <li><strong>Oddzielne katalogi UPO:</strong> każde biuro i każdy klient ma własny podfolder <code>archive/upo/{NIP}/{RRRR-MM}/</code>.</li>
+  <li><strong>Brak opłat za każdą fakturę:</strong> płacisz stały plan za stanowisko bez prowizji od liczby dokumentów.</li>
+</ul>
+
+      <div class="cta-inline">
+        <h3>Przetestuj Fakturnik za darmo na Windows</h3>
+        <p>Automatyczne XML FA(3), darmowy offline OCR dla PDF i zdjęć, podgląd PDF na żywo oraz pełne archiwum UPO bez prowizji.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Najczęstsze pytania (FAQ)</h2>
+      <details class="faq-item"><summary>Ile firm (NIP) obsługuje plan Biuro?</summary><p>Plan Biuro obsługuje do 100 profili podatników NIP w jednej lokalnej bazie.</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Spis treści</strong>
+        <ul class="toc-list">
+          <li><a href="#porz-dek-w-dokumentach-kosztowych-klient-w">Porządek w dokumentach kosztowych klientów</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Lokalny program do KSeF FA(3) z wbudowanym OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Powiązane poradniki</strong>
+        <ul class="toc-list"><li><a href="../upo-ksef-archiwum-5-lat-pdf-xml/">UPO z KSeF — jak pobierać, drukować do PDF i archiwizować przez 5 lat</a></li><li><a href="../eksport-fakturownia-infakt-api-ksef/">Integracja KSeF z Fakturownia.pl i inFakt.pl — API, JSON i CSV</a></li><li><a href="../insert-epp-comarch-optima-symfonia-jpk-fa/">Eksport KSeF do InsERT (.epp), Comarch Optima XML, Symfonia FK i JPK_FA(4)</a></li><li><a href="../elixir-0-pli-przelewy-bankowe-ksef-qr-zbp/">Przelewy bankowe Elixir-0 (.pli) z numerem KSeF i kodami QR ZBP 2D</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

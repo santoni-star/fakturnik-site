@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Local-First, Windows DPAPI i RODO — dlaczego Twoje faktury nie powinny leżeć w chmurze | Fakturnik</title>
+  <meta name="description" content="Dlaczego lokalna baza SQLite szyfrowana przez Windows DPAPI jest bezpieczniejsza dla księgowości niż tanie programy chmurowe? Analiza prywatności i RODO." />
+  <meta name="keywords" content="Local-First KSeF RODO, Windows DPAPI bezpieczeństwo, lokalny program do faktur bez chmury" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Local-First, Windows DPAPI i RODO — dlaczego Twoje faktury nie powinny leżeć w chmurze | Fakturnik" />
+  <meta property="og:description" content="Dlaczego lokalna baza SQLite szyfrowana przez Windows DPAPI jest bezpieczniejsza dla księgowości niż tanie programy chmurowe? Analiza prywatności i RODO." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Local-First, Windows DPAPI i RODO — dlaczego Twoje faktury nie powinny leżeć w chmurze", "description": "Dlaczego lokalna baza SQLite szyfrowana przez Windows DPAPI jest bezpieczniejsza dla księgowości niż tanie programy chmurowe? Analiza prywatności i RODO.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "pl", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy Fakturnik wysyła moje faktury do jakiejkolwiek chmury podczas zwykłej pracy?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Program łączy się wyłącznie z oficjalnymi API (KSeF MF, Biała Lista, NBP, VIES) oraz opcjonalnie z wybraną przez Ciebie Fakturownią/inFaktem."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../../pl/#cennik">Cennik</a><a href="../../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../uk/ksiegowosc-i-archiwum/bezpieczenstwo-danych-dpapi-local-first-rodo/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Strona główna</a> ›
+    <a href="../">Księgowość, UPO i JPK</a> ›
+    <span>Local-First, Windows DPAPI i RODO — dlaczego Twoje faktury nie powinny leżeć w chmurze</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Księgowość, UPO i JPK</span>
+      <h1>Local-First, Windows DPAPI i RODO — dlaczego Twoje faktury nie powinny leżeć w chmurze</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Najważniejsze w skrócie:</strong>
+        W architekturze Local-First wszystkie faktury, ceny, baza kontrahentów, tokeny API i certyfikaty .p12 pozostają wyłącznie na Twoim dysku (SQLite + sprzętowe szyfrowanie Windows DPAPI). Nawet w razie awarii chmury masz pełny dostęp do swojego archiwum.
+      </div>
+
+      <h2 id="pe-na-kontrola-nad-kopi-zapasow">Pełna kontrola nad kopią zapasową</h2>
+
+<p>W każdej chwili możesz wykonać spójny backup ACID bazy danych SQLite jednym kliknięciem w Ustawieniach (ZIP) i zapisać go na własnym dysku zewnętrznym lub firmowym NAS.</p>
+
+      <div class="cta-inline">
+        <h3>Przetestuj Fakturnik za darmo na Windows</h3>
+        <p>Automatyczne XML FA(3), darmowy offline OCR dla PDF i zdjęć, podgląd PDF na żywo oraz pełne archiwum UPO bez prowizji.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Najczęstsze pytania (FAQ)</h2>
+      <details class="faq-item"><summary>Czy Fakturnik wysyła moje faktury do jakiejkolwiek chmury podczas zwykłej pracy?</summary><p>Nie. Program łączy się wyłącznie z oficjalnymi API (KSeF MF, Biała Lista, NBP, VIES) oraz opcjonalnie z wybraną przez Ciebie Fakturownią/inFaktem.</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Spis treści</strong>
+        <ul class="toc-list">
+          <li><a href="#pe-na-kontrola-nad-kopi-zapasow">Pełna kontrola nad kopią zapasową</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Lokalny program do KSeF FA(3) z wbudowanym OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Powiązane poradniki</strong>
+        <ul class="toc-list"><li><a href="../upo-ksef-archiwum-5-lat-pdf-xml/">UPO z KSeF — jak pobierać, drukować do PDF i archiwizować przez 5 lat</a></li><li><a href="../eksport-fakturownia-infakt-api-ksef/">Integracja KSeF z Fakturownia.pl i inFakt.pl — API, JSON i CSV</a></li><li><a href="../insert-epp-comarch-optima-symfonia-jpk-fa/">Eksport KSeF do InsERT (.epp), Comarch Optima XML, Symfonia FK i JPK_FA(4)</a></li><li><a href="../elixir-0-pli-przelewy-bankowe-ksef-qr-zbp/">Przelewy bankowe Elixir-0 (.pli) z numerem KSeF i kodami QR ZBP 2D</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

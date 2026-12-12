@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk" data-root="../../" data-lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Валідація, Biała Lista та НБП — KSeF FA(3) | Fakturnik</title>
+  <meta name="description" content="Валідація XSD FA(3), Biała Lista VAT, курси НБП, Split Payment (MPP), GTU та VIES." />
+  
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/uk/podatki-i-walidacja/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/podatki-i-walidacja/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/podatki-i-walidacja/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/podatki-i-walidacja/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Валідація, Biała Lista та НБП — KSeF FA(3) | Fakturnik" />
+  <meta property="og:description" content="Валідація XSD FA(3), Biała Lista VAT, курси НБП, Split Payment (MPP), GTU та VIES." />
+  <meta property="og:url" content="https://fakturnik.pl/uk/podatki-i-walidacja/" />
+  <link rel="stylesheet" href="../../static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../uk/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../uk/ohlyad-prohramy/">Огляд і Відео</a><a href="../../uk/#baza-wiedzy">База знань</a><a href="../../uk/#cennik">Тарифи</a><a href="../../uk/poshuk/">Пошук</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Пошук статей, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../pl/podatki-i-walidacja/" title="Switch language">🇵🇱 PL</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити безкоштовно</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container section">
+  <nav class="breadcrumbs"><a href="../">Головна</a> › <span>Валідація, Biała Lista та НБП</span></nav>
+  <div class="section-head">
+    <h1>Валідація, Biała Lista та НБП</h1>
+    <p>Валідація XSD FA(3), Biała Lista VAT, курси НБП, Split Payment (MPP), GTU та VIES.</p>
+  </div>
+  <div class="grid-3"><article class="card"><span class="tag">Валідація, Biała Lista та НБП</span><h3><a href="walidacja-xsd-fa3-przed-wysylka/">Валідація XSD FA(3) перед відправкою в KSeF — понад 20 правил Pre-Flight</a></h3><p>Чому KSeF відхиляє фактури навіть із валідним XML? Як 3-рівнева перевірка Pre-Flight у Fakturnik знаходить помилки NIP, сум VAT, дат і GTU до відправки.</p></article><article class="card"><span class="tag">Валідація, Biała Lista та НБП</span><h3><a href="biala-lista-vat-weryfikacja-iban-ksef/">Biała Lista VAT і перевірка рахунку IBAN у фактурах KSeF понад 15 000 PLN</a></h3><p>Оплата понад 15 000 PLN на рахунок поза Biała Lista загрожує санкціями. Як Fakturnik автоматично перевіряє NIP і IBAN через API Мінфіну.</p></article><article class="card"><span class="tag">Валідація, Biała Lista та НБП</span><h3><a href="faktura-walutowa-eur-usd-kurs-nbp-ksef/">Фактура в EUR або USD у KSeF — автокурс НБП Таблиця A та поле P_14_xW</a></h3><p>Як виставити валютну фактуру в KSeF FA(3)? Обов’язковий перерахунок суми VAT у PLN (P_14_1W) за курсом НБП за попередній робочий день.</p></article><article class="card"><span class="tag">Валідація, Biała Lista та НБП</span><h3><a href="split-payment-mpp-gtu-jst-gv-fa3/">Split Payment (MPP), коди GTU_01–13 та прапорці JST і GV у FA(3)</a></h3><p>Коли у фактурі KSeF обов’язкова позначка MPP (P_18A), коли потрібні коди GTU і що вказувати в полях JST та GV.</p></article><article class="card"><span class="tag">Валідація, Biała Lista та НБП</span><h3><a href="vies-vat-ue-faktury-zagraniczne-ksef/">Перевірка VAT UE (VIES) та закордонні фактури (np II / WDT) у KSeF</a></h3><p>Як виставити фактуру в KSeF для клієнта з Німеччини, США чи іншої країни без польського NIP? Перевірка VIES і поле BrakID.</p></article><article class="card"><span class="tag">Валідація, Biała Lista та НБП</span><h3><a href="duplikaty-faktur-i-bledy-daty-wystawienia/">Як уникнути дублікатів фактур і помилок дати виставлення (P_1) у KSeF</a></h3><p>KSeF відхиляє дублікати номерів і контролює дату виставлення. Як автонумерація, перевірка дублікатів і попередження P_1 рятують від помилок.</p></article></div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Локальна програма для Windows із мобільним доступом HTTPS+QR для KSeF 2.0 та FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Категорії</h4>
+        <ul>
+          <li><a href="../../uk/podstawy-fa3/">Основи KSeF та FA(3)</a></li><li><a href="../../uk/ocr-i-konwersja/">OCR, PDF і Excel → FA(3)</a></li><li><a href="../../uk/offline-i-certyfikaty/">Offline24, Сертифікати та QR</a></li><li><a href="../../uk/podatki-i-walidacja/">Валідація, Biała Lista та НБП</a></li><li><a href="../../uk/ksiegowosc-i-archiwum/">Бухгалтерія, UPO та JPK</a></li><li><a href="../../uk/dla-ukraincow-w-polsce/">Бізнес у Польщі (JDG / Sp. z o.o.)</a></li><li><a href="../../uk/branze-i-scenariusze/">Галузі та спецсценарії</a></li><li><a href="../../uk/praktyka-ksef-i-prawo/">Практика KSeF, помилки та безпека</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити v3.6.0 (Windows)</a></li>
+          <li><a href="../../uk/poshuk/">Пошук по базі знань</a></li>
+          <li><a href="../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Мови</h4>
+        <ul>
+          <li><a href="../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../static/app.js" defer></script>
+</body>
+</html>

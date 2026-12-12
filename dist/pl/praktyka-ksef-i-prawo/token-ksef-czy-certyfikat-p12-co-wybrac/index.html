@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Token KSeF czy certyfikat .p12? Co wybrać w KSeF 2.0 | Fakturnik</title>
+  <meta name="description" content="Porównanie uwierzytelniania w KSeF 2.0: certyfikat KSeF Typ 1/2 (.p12), podpis XAdES oraz Profil Zaufany. Co jest najwygodniejsze w codziennej pracy?" />
+  <meta name="keywords" content="token KSeF czy certyfikat, certyfikat KSeF 2.0, uwierzytelnianie KSeF" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Token KSeF czy certyfikat .p12? Co wybrać w KSeF 2.0 | Fakturnik" />
+  <meta property="og:description" content="Porównanie uwierzytelniania w KSeF 2.0: certyfikat KSeF Typ 1/2 (.p12), podpis XAdES oraz Profil Zaufany. Co jest najwygodniejsze w codziennej pracy?" />
+  <meta property="og:url" content="https://fakturnik.pl/pl/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Token KSeF czy certyfikat .p12? Co wybrać w KSeF 2.0", "description": "Porównanie uwierzytelniania w KSeF 2.0: certyfikat KSeF Typ 1/2 (.p12), podpis XAdES oraz Profil Zaufany. Co jest najwygodniejsze w codziennej pracy?", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "pl", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy Fakturnik przechowuje hasło do mojego certyfikatu .p12 w bazie w formie jawnej?", "acceptedAnswer": {"@type": "Answer", "text": "Nigdy — zarówno plik .p12, jak i jego hasło są szyfrowane sprzętowo przez Windows DPAPI (CryptProtectData)."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../../pl/#cennik">Cennik</a><a href="../../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../uk/praktyka-ksef-i-prawo/token-ksef-czy-certyfikat-p12-co-wybrac/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Strona główna</a> ›
+    <a href="../">Praktyka KSeF, błędy i bezpieczeństwo</a> ›
+    <span>Token KSeF czy certyfikat .p12? Co wybrać w KSeF 2.0</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Praktyka KSeF, błędy i bezpieczeństwo</span>
+      <h1>Token KSeF czy certyfikat .p12? Co wybrać w KSeF 2.0</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Najważniejsze w skrócie:</strong>
+        W KSeF 2.0 kluczową rolę przejmują dedykowane certyfikaty KSeF (Typ 1 do sesji API oraz Typ 2 do kodów QR offline24) w pliku .p12. Dla sporadycznej pracy świetnie sprawdza się Profil Zaufany.
+      </div>
+
+      <h2 id="dlaczego-warto-wgra-p12-do-fakturnik">Dlaczego warto wgrać .p12 do Fakturnik?</h2>
+
+<p>Z wgranym certyfikatem <code>.p12</code> (chronionym przez Windows DPAPI) <strong>Fakturnik</strong> odnawia sesję automatycznie w tle — wysyłasz faktury i pobierasz UPO jednym kliknięciem bez ciągłego logowania.</p>
+
+      <div class="cta-inline">
+        <h3>Przetestuj Fakturnik za darmo na Windows</h3>
+        <p>Automatyczne XML FA(3), darmowy offline OCR dla PDF i zdjęć, podgląd PDF na żywo oraz pełne archiwum UPO bez prowizji.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Najczęstsze pytania (FAQ)</h2>
+      <details class="faq-item"><summary>Czy Fakturnik przechowuje hasło do mojego certyfikatu .p12 w bazie w formie jawnej?</summary><p>Nigdy — zarówno plik .p12, jak i jego hasło są szyfrowane sprzętowo przez Windows DPAPI (CryptProtectData).</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Spis treści</strong>
+        <ul class="toc-list">
+          <li><a href="#dlaczego-warto-wgra-p12-do-fakturnik">Dlaczego warto wgrać .p12 do Fakturnik?</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Lokalny program do KSeF FA(3) z wbudowanym OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Powiązane poradniki</strong>
+        <ul class="toc-list"><li><a href="../jak-pobrac-faktury-zakupowe-z-ksef/">Jak pobierać faktury zakupowe (kosztowe) z KSeF automatycznie na komputer?</a></li><li><a href="../jak-sprawdzic-fakture-ksef-po-numerze/">Jak sprawdzić autentyczność faktury KSeF po numerze lub kodzie QR?</a></li><li><a href="../nota-korygujaca-w-ksef-czy-istnieje/">Nota korygująca w KSeF — dlaczego znika i jak ją zastąpić?</a></li><li><a href="../bledy-walidacji-schema-fa3-1-0e-rozwiazania/">Najczęstsze błędy walidacji XSD FA(3) 1-0E i szybkie rozwiązania</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jak uniknąć duplikatów faktur i błędów daty wystawienia (P_1) w KSeF | Fakturnik</title>
+  <meta name="description" content="KSeF odrzuca zduplikowane numery faktur (kod 440) i pilnuje daty wystawienia. Zobacz, jak autonumeracja, kontrola duplikatów i ostrzeżenie P_1 chronią przed błędem." />
+  <meta name="keywords" content="duplikat faktury KSeF, data wystawienia P_1 KSeF, autonumeracja faktur" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jak uniknąć duplikatów faktur i błędów daty wystawienia (P_1) w KSeF | Fakturnik" />
+  <meta property="og:description" content="KSeF odrzuca zduplikowane numery faktur (kod 440) i pilnuje daty wystawienia. Zobacz, jak autonumeracja, kontrola duplikatów i ostrzeżenie P_1 chronią przed błędem." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Jak uniknąć duplikatów faktur i błędów daty wystawienia (P_1) w KSeF", "description": "KSeF odrzuca zduplikowane numery faktur (kod 440) i pilnuje daty wystawienia. Zobacz, jak autonumeracja, kontrola duplikatów i ostrzeżenie P_1 chronią przed błędem.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "pl", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy mogę wystawić fakturę w KSeF z datą wsteczną?", "acceptedAnswer": {"@type": "Answer", "text": "W trybie online datą wystawienia jest co do zasady dzień przesłania do KSeF; wcześniejsza data na fakturze wymaga wysyłki w trybie offline24 (najpóźniej następnego dnia roboczego)."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../../pl/#cennik">Cennik</a><a href="../../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../uk/podatki-i-walidacja/duplikaty-faktur-i-bledy-daty-wystawienia/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Strona główna</a> ›
+    <a href="../">Walidacja, Biała Lista i NBP</a> ›
+    <span>Jak uniknąć duplikatów faktur i błędów daty wystawienia (P_1) w KSeF</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Walidacja, Biała Lista i NBP</span>
+      <h1>Jak uniknąć duplikatów faktur i błędów daty wystawienia (P_1) w KSeF</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Najważniejsze w skrócie:</strong>
+        Wysłanie faktury o numerze już zarejestrowanym w KSeF skutkuje odrzuceniem dokumentu. Fakturnik automatycznie podpowiada kolejny numer FV/RRRR/MM/NNN, wykrywa duplikaty pary Numer + NIP w bazie lokalnej i ostrzega, gdy data P_1 różni się od dzisiejszej.
+      </div>
+
+      <h2 id="ochrona-przed-pomy-k-jednym-klikni-ciem">Ochrona przed pomyłką jednym kliknięciem</h2>
+
+<ul>
+  <li><strong>Autonumeracja:</strong> automatyczne zwiększanie numeru faktury w ramach miesiąca lub roku.</li>
+  <li><strong>Kontrola duplikatów:</strong> blokada wysłania identycznego numeru dla tego samego nabywcy.</li>
+  <li><strong>Ostrzeżenie daty P_1:</strong> czytelny baner przypominający o terminach <code>offline24</code>, gdy data dokumentu jest wcześniejsza niż dzisiejsza.</li>
+</ul>
+
+      <div class="cta-inline">
+        <h3>Przetestuj Fakturnik za darmo na Windows</h3>
+        <p>Automatyczne XML FA(3), darmowy offline OCR dla PDF i zdjęć, podgląd PDF na żywo oraz pełne archiwum UPO bez prowizji.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Najczęstsze pytania (FAQ)</h2>
+      <details class="faq-item"><summary>Czy mogę wystawić fakturę w KSeF z datą wsteczną?</summary><p>W trybie online datą wystawienia jest co do zasady dzień przesłania do KSeF; wcześniejsza data na fakturze wymaga wysyłki w trybie offline24 (najpóźniej następnego dnia roboczego).</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Spis treści</strong>
+        <ul class="toc-list">
+          <li><a href="#ochrona-przed-pomy-k-jednym-klikni-ciem">Ochrona przed pomyłką jednym kliknięciem</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Lokalny program do KSeF FA(3) z wbudowanym OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Powiązane poradniki</strong>
+        <ul class="toc-list"><li><a href="../walidacja-xsd-fa3-przed-wysylka/">Walidacja XSD FA(3) przed wysyłką do KSeF — ponad 20 reguł Pre-Flight</a></li><li><a href="../biala-lista-vat-weryfikacja-iban-ksef/">Biała Lista VAT i weryfikacja rachunku IBAN przy fakturach KSeF powyżej 15 000 PLN</a></li><li><a href="../faktura-walutowa-eur-usd-kurs-nbp-ksef/">Faktura w EUR lub USD w KSeF — automatyczny kurs NBP Tabela A i pole P_14_xW</a></li><li><a href="../split-payment-mpp-gtu-jst-gv-fa3/">Split Payment (MPP), kody GTU_01–13 oraz znaczniki JST i GV w FA(3)</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

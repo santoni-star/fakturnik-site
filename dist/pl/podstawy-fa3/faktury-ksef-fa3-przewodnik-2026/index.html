@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Faktury KSeF FA(3) — kompletny przewodnik po strukturze 1-0E (2026) | Fakturnik</title>
+  <meta name="description" content="Czym jest struktura FA(3) 1-0E w KSeF 2.0? Poznaj główne sekcje XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) oraz szybki sposób na wystawianie e-faktur bez błędów." />
+  <meta name="keywords" content="Faktury KSeF FA(3), struktura FA(3) 1-0E, KSeF 2.0 XML, Naglowek Podmiot1 Podmiot2" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Faktury KSeF FA(3) — kompletny przewodnik po strukturze 1-0E (2026) | Fakturnik" />
+  <meta property="og:description" content="Czym jest struktura FA(3) 1-0E w KSeF 2.0? Poznaj główne sekcje XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) oraz szybki sposób na wystawianie e-faktur bez błędów." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Faktury KSeF FA(3) — kompletny przewodnik po strukturze 1-0E (2026)", "description": "Czym jest struktura FA(3) 1-0E w KSeF 2.0? Poznaj główne sekcje XML (Naglowek, Podmiot1, Podmiot2, Fa, FaWiersz) oraz szybki sposób na wystawianie e-faktur bez błędów.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "pl", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy faktura FA(3) może być wysłana jako PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Do KSeF trafia wyłącznie plik XML zgodny ze schematem FA(3). PDF z kodem QR służy jako wizualizacja dla klienta lub potwierdzenie poza KSeF."}}, {"@type": "Question", "name": "Czy Fakturnik obsługuje najnowszą wersję FA(3) 1-0E?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, wbudowany generator i walidator XSD w programie Fakturnik są w 100% oparte na oficjalnym schemacie MF FA(3) 1-0E."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../../pl/#cennik">Cennik</a><a href="../../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../uk/podstawy-fa3/faktury-ksef-fa3-przewodnik-2026/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Strona główna</a> ›
+    <a href="../">Podstawy KSeF i FA(3)</a> ›
+    <span>Faktury KSeF FA(3) — kompletny przewodnik po strukturze 1-0E (2026)</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Podstawy KSeF i FA(3)</span>
+      <h1>Faktury KSeF FA(3) — kompletny przewodnik po strukturze 1-0E (2026)</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Najważniejsze w skrócie:</strong>
+        FA(3) w wersji 1-0E to obowiązująca od 2026 roku struktura logiczna e-faktury XML dla Krajowego Systemu e-Faktur (KSeF 2.0). Składa się z 5 głównych bloków: Naglowek, Podmiot1 (sprzedawca), Podmiot2 (nabywca), Fa (dane dokumentu i pozycje FaWiersz) oraz opcjonalnej Stopki.
+      </div>
+
+      <h2 id="g-wne-elementy-struktury-xml-fa-3">Główne elementy struktury XML FA(3)</h2>
+
+<p>Zamiast czytać 173-stronicową broszurę Ministerstwa Finansów, wystarczy znać pięć bloków, z których składa się każda e-faktura ustrukturyzowana:</p>
+<table>
+  <thead><tr><th>Sekcja XML</th><th>Znaczenie</th><th>Kluczowe pola</th></tr></thead>
+  <tbody>
+    <tr><td><code>Naglowek</code></td><td>Metadane schematu FA(3)</td><td><code>KodFormularza (FA (3))</code>, <code>WariantFormularza (3)</code>, <code>DataWytworzeniaFa</code></td></tr>
+    <tr><td><code>Podmiot1</code></td><td>Dane sprzedawcy</td><td><code>NIP</code>, <code>Nazwa</code>, <code>AdresL1 / AdresL2</code>, <code>KodKraju</code></td></tr>
+    <tr><td><code>Podmiot2</code></td><td>Dane nabywcy</td><td><code>NIP</code> lub <code>NrVatUE</code> / <code>BrakID</code>, znaczniki <code>JST</code> i <code>GV</code></td></tr>
+    <tr><td><code>Fa</code></td><td>Treść faktury i pozycje</td><td><code>P_1</code> (data), <code>P_1M</code> (miejsce), <code>P_2</code> (numer), <code>P_15</code> (brutto), <code>FaWiersz</code></td></tr>
+    <tr><td><code>Stopka</code></td><td>Rejestry i uwagi</td><td><code>KRS</code>, <code>REGON</code>, <code>BDO</code>, <code>StopkaFaktury</code></td></tr>
+  </tbody>
+</table><h2 id="co-zmieni-o-si-w-fa-3-wzgl-dem-fa-2">Co zmieniło się w FA(3) względem FA(2)?</h2>
+
+<ul>
+  <li><strong>Obowiązkowe znaczniki <code>JST</code> i <code>GV</code> w Podmiot2:</strong> każda faktura musi jednoznacznie określać, czy nabywca jest jednostką samorządu terytorialnego lub członkiem grupy VAT.</li>
+  <li><strong>Rozszerzone <code>DodatkowyOpis</code> i płatności:</strong> łatwiejsze dodawanie opisów powiązanych z konkretnym wierszem faktury (<code>NrWierszaFa</code>) oraz statusu zapłaty.</li>
+  <li><strong>Kody QR KOD I i KOD II:</strong> wydruk lub PDF dla klienta wymaga kodu weryfikacyjnego KSeF (a w trybie <code>offline24</code> również drugiego kodu z podpisem certyfikatu Typ 2).</li>
+</ul><h2 id="jak-generowa-prawid-owe-faktury-fa-3-bez-znajomo-ci-xml">Jak generować prawidłowe faktury FA(3) bez znajomości XML?</h2>
+
+<p>W aplikacji desktopowej <strong>Fakturnik</strong> wypełniasz prosty formularz lub wrzucasz gotowy PDF / skan / Excel, a program automatycznie buduje XML zgodny ze schematem <code>FA3_schemat.xsd</code>, sprawdza ponad 20 reguł semantycznych i generuje 1-stronicowy PDF z wymaganym kodem QR.</p>
+
+      <div class="cta-inline">
+        <h3>Przetestuj Fakturnik za darmo na Windows</h3>
+        <p>Automatyczne XML FA(3), darmowy offline OCR dla PDF i zdjęć, podgląd PDF na żywo oraz pełne archiwum UPO bez prowizji.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Najczęstsze pytania (FAQ)</h2>
+      <details class="faq-item"><summary>Czy faktura FA(3) może być wysłana jako PDF?</summary><p>Nie. Do KSeF trafia wyłącznie plik XML zgodny ze schematem FA(3). PDF z kodem QR służy jako wizualizacja dla klienta lub potwierdzenie poza KSeF.</p></details><details class="faq-item"><summary>Czy Fakturnik obsługuje najnowszą wersję FA(3) 1-0E?</summary><p>Tak, wbudowany generator i walidator XSD w programie Fakturnik są w 100% oparte na oficjalnym schemacie MF FA(3) 1-0E.</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Spis treści</strong>
+        <ul class="toc-list">
+          <li><a href="#g-wne-elementy-struktury-xml-fa-3">Główne elementy struktury XML FA(3)</a></li><li><a href="#co-zmieni-o-si-w-fa-3-wzgl-dem-fa-2">Co zmieniło się w FA(3) względem FA(2)?</a></li><li><a href="#jak-generowa-prawid-owe-faktury-fa-3-bez-znajomo-ci-xml">Jak generować prawidłowe faktury FA(3) bez znajomości XML?</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Lokalny program do KSeF FA(3) z wbudowanym OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Powiązane poradniki</strong>
+        <ul class="toc-list"><li><a href="../jak-wystawic-fakture-ksef-za-darmo/">Jak wystawić i wysłać fakturę do KSeF za darmo w 2026 roku</a></li><li><a href="../obowiazkowy-ksef-2026-terminy-kogo-dotyczy/">Obowiązkowy KSeF 2026 — terminy wdrożenia i kogo dotyczy</a></li><li><a href="../struktura-xml-fa3-pola-obowiazkowe/">Pola obowiązkowe i opcjonalne w FA(3): P_1, P_1M, P_2, P_6, P_15</a></li><li><a href="../faktura-korygujaca-kor-ksef-stanprzed/">Faktura korygująca (KOR) w KSeF FA(3): tryb StanPrzed=1 i DaneFaKorygowanej</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

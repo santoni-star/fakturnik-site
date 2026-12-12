@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk" data-root="../../" data-lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Огляд програми Fakturnik v3.6.0 — Відео демонстрації, фічі та архітектура | Fakturnik</title>
+  <meta name="description" content="Повний огляд програми Fakturnik: відео-демонстрації реальної роботи, архітектура Local-First, DPAPI, офлайн OCR, KSeF 2.0 та FA(3)." />
+  <meta name="keywords" content="Fakturnik recenzja, Fakturnik wideo demo, architektura Local-First KSeF, Faktury KSeF FA(3)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/uk/ohlyad-prohramy/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/przeglad-programu/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/ohlyad-prohramy/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/przeglad-programu/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Огляд програми Fakturnik v3.6.0 — Відео демонстрації, фічі та архітектура | Fakturnik" />
+  <meta property="og:description" content="Повний огляд програми Fakturnik: відео-демонстрації реальної роботи, архітектура Local-First, DPAPI, офлайн OCR, KSeF 2.0 та FA(3)." />
+  <meta property="og:url" content="https://fakturnik.pl/uk/ohlyad-prohramy/" />
+  <link rel="stylesheet" href="../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["uk"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../uk/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../uk/ohlyad-prohramy/">Огляд і Відео</a><a href="../../uk/#baza-wiedzy">База знань</a><a href="../../uk/#cennik">Тарифи</a><a href="../../uk/poshuk/">Пошук</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Пошук статей, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../pl/przeglad-programu/" title="Switch language">🇵🇱 PL</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити безкоштовно</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container section">
+  <nav class="breadcrumbs"><a href="../">Головна</a> › <span>Огляд програми</span></nav>
+  <div class="section-head">
+    <span class="hero-kicker">Fakturnik v3.6.0 · Live Demo &amp; Architecture</span>
+    <h1>Огляд програми Fakturnik v3.6.0 — Відео демонстрації, фічі та архітектура</h1>
+    <p>Повний огляд програми Fakturnik: відео-демонстрації реальної роботи, архітектура Local-First, DPAPI, офлайн OCR, KSeF 2.0 та FA(3).</p>
+  </div>
+
+  <h2>Відео-демонстрації роботи програми</h2>
+  <div class="grid-2" style="margin-bottom:34px;">
+    <div class="video-card">
+          <span class="tag">Demo Video</span>
+          <h3>Повний цикл роботи: від налаштувань до архіву UPO</h3>
+          <p>Демонстрація темної теми, вибору акценту/шрифту, налаштування NIP, завантаження та OCR фактури, перегляду оригіналу/PDF, відправки в KSeF і по e-mail та експорту.</p>
+          <video controls playsinline preload="metadata" src="../../static/videos/05_full_end_to_end_story.webm"></video>
+        </div><div class="video-card">
+          <span class="tag">Demo Video</span>
+          <h3>Живий PDF-перегляд, Pre-Flight і відправка в KSeF</h3>
+          <p>Миттєвий рендер 1-сторінкової PDF-фактури з QR-кодом, червона підсвітка помилок Pre-Flight та відправка у KSeF 2.0.</p>
+          <video controls playsinline preload="metadata" src="../../static/videos/02_live_pdf_preflight_send_ksef.webm"></video>
+        </div><div class="video-card">
+          <span class="tag">Demo Video</span>
+          <h3>Офлайн OCR, Smart Import і звірка Split-Screen</h3>
+          <p>Розпізнавання PDF і сканів без AI-кредитів, витяг таблиці позицій і звірка оригіналу поруч із формою FA(3).</p>
+          <video controls playsinline preload="metadata" src="../../static/videos/03_offline_ocr_import_and_compare.webm"></video>
+        </div><div class="video-card">
+          <span class="tag">Demo Video</span>
+          <h3>Швидке налаштування профілю, NIP і тестового KSeF</h3>
+          <p>Автозаповнення реквізитів із Biała Lista VAT, підключення сертифіката .p12 і перевірка живого індикатора KSeF.</p>
+          <video controls playsinline preload="metadata" src="../../static/videos/01_onboarding_setup_ksef_test.webm"></video>
+        </div><div class="video-card">
+          <span class="tag">Demo Video</span>
+          <h3>Мобільний QR-доступ, бухгалтерський експорт і База знань</h3>
+          <p>Підключення смартфона через QR + 6-значний PIN, експорт пакетів і вбудований офлайн-довідник FA(3).</p>
+          <video controls playsinline preload="metadata" src="../../static/videos/04_mobile_qr_export_and_help.webm"></video>
+        </div>
+  </div>
+
+  
+<h2>Інженерна архітектура та підходи до розробки Fakturnik</h2>
+<p><strong>Fakturnik</strong> спроєктовано за принципом <strong>Local-First &amp; Zero-Trust Cloud</strong> — усі фінансові дані, сертифікати та архіви залишаються під повним контролем користувача на Windows 10/11.</p>
+<div class="grid-2" style="margin:18px 0;">
+  <div class="card">
+    <h3>1. Локальне ядро та безпека</h3>
+    <p>Локальний сервер <code>FastAPI</code> піднімається на динамічному порту <code>127.0.0.1:0</code> із випадковим токеном <code>X-Session-Token</code> проти CSRF. Вікно працює на <code>pywebview</code> (WebView2) із підтримкою системного трею Windows. База <code>SQLite</code> у режимі <code>WAL</code>, а приватні ключі <code>.p12</code> та API-токени шифруються апаратно через <strong>Windows DPAPI</strong> (<code>CryptProtectData</code>).</p>
+    <div style="margin-top:8px;"><span class="arch-pill">Python 3.12</span><span class="arch-pill">FastAPI</span><span class="arch-pill">SQLite WAL</span><span class="arch-pill">Windows DPAPI</span></div>
+  </div>
+  <div class="card">
+    <h3>2. Рушій KSeF 2.0 і FA(3) 1-0E</h3>
+    <p>Повна імплементація <code>/v2</code> API: підпис <code>XAdES-BES</code> через <code>signxml</code>, шифрування сесій (<code>RSA-OAEP-SHA256</code> + <code>AES-256-CBC</code>), підпис QR <code>KOD II</code> (<code>RSASSA-PSS</code> / <code>ECDSA</code>), обробка <code>429 Retry-After</code> та офлайн-валідація <code>lxml</code> за офіційною схемою <code>FA3_schemat.xsd</code> + 20+ семантичних правил.</p>
+    <div style="margin-top:8px;"><span class="arch-pill">FA(3) 1-0E</span><span class="arch-pill">XAdES-BES</span><span class="arch-pill">lxml XSD</span><span class="arch-pill">ReportLab QR</span></div>
+  </div>
+  <div class="card">
+    <h3>3. Офлайн OCR і Smart Import у RAM</h3>
+    <p>Багатоступеневий конвеєр без передачі документів у хмару: <code>pdfplumber</code> для цифрових PDF, 8 YAML-шаблонів польських систем, <code>pypdfium2</code> (рендер 2.5x) + <strong>OpenCV</strong> (вирівнювання перекосу ±8° за горизонтальною проєкцією та контраст <code>CLAHE</code>) + <strong>RapidOCR ONNX</strong> із польською латинською моделлю, а також <code>MarkItDown</code> для HTML/DOCX/EML.</p>
+    <div style="margin-top:8px;"><span class="arch-pill">RapidOCR ONNX</span><span class="arch-pill">OpenCV Deskew</span><span class="arch-pill">pypdfium2</span><span class="arch-pill">MarkItDown</span></div>
+  </div>
+  <div class="card">
+    <h3>4. Екосистема інтеграцій та якість коду</h3>
+    <p>Прямі клієнти для <strong>Biała Lista VAT</strong>, <strong>NBP Web API</strong>, <strong>EU VIES</strong>, <strong>Fakturownia.pl</strong>, <strong>inFakt.pl</strong>, експорт у <strong>InsERT .epp (CP1250)</strong>, <strong>Comarch Optima XML</strong>, <strong>Sage Symfonia</strong>, <strong>JPK_FA(4)</strong>, <strong>Elixir-0 .pli</strong> та банківські QR <strong>ZBP 2D</strong>. Покриття <strong>56 автоматичними тестами pytest</strong> (включно з 26 офіційними прикладами Мінфіну).</p>
+    <div style="margin-top:8px;"><span class="arch-pill">56 pytest tests</span><span class="arch-pill">InsERT .epp</span><span class="arch-pill">Elixir-0</span><span class="arch-pill">PyInstaller + Inno Setup</span></div>
+  </div>
+</div>
+
+  <div class="cta-inline">
+    <h3>Готові спробувати Fakturnik на своєму ПК?</h3>
+    <p>Завантажте актуальний інсталятор Windows x64 (v3.6.0) і протестуйте всі можливості безкоштовно.</p>
+    <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">⬇️ Завантажити Fakturnik v3.6.0</a>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Локальна програма для Windows із мобільним доступом HTTPS+QR для KSeF 2.0 та FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Категорії</h4>
+        <ul>
+          <li><a href="../../uk/podstawy-fa3/">Основи KSeF та FA(3)</a></li><li><a href="../../uk/ocr-i-konwersja/">OCR, PDF і Excel → FA(3)</a></li><li><a href="../../uk/offline-i-certyfikaty/">Offline24, Сертифікати та QR</a></li><li><a href="../../uk/podatki-i-walidacja/">Валідація, Biała Lista та НБП</a></li><li><a href="../../uk/ksiegowosc-i-archiwum/">Бухгалтерія, UPO та JPK</a></li><li><a href="../../uk/dla-ukraincow-w-polsce/">Бізнес у Польщі (JDG / Sp. z o.o.)</a></li><li><a href="../../uk/branze-i-scenariusze/">Галузі та спецсценарії</a></li><li><a href="../../uk/praktyka-ksef-i-prawo/">Практика KSeF, помилки та безпека</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити v3.6.0 (Windows)</a></li>
+          <li><a href="../../uk/poshuk/">Пошук по базі знань</a></li>
+          <li><a href="../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Мови</h4>
+        <ul>
+          <li><a href="../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../static/app.js" defer></script>
+</body>
+</html>

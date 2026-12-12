@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk" data-root="../../../" data-lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QR-коди на фактурі KSeF: KOD I проти KOD II (CERTYFIKAT) | Fakturnik</title>
+  <meta name="description" content="Які QR-коди мають бути на PDF або паперовій фактурі KSeF? Різниця між KOD I та KOD II (CERTYFIKAT)." />
+  <meta name="keywords" content="QR код KSeF, KOD I KOD II, перевірка фактури QR" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/uk/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="QR-коди на фактурі KSeF: KOD I проти KOD II (CERTYFIKAT) | Fakturnik" />
+  <meta property="og:description" content="Які QR-коди мають бути на PDF або паперовій фактурі KSeF? Різниця між KOD I та KOD II (CERTYFIKAT)." />
+  <meta property="og:url" content="https://fakturnik.pl/uk/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "QR-коди на фактурі KSeF: KOD I проти KOD II (CERTYFIKAT)", "description": "Які QR-коди мають бути на PDF або паперовій фактурі KSeF? Різниця між KOD I та KOD II (CERTYFIKAT).", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "uk", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чи генерує Fakturnik обидва QR-коди автоматично?", "acceptedAnswer": {"@type": "Answer", "text": "Так, кожен 1-сторінковий PDF містить KOD I, а при увімкненому offline24 — також підписаний KOD II."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["uk"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../uk/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../uk/ohlyad-prohramy/">Огляд і Відео</a><a href="../../../uk/#baza-wiedzy">База знань</a><a href="../../../uk/#cennik">Тарифи</a><a href="../../../uk/poshuk/">Пошук</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Пошук статей, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../pl/offline-i-certyfikaty/kody-qr-ksef-kod-i-kod-ii/" title="Switch language">🇵🇱 PL</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити безкоштовно</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Головна</a> ›
+    <a href="../">Offline24, Сертифікати та QR</a> ›
+    <span>QR-коди на фактурі KSeF: KOD I проти KOD II (CERTYFIKAT)</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Offline24, Сертифікати та QR</span>
+      <h1>QR-коди на фактурі KSeF: KOD I проти KOD II (CERTYFIKAT)</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Коротко (головне):</strong>
+        KOD I підтверджує факт реєстрації фактури в KSeF (містить SHA-256 хеш XML). KOD II додається на фактури в режимі offline/offline24/аварійному і містить криптографічний підпис продавця.
+      </div>
+
+      <h2 id="qr-ksef-2-0">Порівняння QR-кодів у KSeF 2.0</h2>
+
+<table>
+  <thead><tr><th>Параметр</th><th>KOD I</th><th>KOD II</th></tr></thead>
+  <tbody>
+    <tr><td>Коли потрібен?</td><td>На кожному PDF/друці поза KSeF</td><td>Лише для режиму offline24 / аварійного</td></tr>
+    <tr><td>Підпис під кодом</td><td>Номер KSeF або <code>OFFLINE</code></td><td><code>CERTYFIKAT</code></td></tr>
+    <tr><td>Алгоритм</td><td>Посилання + SHA-256 (Base64URL)</td><td>RSASSA-PSS SHA-256 / ECDSA P-256</td></tr>
+  </tbody>
+</table>
+
+      <div class="cta-inline">
+        <h3>Спробуйте Fakturnik безкоштовно на Windows</h3>
+        <p>Автоматичний експорт XML FA(3), офлайн OCR для PDF і фото, живий перегляд PDF та автоархів UPO без жодних комісій.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Часті питання (FAQ)</h2>
+      <details class="faq-item"><summary>Чи генерує Fakturnik обидва QR-коди автоматично?</summary><p>Так, кожен 1-сторінковий PDF містить KOD I, а при увімкненому offline24 — також підписаний KOD II.</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Зміст статті</strong>
+        <ul class="toc-list">
+          <li><a href="#qr-ksef-2-0">Порівняння QR-кодів у KSeF 2.0</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Локальний софт для KSeF FA(3) із вбудованим OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Схожі матеріали</strong>
+        <ul class="toc-list"><li><a href="../tryb-offline24-ksef-zasady-terminy/">Режим offline24 у KSeF — правила, дедлайн 1 робочого дня та KOD II</a></li><li><a href="../certyfikat-ksef-typ-1-typ-2-p12/">Сертифікат KSeF Тип 1 і Тип 2 (.p12 / .pfx) — як безпечно підключити</a></li><li><a href="../profil-zaufany-logowanie-ksef-xades/">Вхід у KSeF через Profil Zaufany (Podpis Zaufany XML) без файлу .p12</a></li><li><a href="../zaw-fa-uprawnienia-ksef-spolka/">ZAW-FA і права доступу в KSeF для Sp. z o.o. та бухгалтерського бюро</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Локальна програма для Windows із мобільним доступом HTTPS+QR для KSeF 2.0 та FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Категорії</h4>
+        <ul>
+          <li><a href="../../../uk/podstawy-fa3/">Основи KSeF та FA(3)</a></li><li><a href="../../../uk/ocr-i-konwersja/">OCR, PDF і Excel → FA(3)</a></li><li><a href="../../../uk/offline-i-certyfikaty/">Offline24, Сертифікати та QR</a></li><li><a href="../../../uk/podatki-i-walidacja/">Валідація, Biała Lista та НБП</a></li><li><a href="../../../uk/ksiegowosc-i-archiwum/">Бухгалтерія, UPO та JPK</a></li><li><a href="../../../uk/dla-ukraincow-w-polsce/">Бізнес у Польщі (JDG / Sp. z o.o.)</a></li><li><a href="../../../uk/branze-i-scenariusze/">Галузі та спецсценарії</a></li><li><a href="../../../uk/praktyka-ksef-i-prawo/">Практика KSeF, помилки та безпека</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Завантажити v3.6.0 (Windows)</a></li>
+          <li><a href="../../../uk/poshuk/">Пошук по базі знань</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Мови</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

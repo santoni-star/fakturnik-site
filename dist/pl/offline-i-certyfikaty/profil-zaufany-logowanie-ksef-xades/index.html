@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logowanie do KSeF przez Profil Zaufany (Podpis Zaufany XML) bez pliku .p12 | Fakturnik</title>
+  <meta name="description" content="Nie masz kwalifikowanego podpisu ani certyfikatu .p12? Zobacz, jak zalogować się do KSeF 2.0 za pomocą darmowego Profilu Zaufanego w Fakturnik." />
+  <meta name="keywords" content="Profil Zaufany KSeF, logowanie KSeF bez certyfikatu, Podpis Zaufany XML KSeF" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Logowanie do KSeF przez Profil Zaufany (Podpis Zaufany XML) bez pliku .p12 | Fakturnik" />
+  <meta property="og:description" content="Nie masz kwalifikowanego podpisu ani certyfikatu .p12? Zobacz, jak zalogować się do KSeF 2.0 za pomocą darmowego Profilu Zaufanego w Fakturnik." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Logowanie do KSeF przez Profil Zaufany (Podpis Zaufany XML) bez pliku .p12", "description": "Nie masz kwalifikowanego podpisu ani certyfikatu .p12? Zobacz, jak zalogować się do KSeF 2.0 za pomocą darmowego Profilu Zaufanego w Fakturnik.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "pl", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy Profil Zaufany działa w KSeF 2.0 dla JDG?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, właściciel jednoosobowej działalności gospodarczej ma domyślne uprawnienia w KSeF i może logować się Profilem Zaufanym."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../../pl/#cennik">Cennik</a><a href="../../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../uk/offline-i-certyfikaty/profil-zaufany-logowanie-ksef-xades/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Strona główna</a> ›
+    <a href="../">Offline24, Certyfikaty i QR</a> ›
+    <span>Logowanie do KSeF przez Profil Zaufany (Podpis Zaufany XML) bez pliku .p12</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Offline24, Certyfikaty i QR</span>
+      <h1>Logowanie do KSeF przez Profil Zaufany (Podpis Zaufany XML) bez pliku .p12</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Najważniejsze w skrócie:</strong>
+        Alternatywą dla certyfikatu .p12 jest autoryzacja przez Profil Zaufany: program pobiera z KSeF wyzwanie XML (challenge), podpisujesz je na portalu gov.pl i wgrywasz podpisany plik XML z powrotem do aplikacji.
+      </div>
+
+      <h2 id="krok-po-kroku-uwierzytelnianie-profilem-zaufanym">Krok po kroku: uwierzytelnianie Profilem Zaufanym</h2>
+
+<ol>
+  <li>W zakładce <em>Ustawienia → KSeF i Certyfikaty</em> kliknij <strong>Pobierz challenge XML (Profil Zaufany)</strong>.</li>
+  <li>Podpisz pobrany plik XML bezpłatnie przez Podpis Zaufany na stronie rządowej.</li>
+  <li>Wgraj podpisany plik XML do Fakturnik — sesja zostanie bezpiecznie zapisana w Windows DPAPI.</li>
+</ol>
+
+      <div class="cta-inline">
+        <h3>Przetestuj Fakturnik za darmo na Windows</h3>
+        <p>Automatyczne XML FA(3), darmowy offline OCR dla PDF i zdjęć, podgląd PDF na żywo oraz pełne archiwum UPO bez prowizji.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Najczęstsze pytania (FAQ)</h2>
+      <details class="faq-item"><summary>Czy Profil Zaufany działa w KSeF 2.0 dla JDG?</summary><p>Tak, właściciel jednoosobowej działalności gospodarczej ma domyślne uprawnienia w KSeF i może logować się Profilem Zaufanym.</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Spis treści</strong>
+        <ul class="toc-list">
+          <li><a href="#krok-po-kroku-uwierzytelnianie-profilem-zaufanym">Krok po kroku: uwierzytelnianie Profilem Zaufanym</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Lokalny program do KSeF FA(3) z wbudowanym OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Powiązane poradniki</strong>
+        <ul class="toc-list"><li><a href="../tryb-offline24-ksef-zasady-terminy/">Tryb offline24 w KSeF — zasady, termin 1 dnia roboczego i KOD II</a></li><li><a href="../kody-qr-ksef-kod-i-kod-ii/">Kody QR na fakturze KSeF: KOD I vs KOD II (CERTYFIKAT)</a></li><li><a href="../certyfikat-ksef-typ-1-typ-2-p12/">Certyfikat KSeF Typ 1 i Typ 2 (.p12 / .pfx) — jak bezpiecznie używać w programie</a></li><li><a href="../zaw-fa-uprawnienia-ksef-spolka/">ZAW-FA i uprawnienia w KSeF dla spółki z o.o. oraz biura rachunkowego</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../../" data-lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weryfikacja VAT UE (VIES) i faktury zagraniczne (np II / WDT) w KSeF | Fakturnik</title>
+  <meta name="description" content="Jak wystawić fakturę w KSeF dla kontrahenta z Niemiec, USA lub innego kraju bez polskiego NIP? Weryfikacja VIES i obsługa BrakID." />
+  <meta name="keywords" content="VIES VAT UE KSeF, faktura dla firmy z UE KSeF, BrakID Podmiot2 FA(3)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fakturnik.pl/pl/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/" />
+  <link rel="alternate" hreflang="pl" href="https://fakturnik.pl/pl/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/" />
+  <link rel="alternate" hreflang="uk" href="https://fakturnik.pl/uk/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/" />
+  <link rel="alternate" hreflang="x-default" href="https://fakturnik.pl/pl/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Weryfikacja VAT UE (VIES) i faktury zagraniczne (np II / WDT) w KSeF | Fakturnik" />
+  <meta property="og:description" content="Jak wystawić fakturę w KSeF dla kontrahenta z Niemiec, USA lub innego kraju bez polskiego NIP? Weryfikacja VIES i obsługa BrakID." />
+  <meta property="og:url" content="https://fakturnik.pl/pl/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/" />
+  <link rel="stylesheet" href="../../../static/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Weryfikacja VAT UE (VIES) i faktury zagraniczne (np II / WDT) w KSeF", "description": "Jak wystawić fakturę w KSeF dla kontrahenta z Niemiec, USA lub innego kraju bez polskiego NIP? Weryfikacja VIES i obsługa BrakID.", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "pl", "author": {"@type": "Organization", "name": "Fakturnik"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy zagraniczny klient dostanie fakturę bezpośrednio z KSeF?", "acceptedAnswer": {"@type": "Answer", "text": "Nie — kontrahenci bez polskiego NIP nie mają dostępu do KSeF, dlatego po wysyłce do KSeF przekazujesz im PDF z kodem QR (np. przyciskiem Wyślij e-mail w Fakturnik)."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fakturnik — Faktury KSeF FA(3)", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "inLanguage": ["pl"], "softwareVersion": "3.6.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}, "downloadUrl": "https://github.com/santoni-star/ksef-bridge/releases/latest"}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../../../pl/">
+        <span class="brand-badge">F</span>
+        <span>Fakturnik</span>
+        <small>KSeF FA(3)</small>
+      </a>
+      <nav class="nav-links"><a href="../../../pl/przeglad-programu/">Przegląd i Wideo</a><a href="../../../pl/#baza-wiedzy">Baza wiedzy</a><a href="../../../pl/#cennik">Cennik</a><a href="../../../pl/szukaj/">Szukaj</a></nav>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="header-search" class="search-input" type="search" placeholder="Szukaj artykułów, KSeF, FA(3)..." autocomplete="off" />
+        <div id="header-search-dropdown" class="search-dropdown"></div>
+      </div>
+      <div class="topbar-actions">
+        <a class="lang-pill" href="../../../uk/podatki-i-walidacja/vies-vat-ue-faktury-zagraniczne-ksef/" title="Switch language">🇺🇦 UK</a>
+        <button id="btn-theme" class="icon-btn" type="button" title="Motyw / Тема">🌙</button>
+        <a class="btn btn-primary" style="padding:7px 14px; font-size:0.86rem;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz za darmo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="../../">Strona główna</a> ›
+    <a href="../">Walidacja, Biała Lista i NBP</a> ›
+    <span>Weryfikacja VAT UE (VIES) i faktury zagraniczne (np II / WDT) w KSeF</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <span class="tag">Walidacja, Biała Lista i NBP</span>
+      <h1>Weryfikacja VAT UE (VIES) i faktury zagraniczne (np II / WDT) w KSeF</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-12</span>
+        <span>🏷️ KSeF 2.0 · FA(3) 1-0E</span>
+      </div>
+
+      <div class="tldr-box">
+        <strong>Najważniejsze w skrócie:</strong>
+        Dla kontrahenta z Unii Europejskiej w Podmiot2 podajesz KodUE i NrVatUE (zamiast polskiego NIP), a dla klienta spoza UE (np. USA, Wielka Brytania) — NrID lub znacznik BrakID=1. Fakturnik sprawdza aktywność VAT UE bezpośrednio w unijnym systemie VIES.
+      </div>
+
+      <h2 id="eksport-us-ug-odwrotne-obci-enie-np-ii">Eksport usług (odwrotne obciążenie / np II)</h2>
+
+<p>Gdy świadczysz usługi IT lub doradcze dla firmy z UE, użyj stawki <code>np II</code> i zweryfikuj numer VAT UE przyciskiem <strong>Sprawdź VIES</strong> w edytorze Fakturnik przed wygenerowaniem XML FA(3).</p>
+
+      <div class="cta-inline">
+        <h3>Przetestuj Fakturnik za darmo na Windows</h3>
+        <p>Automatyczne XML FA(3), darmowy offline OCR dla PDF i zdjęć, podgląd PDF na żywo oraz pełne archiwum UPO bez prowizji.</p>
+        <a class="btn btn-primary" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+
+      <h2 id="faq">Najczęstsze pytania (FAQ)</h2>
+      <details class="faq-item"><summary>Czy zagraniczny klient dostanie fakturę bezpośrednio z KSeF?</summary><p>Nie — kontrahenci bez polskiego NIP nie mają dostępu do KSeF, dlatego po wysyłce do KSeF przekazujesz im PDF z kodem QR (np. przyciskiem Wyślij e-mail w Fakturnik).</p></details>
+    </article>
+
+    <aside class="sidebar">
+      <div class="card">
+        <strong>Spis treści</strong>
+        <ul class="toc-list">
+          <li><a href="#eksport-us-ug-odwrotne-obci-enie-np-ii">Eksport usług (odwrotne obciążenie / np II)</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Fakturnik v3.6.0</strong>
+        <p style="margin:6px 0 12px;">Lokalny program do KSeF FA(3) z wbudowanym OCR.</p>
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz Fakturnik v3.6.0</a>
+      </div>
+      <div class="card">
+        <strong>Powiązane poradniki</strong>
+        <ul class="toc-list"><li><a href="../walidacja-xsd-fa3-przed-wysylka/">Walidacja XSD FA(3) przed wysyłką do KSeF — ponad 20 reguł Pre-Flight</a></li><li><a href="../biala-lista-vat-weryfikacja-iban-ksef/">Biała Lista VAT i weryfikacja rachunku IBAN przy fakturach KSeF powyżej 15 000 PLN</a></li><li><a href="../faktura-walutowa-eur-usd-kurs-nbp-ksef/">Faktura w EUR lub USD w KSeF — automatyczny kurs NBP Tabela A i pole P_14_xW</a></li><li><a href="../split-payment-mpp-gtu-jst-gv-fa3/">Split Payment (MPP), kody GTU_01–13 oraz znaczniki JST i GV w FA(3)</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Fakturnik — Faktury KSeF FA(3)</h4>
+        <p>Lokalna aplikacja na Windows z dostępem mobilnym HTTPS+QR dla KSeF 2.0 i FA(3).</p>
+        <p style="margin-top:8px;">© 2026 Fakturnik · Local-First &amp; Windows DPAPI</p>
+      </div>
+      <div>
+        <h4>Kategorie</h4>
+        <ul>
+          <li><a href="../../../pl/podstawy-fa3/">Podstawy KSeF i FA(3)</a></li><li><a href="../../../pl/ocr-i-konwersja/">OCR, PDF i Excel → FA(3)</a></li><li><a href="../../../pl/offline-i-certyfikaty/">Offline24, Certyfikaty i QR</a></li><li><a href="../../../pl/podatki-i-walidacja/">Walidacja, Biała Lista i NBP</a></li><li><a href="../../../pl/ksiegowosc-i-archiwum/">Księgowość, UPO i JPK</a></li><li><a href="../../../pl/dla-ukraincow-w-polsce/">Biznes UA w Polsce (JDG / Sp. z o.o.)</a></li><li><a href="../../../pl/branze-i-scenariusze/">Branże i scenariusze specjalne</a></li><li><a href="../../../pl/praktyka-ksef-i-prawo/">Praktyka KSeF, błędy i bezpieczeństwo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkt</h4>
+        <ul>
+          <li><a href="https://github.com/santoni-star/ksef-bridge/releases/latest" target="_blank" rel="noopener">Pobierz v3.6.0 (Windows)</a></li>
+          <li><a href="../../../pl/szukaj/">Wyszukiwarka wiedzy</a></li>
+          <li><a href="../../../privacy.html">Privacy Policy (RODO)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Języki</h4>
+        <ul>
+          <li><a href="../../../pl/">🇵🇱 Polski (PL)</a></li>
+          <li><a href="../../../uk/">🇺🇦 Українська (UK)</a></li>
+          <li><a href="../../../sitemap.xml">sitemap.xml</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../static/app.js" defer></script>
+</body>
+</html>
